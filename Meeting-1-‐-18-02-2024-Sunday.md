@@ -1,6 +1,8 @@
 ## Meeting Information:
 Date: 18/04/2024 - Sunday
+
 Time: 13:00 – 14:30
+
 Context: Discord
 
 Host: Anıl Köse
@@ -16,5 +18,6 @@ Attendees:
 * Yunus Emre Özdemir
 * Halil Özkan
 * Kaan Yolcu
+
 
 

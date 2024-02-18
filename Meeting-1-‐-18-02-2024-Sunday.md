@@ -19,5 +19,11 @@ Attendees:
 * Halil Özkan
 * Kaan Yolcu
 
+## Topics:
+* Setting up Github Wiki page and Readme file.
+* Orientation to team and the project.
 
-
+## Outcome:
+* The team found the chance to get to know each other. Everyone specified their strengths and weaknesses. Determined the best meeting time slot fitting our schedules. 
+* Created fundamental issue templates, assigned multiple issues to team members. 
+* Created a light-weight Readme file and Wiki page. 

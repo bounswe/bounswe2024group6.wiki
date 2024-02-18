@@ -9,6 +9,4 @@
 
 
 ## Meeting Notes:
-
-* [https://github.com/bounswe/bounswe2024group6/wiki/Meeting-1-%E2%80%90-18.02.2024-Sunday](Meeting 1 ‐ 18.02.2024 Sunday)
-[https://github.com/bounswe/bounswe2024group6/wiki/Meeting-1-%E2%80%90-18.02.2024-Sunday](Meeting 1 ‐ 18.02.2024 Sunday)
+[Meeting 1 ‐ 18.02.2024 Sunday](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-1-%E2%80%90-18.02.2024-Sunday)

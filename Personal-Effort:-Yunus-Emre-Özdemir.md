@@ -4,4 +4,4 @@
 1. Participated in the first meeting.
 2. Contributed to the discussion on the wiki's structure.
 3. Created my personal effort page.
-4. I studied git and documented about Transformers repository in the Personal Favourite Repositories page.
+4. Studied git and documented about Transformers repository in the Personal Favourite Repositories page.

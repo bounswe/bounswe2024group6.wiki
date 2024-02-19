@@ -9,3 +9,4 @@
     * [Halil Ozkan](./Personal-Effort%3A-Halil-Ozkan)
     * [Kaan Yolcu](./Personal-Effort%3A-Kaan-Yolcu)
     * [Oktay Özel](./Personal-Effort%3A-Oktay-Özel)
+    * [Yunus Emre Özdemir](./Personal-Effort%3A-Yunus-Emre-Özdemir)

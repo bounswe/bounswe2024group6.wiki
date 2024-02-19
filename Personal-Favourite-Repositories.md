@@ -11,5 +11,6 @@ CCXT (CryptoCurrency eXchange Trading Library) is a popular open-source cryptocu
 This is a repository for a language model which is trained for Turkish Language. I have used this model during my Bachelors Thesis and made use of it easily thanks to the easily accesable and understandable github repository. README part of the repository is very useful and gives the necessary information in a snapshot. Also they have a funny logo which makes me smile everytime I see. Besides those it has a well designed structure helping the ones who would like to use and contribute
 
 
-## (Link) - Name Surname
-Explanation
+## [Awesome Systematic Trading](https://github.com/paperswithbacktest/awesome-systematic-trading?tab=readme-ov-file#strategies) - Kaan Yolcu
+
+This repository is a comprehensive collection of resources for individuals interested in systematic trading, also known as quantitative trading. It includes 97 libraries and packages for research and live trading, providing tools and frameworks for developing trading strategies. Additionally, the repository contains 696 strategies described by institutional and academic sources, offering various ideas and approaches for trading. For those looking to learn more, there are 55 recommended books suitable for beginners and professionals alike. Furthermore, the repository features 23 videos and interviews, providing perspectives from experts in the field. Lastly, the repository includes links to blogs and courses that can further help to develop knowledge in algorithmic trading.

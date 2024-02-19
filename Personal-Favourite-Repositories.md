@@ -14,3 +14,8 @@ This is a repository for a language model which is trained for Turkish Language.
 ## [Awesome Systematic Trading](https://github.com/paperswithbacktest/awesome-systematic-trading?tab=readme-ov-file#strategies) - Kaan Yolcu
 
 This repository is a comprehensive collection of resources for individuals interested in systematic trading, also known as quantitative trading. It includes 97 libraries and packages for research and live trading, providing tools and frameworks for developing trading strategies. Additionally, the repository contains 696 strategies described by institutional and academic sources, offering various ideas and approaches for trading. For those looking to learn more, there are 55 recommended books suitable for beginners and professionals alike. Furthermore, the repository features 23 videos and interviews, providing perspectives from experts in the field. Lastly, the repository includes links to blogs and courses that can further help to develop knowledge in algorithmic trading.
+
+
+## [idata Notifier](https://github.com/cetingokhan/idata_notifier) - Eymen Çeliktürk
+
+This repository significantly simplifies the process of finding open appointment slots for Idata's Schengen Visa by automatically checking for availability. Upon linking your SendGrid and Twilio accounts, it promptly notifies you via Email and SMS when an appointment becomes available. Its efficiency and automation have proven incredibly beneficial for me, ensuring timely notifications and simplifying the visa application process.

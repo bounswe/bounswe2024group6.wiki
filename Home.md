@@ -4,6 +4,8 @@
 
 
 ## 👤 Members
+| Member             | Personal Wiki & Effort |
+|--------------------|------------------------|
 | Oktay Özel         |                        |
 | Aras Taşçı         |                        |
 | Yunus Emre Özdemir |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Yunus-Emre-Özdemir)|

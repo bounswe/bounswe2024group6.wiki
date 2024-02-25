@@ -4,7 +4,16 @@
 
 
 ## 👤 Members
-
+| Oktay Özel         |                        |
+| Aras Taşçı         |                        |
+| Yunus Emre Özdemir |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Yunus-Emre-Özdemir)|
+| Kaan Yolcu         |                        |
+| Elif Nur Deniz     |                        |
+| Eymen Çeliktürk    |                        |
+| Anıl Köse          |                        |
+| Battal Hazar       |                        |
+| Halil Özkan        |                        |
+| Ebru Özçakı        |                        |
 
 ## Organization
 [💬 Communication Plan](https://github.com/bounswe/bounswe2024group6/wiki/Communication-Plan)

@@ -1,12 +1,7 @@
-  * [Home](./Home)
+  [🏠 Home](./Home)
+<details>
+<summary>👤 Members</summary>
+[Yunus Emre Özdemir](./Personal-Wiki-&-Effort:-Yunus-Emre-Özdemir)
+</details>
   * [Personal Favourite Repositories](./Personal-Favourite-Repositories)
-  * Personal Efforts
-    * [Anıl Köse](./Personal-Effort%3A-Anıl-Köse)
-    * [Aras Taşçı](./Personal-Effort%3A-Aras-Taşçı)
-    * [Battal Hazar](./Personal-Effort%3A-Battal-Hazar)
-    * [Elif Nur Deniz](./Personal-Effort%3A-Elif-Nur-Deniz)
-    * [Eymen Çeliktürk](./Personal-Effort%3A-Eymen-Çeliktürk)
-    * [Halil Ozkan](./Personal-Effort%3A-Halil-Ozkan)
-    * [Kaan Yolcu](./Personal-Effort%3A-Kaan-Yolcu)
-    * [Oktay Özel](./Personal-Effort%3A-Oktay-Özel)
-    * [Yunus Emre Özdemir](./Personal-Effort%3A-Yunus-Emre-Özdemir)
+

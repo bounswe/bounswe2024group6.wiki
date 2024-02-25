@@ -6,6 +6,7 @@ We are junior/senior Computer Engineering students at Boğaziçi University. We 
 See our [💬 Communication Plan](https://github.com/bounswe/bounswe2024group6/wiki/Communication-Plan)
 
 ## 🛠️ About Our Project
+Stay tuned for details about our project...
 
 ## 👤 Members
 | Member             | Personal Wiki & Effort |

@@ -32,7 +32,7 @@
 - Maybe talk about the repo's structure, how they handle the issues and how they organized the wikis etc.
 * We will have the following convention about tracking issue progress: the assignee will have another person to keep track of issue progress.
 * Utilize the `status: done` label as follows: the assignee will label the issue as `status: done` when he/she thinks he/she completes it, then the tracker can convert it back to `status: in progress` if it seems appropriate.
-* Determined Personal Wiki template. 
+* Determined Personal Wiki template, the template can be found [here](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-Template). 
 * About Home Page:
 - Add contributors and their respective personal wiki links.
 - Move communication plan to another page.

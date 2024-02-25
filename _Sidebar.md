@@ -12,5 +12,15 @@
 * Halil Özkan 
 * Ebru Özçakı 
 
+## 📅 Meetings
+* [Meeting #1](./Meeting-1-%E2%80%90-18.02.2024-Sunday)
+* [Meeting #2](./Meeting-2-%E2%80%90-25.02.2024-Sunday)
+
+## 🔬 Research
+* [Our Favourite Repos](./Personal-Favourite-Repositories)
+
+## 📋 Templates
+* [Personal Wiki & Effort](./Personal-Wiki-&-Effort-Template)
+
 
 

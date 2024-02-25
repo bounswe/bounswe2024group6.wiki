@@ -1,6 +1,6 @@
 [🏠 Home](./Home)
 
-👤 Members
+## 👤 Members
 * Oktay Özel 
 * Aras Taşçı 
 * [Yunus Emre Özdemir](./Personal-Wiki-&-Effort:-Yunus-Emre-Özdemir)
@@ -12,6 +12,6 @@
 * Halil Özkan 
 * Ebru Özçakı 
 
-🔬 Research
+## 🔬 Research
 [Personal Favourite Repositories](./Personal-Favourite-Repositories)
 

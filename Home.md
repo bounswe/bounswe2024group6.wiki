@@ -1,7 +1,8 @@
-# Welcome to the bounswe2024group6 wiki!
+## Welcome to the bounswe2024group6 wiki!
 
-## About Us
+## 👥 About Us
 
+## 🛠️ About Our Project
 
 ## 👤 Members
 | Member             | Personal Wiki & Effort |
@@ -20,11 +21,14 @@
 ## Organization
 [💬 Communication Plan](https://github.com/bounswe/bounswe2024group6/wiki/Communication-Plan)
 
-## 📅 Meetings:
+## 📅 Meetings
 | Date       | Notes |
 |------------|-------|
 | 18.02.2024 | [Notes](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-1-%E2%80%90-18.02.2024-Sunday) |
 | 25.02.2024 | [Notes](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-2-%E2%80%90-25.02.2024-Sunday) |
+
+## 🔬 Research
+[Our Favourite Repositories](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Favourite-Repositories)
 
 ## 📋 Templates
 [Personal Wiki & Effort Template](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort-Template)

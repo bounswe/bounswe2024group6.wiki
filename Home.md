@@ -26,4 +26,5 @@
 | 18.02.2024 | [Notes](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-1-%E2%80%90-18.02.2024-Sunday) |
 | 25.02.2024 | [Notes](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-2-%E2%80%90-25.02.2024-Sunday) |
 
-## 📋 Templates
+## 📋 Templates
+[Personal Wiki & Effort Template](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort-Template)

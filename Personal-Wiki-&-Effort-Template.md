@@ -1,12 +1,12 @@
-// photo
+**---PHOTO---**
 
-## about
+## About
 
-## skills
+## Skills
 
-## hobbies
+## Hobbies
 
-## contact 
+## Contact 
 
 ## NAME SURNAME's Weekly Personal Effort Journal
 ### Week 1: February 13 - February 19

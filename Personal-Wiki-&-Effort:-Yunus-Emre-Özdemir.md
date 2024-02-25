@@ -16,5 +16,5 @@
 4. Studied git and documented about Transformers repository in the Personal Favourite Repositories page.
 
 ### Week 2 :  February 20 - February 26 
-1. Example Task is done.
-2. Project report on XYZ is written.
+1. Participated in the second meeting.
+2. Restructured the home page and the sidebar of the wiki.

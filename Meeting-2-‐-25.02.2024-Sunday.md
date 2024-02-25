@@ -1,32 +1,30 @@
-## Meeting Information:
-Date: 18/04/2024 - Sunday
+## Meeting Information
+**Date:** 25/02/2024 - Sunday
 
-Time: 15.00 – 16.15
+**Time:** 15.00 – 16.20
 
-Context: Discord
+**Context:** Discord
 
-Host: Aras Tasci
+**Host:** Aras Taşçı
 
-Attendees:
-* Anıl Köse
+## Attendees
+
 * Aras Taşçı
 * Battal Hazar
-* Oktay Özel
-* Ebru Özçakı
 * Eymen Esad Çeliktürk
 * Elif Nur Deniz
-* Yunus Emre Özdemir
 * Halil Özkan
+* Yunus Emre Özdemir
 * Kaan Yolcu
 
-## Topics:
+## Topics
 * Edit Personal Favourite Repo Page. 
 * Determine How to Construct Bio and Efforts Page 
 * Edit Home Page
 * Update README.md
 * Talk about Issues still open
 
-## Outcome:
+## Outcome
 * From now on, everyone will open their own issues for tasks that everyone does. (but ask Suzan Hoca about it in the upcoming lecture.)
 * About Personal Fav Repos:
 - Split your text into paragraphs for it to be more readable.
@@ -43,3 +41,4 @@ Attendees:
 - add links to personal wikis and home page wiki etc.
 - no `:` at headers
 * Closed issues that were still open
+* Added a `tracker` label as it seemed necessary.

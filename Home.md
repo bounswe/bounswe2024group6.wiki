@@ -8,7 +8,7 @@ See our [💬 Communication Plan](https://github.com/bounswe/bounswe2024group6/w
 ## 🛠️ About Our Project
 Stay tuned for details about our project...
 
-## 👤 Members
+## 👤 Team Members
 | Member             | Personal Wiki & Effort |
 |--------------------|------------------------|
 | Oktay Özel         |                        |

@@ -3,7 +3,7 @@
 ## 👤 Team Members
 * Oktay Özel 
 * Aras Taşçı 
-* Yunus Emre Özdemir 
+* [Yunus Emre Özdemir](./Personal-Wiki-&-Effort:-Yunus-Emre-Özdemir) 
 * Kaan Yolcu 
 * Elif Nur Deniz 
 * Eymen Çeliktürk 

@@ -1,7 +1,7 @@
 ## Welcome to the bounswe2024group6 wiki!
 
 ## 👥 About Us
-We are junior or senior Computer Engineering students at Boğaziçi University. We are taking the CmpE 352: Fundamentals of Software Engineering course together. We will document our coursework in this repository.
+We are junior/senior Computer Engineering students at Boğaziçi University. We are taking the CmpE 352: Fundamentals of Software Engineering course together. We will document our coursework in this repository.
 
 See our [💬 Communication Plan](https://github.com/bounswe/bounswe2024group6/wiki/Communication-Plan)
 

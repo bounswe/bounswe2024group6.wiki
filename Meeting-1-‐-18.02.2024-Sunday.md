@@ -1,5 +1,5 @@
 ## Meeting Information:
-Date: 18/04/2024 - Sunday
+Date: 18/02/2024 - Sunday
 
 Time: 13:00 – 14:30
 

@@ -20,10 +20,10 @@ Attendees:
 * Kaan Yolcu
 
 ## Topics:
-* Edit Personal Favourite Repo Page. +
-* Determine How to Construct Bio and Efforts Page +
-* Edit Home Page + 
-* Update README.md +
+* Edit Personal Favourite Repo Page. 
+* Determine How to Construct Bio and Efforts Page 
+* Edit Home Page
+* Update README.md
 * Talk about Issues still open
 
 ## Outcome:
@@ -33,7 +33,7 @@ Attendees:
 - Talk about the benefits of the repos rather than what looks/seems nice.
 - Maybe talk about the repo's structure, how they handle the issues and how they organized the wikis etc.
 * We will have the following convention about tracking issue progress: the assignee will have another person to keep track of issue progress.
-* Utilize the status: done label as follows: the assignee will label the issue as `status: done` when he/she thinks he/she completes it, then the tracker can convert it back to `status: in progress` if it seems appropriate.
+* Utilize the `status: done` label as follows: the assignee will label the issue as `status: done` when he/she thinks he/she completes it, then the tracker can convert it back to `status: in progress` if it seems appropriate.
 * Determined Personal Wiki template. 
 * About Home Page:
 - Add contributors and their respective personal wiki links.

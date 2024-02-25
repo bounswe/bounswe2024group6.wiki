@@ -1,6 +1,7 @@
 ## Welcome to the bounswe2024group6 wiki!
 
 ## 👥 About Us
+See our [💬 Communication Plan](https://github.com/bounswe/bounswe2024group6/wiki/Communication-Plan)
 
 ## 🛠️ About Our Project
 
@@ -17,9 +18,6 @@
 | Battal Hazar       |                        |
 | Halil Özkan        |                        |
 | Ebru Özçakı        |                        |
-
-## Organization
-[💬 Communication Plan](https://github.com/bounswe/bounswe2024group6/wiki/Communication-Plan)
 
 ## 📅 Meetings
 | Date       | Notes |

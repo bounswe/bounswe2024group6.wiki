@@ -21,10 +21,10 @@
 
 ## NAME SURNAME's Weekly Personal Effort Journal
 ### Week 1: February 13 - February 19
-1-Participated the first meeting.
-2-Created issue labels.
-3-Created my personal effort page.
-4-Written my favorite repository.
+1.Participated the first meeting.
+2.Created issue labels.
+3.Created my personal effort page.
+4.Written my favorite repository.
 
 ### Week 2 :  February 20 - February 26 
 1. Participated the weekly meeting.

@@ -6,11 +6,13 @@
 
 ## Skills
 * Having programming skills in Python, C, C++, and Java
-* Experi
-* Algorithms and Data Structures knowledge
+* Knowledge at Solidity, Spring Boot 
+* Algorithms and Data Structures 
 
 ## Hobbies
-
+* Bodybuilding
+* Watching Movies , Reading Books
+* Playing Football
 
 ## Contact 
 * Email: 

@@ -2,16 +2,17 @@
 
 
 ## About
-
+3rd-grade Computer Engineering Student at Bogazici University. Enjoying coding and 
 
 ## Skills
 * Having programming skills in Python, C, C++, and Java
-* Knowledge at Solidity, Spring Boot 
+* Knowledge of Solidity, Spring Boot 
+* Some little experience at Quantitative Trading
 * Algorithms and Data Structures 
 
 ## Hobbies
 * Bodybuilding
-* Watching Movies , Reading Books
+* Watching Movies, Reading Books
 * Playing Football
 
 ## Contact 

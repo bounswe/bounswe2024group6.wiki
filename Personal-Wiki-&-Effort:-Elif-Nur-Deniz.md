@@ -1,4 +1,4 @@
-<img src="https://github.com/bounswe/bounswe2024group6/assets/70893987/5ce6b412-2201-40e6-9351-38372e83b3f1" width=30% />
+<img src="https://github.com/bounswe/bounswe2024group6/assets/70893987/5ce6b412-2201-40e6-9351-38372e83b3f1" width=40% />
 
 
 ## About

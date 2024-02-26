@@ -1,4 +1,5 @@
-**---PHOTO---**
+<img src="https://github.com/bounswe/bounswe2024group6/assets/70893987/5ce6b412-2201-40e6-9351-38372e83b3f1" width=20% />
+
 
 ## About
 I'm a 3rd grade student in Boğaziçi University. I am very passionate about my major and have great time management skills.

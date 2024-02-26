@@ -15,7 +15,7 @@ I'm a 3rd grade student in Boğaziçi University. I am very passionate about my 
 * Traveling & hiking
 
 ## Contact 
-* Email: elif.deniz@std.bogazici.edu.tr
+* Email: elif.deniz@std.bogazici.edu.tr | elfnrdeniz@gmail.com
 * Linkedin: [Elif Nur Deniz](https://www.linkedin.com/in/elifnurdeniz/)
 
 ## NAME SURNAME's Weekly Personal Effort Journal

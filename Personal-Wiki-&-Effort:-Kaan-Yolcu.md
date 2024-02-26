@@ -20,13 +20,13 @@
 
 ## NAME SURNAME's Weekly Personal Effort Journal
 ### Week 1: February 13 - February 19
-1. Joined the weekly meeting.
-2. Created my personal effort page.
-3. Created a page to add the repositories that we like and added mines.
-4. Studied git.
+1-Participated the first meeting.
+2-Created issue labels.
+3-Created my personal effort page.
+4-Written my favorite repository.
 
 ### Week 2 :  February 20 - February 26 
-1. Joined the weekly meeting.
+1. Participated the weekly meeting.
 2. Updated personal wiki & effort page.
-3. Tracked team members' updates on favourite repositories.
-4. Updated my own favourite repository.
+3. Tracked team members' Personal wiki & Effort pages
+4. Updated the repository that I liked most.

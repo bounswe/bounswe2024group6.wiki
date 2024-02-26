@@ -4,7 +4,7 @@
 * Oktay Özel 
 * Aras Taşçı 
 * [Yunus Emre Özdemir](./Personal-Wiki-&-Effort:-Yunus-Emre-Özdemir) 
-* Kaan Yolcu 
+* [Kaan Yolcu](./Personal-Wiki-&-Effort:-Kaan-Yolcu)
 * [Elif Nur Deniz](./Personal-Wiki-&-Effort:-Elif-Nur-Deniz)
 * Eymen Çeliktürk 
 * Anıl Köse 

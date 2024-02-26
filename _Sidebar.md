@@ -5,7 +5,7 @@
 * Aras Taşçı 
 * [Yunus Emre Özdemir](./Personal-Wiki-&-Effort:-Yunus-Emre-Özdemir) 
 * Kaan Yolcu 
-* Elif Nur Deniz 
+* [Elif Nur Deniz](./Personal-Wiki-&-Effort:-Elif-Nur-Deniz)
 * Eymen Çeliktürk 
 * Anıl Köse 
 * Battal Hazar 

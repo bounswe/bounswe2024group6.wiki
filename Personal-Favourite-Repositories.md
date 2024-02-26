@@ -3,6 +3,12 @@ This page is for the github repositories we want to share.
 * This is a repository for hundreds of Leetcode problems. There are effective solutions to related problems. The solutions are mostly written in Java and some are in other languages such as Python, Cpp. 
 * The page is very simple and it does not have a wiki page or any open issues. The solutions are categorized based on the topic of the question. 
 * It is great for developers who are interested in algorithms. I sometimes get help from this repository while solving questions on Leetcode.
+
+## [Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap) - Elif Nur Deniz
+* This repository is for the roadmap.sh site. It is a huge community that creates interactive guides for developers in many fields. They share road-maps, best practises used in the sector, educative resources and answers to individual's questions. 
+* They have a detailed README file and they continuously keep on updating the project. There are many recently opened issues and many closed ones. Developers can contribute individually to the project if they like. 
+* This page is good for navigating your path and advancing your skills whether you are a beginner or an experienced developer.
+
 ## [Chunky](https://github.com/pop4959/Chunky) - Aras Taşçı
 This repo is for a program that pre-generates chunks in Minecraft. Normally you would have an origin point for players in a Minecraft server to spawn at the start and as players explore the world, the server generates chunks which haven't been generated yet and in the vicinity of the player, in real-time. Doing this real-time causes the server to stutter and the players to experience lag. By pre-generating an arbitrary amount of chunks (as much as you like) you eliminate that overhead which causes frustration to players. I like this repository because it made me think that simple ideas and little details can make big differences in user experience.
 

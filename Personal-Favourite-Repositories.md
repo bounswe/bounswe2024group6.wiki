@@ -27,3 +27,6 @@ This is a Machine Learning library developed and maintained by Hugging Face and 
 ## [Chess](https://github.com/niklasf/python-chess) - Battal HAZAR
 
 This repository is a game code for chess in pyhton. I choose it because I love playing chess and be curious how to make the game in background. It has good documentations for us.
+
+## [Flutter GetX](https://github.com/jonataslaw/getx) - Anıl Köse
+GetX is a state management library for flutter. It makes state management pretty straightforward. Apart from state management, it provides several features like navigation, data persistence, internationalization. In flutter, previously mentioned tasks usually require pretty much boilerplate code, however with GetX it boils down to a single line of code. It has documentation over 15 languages. Even though there is a single person maintaining the repo, there are hundreds of contributors. 

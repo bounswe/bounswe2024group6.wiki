@@ -24,7 +24,7 @@
 * Update README.md
 * Talk about Issues still open
 
-## Outcome
+## Action Items
 * From now on, everyone will open their own issues for tasks that everyone does. (but ask Suzan Hoca about it in the upcoming lecture.)
 * About Personal Fav Repos:
 - Split your text into paragraphs for it to be more readable.

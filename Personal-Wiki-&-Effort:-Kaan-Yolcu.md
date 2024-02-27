@@ -19,7 +19,7 @@
 * Email: kaan.yolcu@std.bogazici.edu.tr | kaanyolcu22@gmail.com
 * Linkedin: [Kaan Yolcu](https://www.linkedin.com/in/kaan-yolcu/)
 
-## NAME SURNAME's Weekly Personal Effort Journal
+## KAAN YOLCU's Weekly Personal Effort Journal
 
 ### Week 1: February 13 - February 19
 1. Participated the first meeting.

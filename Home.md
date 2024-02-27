@@ -19,7 +19,7 @@ Stay tuned for details about our project...
 | Eymen Çeliktürk    |                        |
 | Anıl Köse          |                        |
 | Battal Hazar       |                        |
-| Halil Özkan        |                        |
+| Halil Özkan        |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Halil-Özkan)|
 | Ebru Özçakı        |                        |
 
 ## 📅 Meetings

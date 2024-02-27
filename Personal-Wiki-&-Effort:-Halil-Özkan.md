@@ -18,7 +18,7 @@ I'm a 4th grade student in Boğaziçi University. I want to finish my undergrad 
 * Email: halil.ozkan@std.bogazici.edu.tr | halil.ozkan01@icloud.com
 * Linkedin: [Halil Ozkan](https://www.linkedin.com/in/halil-ozkan-175634189/)
 
-## NAME SURNAME's Weekly Personal Effort Journal
+## Weekly Personal Effort Journal
 ## Week 1: February 13 - February 19
 - Attended the first meeting.
 - Contributed the decisions of our wiki structure.

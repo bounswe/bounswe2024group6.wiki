@@ -9,7 +9,7 @@
 * Eymen Çeliktürk 
 * Anıl Köse 
 * Battal Hazar 
-* Halil Özkan 
+* [Halil Özkan](./Personal-Wiki-&-Effort:-Halil-Özkan) 
 * Ebru Özçakı
 
 ## 📅 Meetings

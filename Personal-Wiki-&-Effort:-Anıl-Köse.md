@@ -1,5 +1,4 @@
-
-
+<img src="https://media.licdn.com/dms/image/D4D03AQH6_iFUNnjetg/profile-displayphoto-shrink_800_800/0/1701453638485?e=1714608000&v=beta&t=McuuBNMdLXDsYNpgiuKAfbVu_rC7Kho-Ccdh5wbxWts" width=25% />
 
 ## About
 4th-grade Computer Engineering Student at Bogazici University.
@@ -11,7 +10,7 @@
 * Algorithms and Data Structures 
 
 ## Hobbies
-* Bass Guitar, Baglama
+* Playing Bass Guitar, Baglama
 * Learning new languages and cultures
 * Ice Skating
 

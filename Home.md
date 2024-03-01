@@ -12,7 +12,7 @@ Stay tuned for details about our project...
 | Member             | Personal Wiki & Effort |
 |--------------------|------------------------|
 | Oktay Özel         |                        |
-| Aras Taşçı         |                        |
+| Aras Taşçı         |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Efforts:-Aras-Taşçı)|
 | Yunus Emre Özdemir |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Yunus-Emre-Özdemir)|
 | Kaan Yolcu         |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Kaan-Yolcu)|                      
 | Elif Nur Deniz     |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Elif-Nur-Deniz)|

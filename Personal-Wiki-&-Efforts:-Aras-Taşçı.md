@@ -7,7 +7,6 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 - Game Development with Unity
 - C/C++
 - OpenGL
-- Consistently supporting Fenerbahce without mental breakdowns
 
 ## Hobbies
 - Playing video games. (mainly Rocket League and CS2 recently)

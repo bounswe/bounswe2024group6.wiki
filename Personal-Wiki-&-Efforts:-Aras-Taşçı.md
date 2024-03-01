@@ -1,4 +1,4 @@
-**---PHOTO---**
+![image](https://github.com/bounswe/bounswe2024group6/assets/24993956/16c4748d-1beb-4dda-8986-67b726a95904)
 
 ## About
 Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ Bogazici University. My recent areas of interest are game engine and game development.

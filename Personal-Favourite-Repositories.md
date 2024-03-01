@@ -10,7 +10,12 @@ This page is for the github repositories we want to share.
 * This page is good for navigating your path and advancing your skills whether you are a beginner or an experienced developer.
 
 ## [Chunky](https://github.com/pop4959/Chunky) - Aras Taşçı
-This repo is for a program that pre-generates chunks in Minecraft. Normally you would have an origin point for players in a Minecraft server to spawn at the start and as players explore the world, the server generates chunks which haven't been generated yet and in the vicinity of the player, in real-time. Doing this real-time causes the server to stutter and the players to experience lag. By pre-generating an arbitrary amount of chunks (as much as you like) you eliminate that overhead which causes frustration to players. I like this repository because it made me think that simple ideas and little details can make big differences in user experience.
+- This repo is for a program that pre-generates chunks in Minecraft. Normally you would have an origin point for players in a Minecraft server to spawn at the start and as players explore the world, the server generates chunks which haven't been generated yet and in the vicinity of the player, in real-time. Doing this real-time causes the server to stutter and the players to experience lag. By pre-generating an arbitrary amount of chunks (as much as you like) you eliminate that overhead which causes frustration to players. 
+- I like this repository because it made me think that simple ideas and little details can make big differences in user experience.
+- The README is simple and concise. It doesn't bore the reader with unnecessary details.
+- The project is nicely organized, you can see it just by hovering over the code.
+- The repo owner is quick to respond to opened issues and is constantly receiving and accepting pull requests.
+- The Wiki is very descriptive and is successful in painting a clear picture in the reader's mind as to how to use the program, and acting as a good reference.
 
 ## [ccxt/ccxt](https://github.com/ccxt/ccxt) - Halil Ozkan
 CCXT (CryptoCurrency eXchange Trading Library) is a popular open-source cryptocurrency trading library available on GitHub and it is one of my favorite cause of its speed, reliability and ease-of-use. It's a JavaScript/TypeScript library for cryptocurrency trading and market data analysis, providing unified APIs (Application Programming Interfaces) for various cryptocurrency exchanges. It helps to give orders to top crypto-currency markets.

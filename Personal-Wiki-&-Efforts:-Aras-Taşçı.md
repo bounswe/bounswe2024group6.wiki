@@ -1,4 +1,5 @@
-![image](https://github.com/bounswe/bounswe2024group6/assets/24993956/16c4748d-1beb-4dda-8986-67b726a95904)
+<img src="https://github.com/bounswe/bounswe2024group6/assets/24993956/69afd5bb-8258-4995-939c-4600b6ecce12" alt="a glorifying statue of an emperor and Hadrian at his side." width="400"/>
+
 
 ## About
 Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ Bogazici University. My recent areas of interest are game engine and game development.

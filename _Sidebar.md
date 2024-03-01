@@ -2,7 +2,7 @@
 
 ## 👤 Team Members
 * Oktay Özel 
-* Aras Taşçı 
+* [Aras Taşçı](./Personal-Wiki-&-Efforts:-Aras-Taşçı) 
 * [Yunus Emre Özdemir](./Personal-Wiki-&-Effort:-Yunus-Emre-Özdemir) 
 * [Kaan Yolcu](./Personal-Wiki-&-Effort:-Kaan-Yolcu)
 * [Elif Nur Deniz](./Personal-Wiki-&-Effort:-Elif-Nur-Deniz)

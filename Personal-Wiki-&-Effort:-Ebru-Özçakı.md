@@ -1,7 +1,7 @@
 
 
 ## About
-I am a junior computer engineering student at Boğaziçi University and interested in Object Oriented Programming, Digital Design, Climate Crisis and Sustainable Living. I am enthusiastic about taking responsibilities and teamwork.
+I am a junior computer engineering student at Boğaziçi University and interested in Object Oriented Programming, Digital Design, Climate Crisis and Sustainable Living.
 
 ## Skills
 * Java, C++, JavaScript, Python, MATLAB
@@ -19,8 +19,8 @@ I am a junior computer engineering student at Boğaziçi University and interest
 * Swimming
 
 ## Contact 
-Email: ebru.ozcaki@boun.edu.tr
-Linkedin: [https://www.linkedin.com/in/ebruozcaki/](https://www.linkedin.com/in/ebruozcaki/)
+* Email: ebru.ozcaki@boun.edu.tr
+* Linkedin: [https://www.linkedin.com/in/ebruozcaki/](https://www.linkedin.com/in/ebruozcaki/)
 
 ## Ebru Özçakı's Weekly Personal Effort Journal
 ### Week 1: February 13 - February 19

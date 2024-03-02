@@ -20,7 +20,7 @@ Stay tuned for details about our project...
 | Anıl Köse          |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-An%C4%B1l-K%C3%B6se)|
 | Battal Hazar       |                        |
 | Halil Özkan        |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Halil-Özkan)|
-| Ebru Özçakı        |                        |
+| Ebru Özçakı        |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Ebru-Özçakı)                        |
 
 ## 📅 Meetings
 | Date       | Notes |

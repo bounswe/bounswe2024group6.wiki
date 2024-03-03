@@ -10,11 +10,11 @@ Sports
 eymenesad123@gmail.com
 ## Eymen Celikturk's Weekly Personal Effort Journal
 ### Week 1: February 13 - February 19
-Attended the first meeting.
-Created my own personal effort page.
-Documented my favourite repo.
+* Attended the first meeting.
+* Created my own personal effort page.
+* Documented my favourite repo.
 
 ### Week 2 :  February 20 - February 26 
-Attended the weekly meeting.
-Edited my favourite repository.
-Created my personal wiki and efforts page.
+* Attended the weekly meeting.
+* Edited my favourite repository.
+* Created my personal wiki and efforts page.

@@ -8,11 +8,13 @@ Java Python C++ Spring Django Next.js
 Sports 
 ## Contact 
 eymenesad123@gmail.com
-## NAME SURNAME's Weekly Personal Effort Journal
+## Eymen Celikturk's Weekly Personal Effort Journal
 ### Week 1: February 13 - February 19
-1. Example Task is done.
-2. Project report on XYZ is written.
+Attended the first meeting.
+Created my own personal effort page.
+Documented my favourite repo.
 
 ### Week 2 :  February 20 - February 26 
-1. Example Task is done.
-2. Project report on XYZ is written.
+Attended the weekly meeting.
+Edited my favourite repository.
+Created my personal wiki and efforts page.

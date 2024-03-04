@@ -26,7 +26,9 @@ This is a repository for a language model which is trained for Turkish Language.
 
 ## [Awesome Systematic Trading](https://github.com/paperswithbacktest/awesome-systematic-trading?tab=readme-ov-file#strategies) - Kaan Yolcu
 
-This repository is a comprehensive collection of resources for individuals interested in systematic trading, also known as quantitative trading. It includes 97 libraries and packages for research and live trading, providing tools and frameworks for developing trading strategies. Additionally, the repository contains 696 strategies described by institutional and academic sources, offering various ideas and approaches for trading. For those looking to learn more, there are 55 recommended books suitable for beginners and professionals alike. Furthermore, the repository features 23 videos and interviews, providing perspectives from experts in the field. Lastly, the repository includes links to blogs and courses that can further help to develop knowledge in algorithmic trading.
+*This repository is a complete resource hub for systematic (quantitative) trading enthusiasts. It features 97 libraries and packages for both research and live trading, alongside 696 strategies from institutional and academic sources. Additionally, it offers 55 books for all levels, 23 expert videos and interviews, and links to blogs and courses to deepen understanding in algorithmic trading.
+* I like this repository because it is a guide for beginners to learning trading systematics and developing strategies. Also it teaches the coding of fundamentals of trading systems.
+* 
 
 
 ## [idata Notifier](https://github.com/cetingokhan/idata_notifier) - Eymen Çeliktürk

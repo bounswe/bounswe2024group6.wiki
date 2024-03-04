@@ -1,13 +1,13 @@
 ## Meeting Information:
-Date: 03/03/2024 - Monday
+**Date:** 03/03/2024 - Monday
 
-Time: 10:45 – 11:30
+**Time:** 10:45 – 11:30
 
-Context: Discord
+**Context:** Discord
 
-Host: Elif Nur Deniz
+**Host:** Elif Nur Deniz
 
-Attendees:
+**Attendees:**
 * Anıl Köse
 * Aras Taşçı
 * Battal Hazar

@@ -2,12 +2,23 @@
 
 ## About
 
+I am a senior Computer Engineering student at Boğaziçi University, currently working as a data science intern at a commercial bank in Istanbul.
 
 ## Skills
 
 ## Hobbies
 
+Mountaineering
+Scuba Diving
+Sewing 
+Lindy Hop
+
+
 ## Contact 
+
+You can contact me by dropping an e-mail.
+
+mail address : mail.oktayozel@gmail.com
 
 ## NAME SURNAME's Weekly Personal Effort Journal
 ### Week 1: February 13 - February 19
@@ -15,5 +26,6 @@
 2. Project report on XYZ is written.
 
 ### Week 2 :  February 20 - February 26 
-1. Example Task is done.
-2. Project report on XYZ is written.
+1. Joined weekly meeting.
+2. Created my Personal Wiki & Effort page.
+3. Arranged links accorginly in the wiki page of the group.

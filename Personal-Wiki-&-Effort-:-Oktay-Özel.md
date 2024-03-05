@@ -2,16 +2,14 @@
 
 ## About
 
-I am a senior Computer Engineering student at Boğaziçi University, currently working as a data science intern at a commercial bank in Istanbul.
-
-## Skills
+I am a senior Computer Engineering student at Boğaziçi University, currently working as a data science intern at a commercial bank in Istanbul. I have a strong interest in Economics and Data also.
 
 ## Hobbies
 
-Mountaineering
-Scuba Diving
-Sewing 
-Lindy Hop
+* Mountaineering
+* Scuba Diving
+* Sewing 
+* Lindy Hop
 
 
 ## Contact 

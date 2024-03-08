@@ -1,30 +1,31 @@
-## Meeting Information
-**Date:** 25/02/2024 - Sunday
+## 📢 Meeting Information
 
-**Time:** 15.00 – 16.20
+| 📅 Date | 🕐 Time | ⏲️ Duration | 📍 Context | 👤 Host |
+|---|---|---|---|---|
+| February 25th, 2024, Sunday | 15:00 | 1h 20m | Discord | Aras Taşçı |
 
-**Context:** Discord
+## 👤 Attendees
+| ❔ | 👤 Member             |
+|---|----------------------|
+| ⚫️ | Anıl Köse            |
+| 🟢 | Aras Taşçı           |
+| 🟢 | Battal Hazar         |
+| ⚫️ | Oktay Özel           |
+| ⚫️ | Ebru Özçakı          |
+| 🟢 | Eymen Esad Çeliktürk |
+| 🟢 | Elif Nur Deniz       |
+| 🟢 | Yunus Emre Özdemir   |
+| 🟢 | Halil Özkan          |
+| 🟢 | Kaan Yolcu           |
 
-**Host:** Aras Taşçı
-
-## Attendees
-
-* Aras Taşçı
-* Battal Hazar
-* Eymen Esad Çeliktürk
-* Elif Nur Deniz
-* Halil Özkan
-* Yunus Emre Özdemir
-* Kaan Yolcu
-
-## Topics
+## 💬 Topics:
 * Edit Personal Favourite Repo Page. 
 * Determine How to Construct Bio and Efforts Page 
 * Edit Home Page
 * Update README.md
 * Talk about Issues still open
 
-## Action Items
+## 📌 Outcomes:
 * From now on, everyone will open their own issues for tasks that everyone does. (but ask Suzan Hoca about it in the upcoming lecture.)
 * About Personal Fav Repos:
 - Split your text into paragraphs for it to be more readable.
@@ -42,3 +43,12 @@
 - no `:` at headers
 * Closed issues that were still open
 * Added a `tracker` label as it seemed necessary.
+
+## 🚀 Action Items:
+| 🚀 Action             | 👤 Assigned to              | ❗️ Deadline              | Issue              |
+|--------------------|------------------------|------------------------|------------------------|
+| Action Item |  Assignee      | Date | Issue Link |
+| Action Item |  Assignee      | Date | Issue Link |
+| Action Item |  Assignee      | Date | Issue Link |
+| Action Item |  Assignee      | Date | Issue Link |
+| Action Item |  Assignee      | Date | Issue Link |

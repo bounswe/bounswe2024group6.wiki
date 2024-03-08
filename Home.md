@@ -33,5 +33,7 @@ Stay tuned for details about our project...
 [⭐️ Our Favourite Repositories](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Favourite-Repositories)
 
 ## 📋 Templates
-[👤 Personal Wiki & Effort Template](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort-Template)
-[📅 Meeting Notes Template](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-Notes-Template)
+| Template |
+|---|
+| [👤 Personal Wiki & Effort Template](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort-Template) |
+| [📅 Meeting Notes Template](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-Notes-Template) |

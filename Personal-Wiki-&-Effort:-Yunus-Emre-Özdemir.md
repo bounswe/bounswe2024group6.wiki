@@ -34,3 +34,6 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 
 ### Week 4 :  February 5 - March 11 
 1. Created my personal wiki page.
+2. Updated my personal favourite repository description.
+3. Created the new meeting notes template.
+4. Updated the first three meeting's notes according to the new template.

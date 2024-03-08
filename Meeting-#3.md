@@ -5,16 +5,18 @@
 | March 4th, 2024, Monday | 10:45 | 45m | Discord | Elif Nur Deniz |
 
 ## 👤 Attendees
-- [x] Anıl Köse
-- [x] Aras Taşçı
-- [x] Battal Hazar
-- [x] Oktay Özel
-- [x] Ebru Özçakı
-- [x] Eymen Esad Çeliktürk
-- [x] Elif Nur Deniz
-- [x] Yunus Emre Özdemir
-- [x] Halil Özkan
-- [x] Kaan Yolcu
+| ❔ | 👤 Member             |
+|---|----------------------|
+| 🟢 | Anıl Köse            |
+| 🟢 | Aras Taşçı           |
+| 🟢 | Battal Hazar         |
+| 🟢 | Oktay Özel           |
+| 🟢 | Ebru Özçakı          |
+| 🟢 | Eymen Esad Çeliktürk |
+| 🟢 | Elif Nur Deniz       |
+| 🟢 | Yunus Emre Özdemir   |
+| 🟢 | Halil Özkan          |
+| 🟢 | Kaan Yolcu           |
 
 ## 💬 Topics:
 * Divided research tasks of the week.

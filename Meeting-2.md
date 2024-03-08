@@ -47,8 +47,10 @@
 ## 🚀 Action Items:
 | 🚀 Action             | 👤 Assigned to              | ❗️ Deadline              | Issue              |
 |--------------------|------------------------|------------------------|------------------------|
-| Action Item |  Assignee      | Date | Issue Link |
-| Action Item |  Assignee      | Date | Issue Link |
-| Action Item |  Assignee      | Date | Issue Link |
-| Action Item |  Assignee      | Date | Issue Link |
-| Action Item |  Assignee      | Date | Issue Link |
+| Determine a personal wiki template |  Attendees      | March 3rd, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/10) |
+| Restructure Home Page |  Yunus Emre Özdemir      | March 3rd, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/11) |
+| Organize README |  Eymen Esad Çeliktürk      | March 3rd, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/15) |
+| Create Personal Wiki Page |  Everyone      | March 3rd, 2024 | Separate |
+| Update Favourite Repo Description |  Everyone      | March 3rd, 2024 | Separate |
+| Check the progress of personal favourite repository texts |  Elif Nur Deniz      | March 3rd, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/12) |
+| Keep track of the personal wiki progress  |  Kaan Yolcu      | March 3rd, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/13) |

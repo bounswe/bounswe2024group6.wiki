@@ -29,8 +29,8 @@
 ## 🚀 Action Items:
 | 🚀 Action             | 👤 Assigned to              | ❗️ Deadline              | Issue              |
 |--------------------|------------------------|------------------------|------------------------|
-| Action Item |  Assignee      | Date | [Issue Link]() |
-| Action Item |  Assignee      | Date | [Issue Link]() |
-| Action Item |  Assignee      | Date | [Issue Link]() |
-| Action Item |  Assignee      | Date | [Issue Link]() |
-| Action Item |  Assignee      | Date | [Issue Link]() |
+| Action Item |  Assignee      | Date | Issue Link |
+| Action Item |  Assignee      | Date | Issue Link |
+| Action Item |  Assignee      | Date | Issue Link |
+| Action Item |  Assignee      | Date | Issue Link |
+| Action Item |  Assignee      | Date | Issue Link |

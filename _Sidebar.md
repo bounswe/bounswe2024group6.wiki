@@ -13,9 +13,9 @@
 * [Ebru Özçakı](./Personal-Wiki-&-Effort:-Ebru-Özçakı)
 
 ## 📅 Meetings
-* [Meeting #1](./Meeting-1-%E2%80%90-18.02.2024-Sunday)
-* [Meeting #2](./Meeting-2-%E2%80%90-25.02.2024-Sunday)
-* [Meeting #3](./Meeting-3-‐-04.03.2024-Monday)
+* [Meeting 1](./Meeting-1)
+* [Meeting 2](./Meeting-2)
+* [Meeting 3](./Meeting-3)
 
 ## 🔬 Research
 * [Our Favourite Repos](./Personal-Favourite-Repositories)

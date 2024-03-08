@@ -30,7 +30,7 @@ Stay tuned for details about our project...
 | 04.03.2024 | [Notes](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-3-%E2%80%90-04.03.2024-Monday) |
 
 ## 🔬 Research
-[Our Favourite Repositories](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Favourite-Repositories)
+[⭐️ Our Favourite Repositories](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Favourite-Repositories)
 
 ## 📋 Templates
 [Personal Wiki & Effort Template](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort-Template)

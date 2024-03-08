@@ -30,8 +30,11 @@
 ## 🚀 Action Items:
 | 🚀 Action             | 👤 Assigned to              | ❗️ Deadline              | Issue              |
 |--------------------|------------------------|------------------------|------------------------|
-| Action Item |  Assignee      | Date | Issue Link |
-| Action Item |  Assignee      | Date | Issue Link |
-| Action Item |  Assignee      | Date | Issue Link |
-| Action Item |  Assignee      | Date | Issue Link |
-| Action Item |  Assignee      | Date | Issue Link |
+| Create determined issue labels |  Aras Taşçı      | February 25th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/1) |
+| Advance in Git and Explore and Mention Your Favorite Repositories |  Everyone      | February 25th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/2) |
+| Create Personal Effort Page in Wiki |  Everyone      | February 25th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/3) |
+| Create Weekly Effort Template |  Oktay Özel      | February 25th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/4) |
+| Create Meeting Note Template and Generate the First Meeting Note |  Anıl Köse      | February 25th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/5) |
+| Organising Wiki Sidebar |  Aras Taşçı      | February 25th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/6) |
+| Creating a Page For Personal Favourite Repositories |  Elif Nur Deniz      | February 25th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/7) |
+| update README |  Oktay Özel      | February 25th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/9) |

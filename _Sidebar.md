@@ -22,6 +22,6 @@
 
 ## 📋 Templates
 * [Personal Wiki & Effort](./Personal-Wiki-&-Effort-Template)
-
+* [Meeting Notes](.//Meeting-Notes-Template)
 
 

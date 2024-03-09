@@ -27,8 +27,12 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 - Created my own personal effort page.
 - Documented my favourite repo.
 
-### Week 2 :  February 20 - February 26 
+### Week 2:  February 20 - February 26 
 1. Attended and hosted the weekly meeting.
 2. Created discussed issues at the meeting.
 3. Edited my favourite repository.
 4. Created my **personal wiki and efforts** page.
+
+### Week 3: February 27 - March 4
+1. Attended the weekly meeting.
+2. Got my task about researching mobile app development.

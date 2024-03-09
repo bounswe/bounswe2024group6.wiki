@@ -19,7 +19,7 @@
 
 ## 🔬 Research
 * [Our Favourite Repos](./Personal-Favourite-Repositories)
-* [Domain Analysis](./Domain Analysis)
+* [Domain Analysis](./Domain-Analysis)
 ## 📋 Templates
 * [Personal Wiki & Effort](./Personal-Wiki-&-Effort-Template)
 * [Meeting Notes](.//Meeting-Notes-Template)

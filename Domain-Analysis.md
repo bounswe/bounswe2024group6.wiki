@@ -9,3 +9,11 @@
 * Here is a brief look at what is a [web application](https://www.youtube.com/watch?v=lYbATjjjDxM).
 * And this is a tutorial for detailed steps for developing a [web application](https://www.youtube.com/watch?v=nu_pCVPKzTk&t=2s).
 
+# Mobile Application Development
+* The definition of mobile application development is given as `the process of making software for smartphones, tablets and digital assistants, most commonly for the Android and iOS operating systems` by [IBM](https://www.ibm.com/topics/mobile-application-development).
+
+* If you look to ship the application to multiple mobile platforms (most probably Android and iOS), you might go for an all-native approach and create different codebases for different platforms and use OS-specific APIs and programming languages to build a powerful, performant application (using Swift for iOS app development would be a good example). Or you might want to adopt a write-once-use-anywhere approach to speed up the development process. Apps developed using this approach are called `hybrid apps` and they are usually built using platform independent languages such as JavaScript, HTML, and CSS.
+* Mobile app developers usually take advantage of powerful frameworks to increase their workflow. [React Native](https://reactnative.dev), for example, is a popular UI framework.
+* The developers should also take into account that mobile devices come in every size and have varying technical specs and ensure that the app is fully-functional (both interactivity and performance-wise) in every possible mobile device.
+* The developers must also take into account that mobile devices, although having improved drastically within the years, are still being run on battery with scarce resources. Therefore, mobile applications must be as light as possible, putting as less pressure on the hardware as possible.
+

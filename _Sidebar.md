@@ -20,6 +20,8 @@
 ## 🔬 Research
 * [Our Favourite Repos](./Personal-Favourite-Repositories)
 * [Domain Analysis](./Domain-Analysis)
+* [Git as a Version Management System](./Git-as-a-Version-Management-System)
+
 ## 📋 Templates
 * [Personal Wiki & Effort](./Personal-Wiki-&-Effort-Template)
 * [Meeting Notes](.//Meeting-Notes-Template)

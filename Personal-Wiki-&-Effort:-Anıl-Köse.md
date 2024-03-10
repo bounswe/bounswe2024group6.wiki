@@ -29,3 +29,6 @@
 1. Updated the personal wiki & effort page.
 2. Added my favorite repository to the favorite repository list.
 
+### Week 3 :  February 7 - March 4
+1. Joined the weekly meeting.
+2. Started researching Wikidata and Wikidata API.

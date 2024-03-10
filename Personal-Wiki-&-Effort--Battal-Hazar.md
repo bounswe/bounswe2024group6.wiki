@@ -1,4 +1,4 @@
-
+![WhatsApp Görsel 2024-03-10 saat 14 30 03_e8841b91](https://github.com/bounswe/bounswe2024group6/assets/115145926/f77e3282-50a9-4025-a013-8ad5d2c03b64)
 ## About
 I'm a 3rd grade computer engineering student in Boğaziçi University(My 5th year at school. I changed my major from EEE) . I am very curios and ambitious.I love uncertain things, I live life without planning.
 

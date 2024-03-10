@@ -8,7 +8,7 @@
 * [Elif Nur Deniz](./Personal-Wiki-&-Effort:-Elif-Nur-Deniz)
 * [Eymen Çeliktürk](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Efforts:-Eymen-Çeliktürk)
 * [Anıl Köse](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-%26-Effort%3A-An%C4%B1l-K%C3%B6se)
-* Battal Hazar 
+* [Battal Hazar](./Personal-Wiki-&-Effort--Battal-Hazar) 
 * [Halil Özkan](./Personal-Wiki-&-Effort:-Halil-Özkan) 
 * [Ebru Özçakı](./Personal-Wiki-&-Effort:-Ebru-Özçakı)
 

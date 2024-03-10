@@ -1,4 +1,4 @@
-<img src="https://github.com/bounswe/bounswe2024group6/assets/115145926/f77e3282-50a9-4025-a013-8ad5d2c03b64" width=25% />
+<img src="https://github.com/bounswe/bounswe2024group6/assets/115145926/4df4aec7-ed47-4f01-8fd1-0915a186e916" width=25% />
 
 ## About
 I'm a 3rd grade computer engineering student in Boğaziçi University(My 5th year at school. I changed my major from EEE) . I am very curios and ambitious.I love uncertain things, I live life without planning.

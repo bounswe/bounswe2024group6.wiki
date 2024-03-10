@@ -51,6 +51,7 @@ This repository significantly simplifies the process of finding open appointment
 * This repository is a chess library for Python game code. I choose it because I love playing chess and be curious how to make the game in background.. I prefer python at programming. It has good documentations for us
 * The main page is a little bit complicated. There is a lot of python code. Validity of moves in the game, keeping notation, ending the game, etc. It looks a bit disorganized because there are so many people contributing to it. However, it is usefull for game lover programmers.
 * It has good issue page but they dont use usually labels. It is a negative point. They also dont have wiki page. All of code is in the main page.
+* The README provides all necessary sources for those who need some part of such trading systems that can be found easily and shortly.
 
 ## [Flutter GetX](https://github.com/jonataslaw/getx) - Anıl Köse
 GetX is a state management library for flutter. It makes state management pretty straightforward. Apart from state management, it provides several features like navigation, data persistence, internationalization. In flutter, previously mentioned tasks usually require pretty much boilerplate code, however with GetX it boils down to a single line of code. 

@@ -53,6 +53,7 @@ Source: [European Data](https://data.europa.eu/en/publications/datastories/linki
 ## Additional Resources
 * A great collection of resources on [Linked Data](https://www.w3.org/wiki/LinkedData) from W3C Wiki.
 * MDN Web Docs on [HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP).
+* Apache Jena's [SPARQL Tutorial](https://jena.apache.org/tutorials/sparql.html).
 
 
 # Wikidata and Wikidata API Research

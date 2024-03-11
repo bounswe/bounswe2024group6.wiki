@@ -34,8 +34,17 @@ Aim: Data needs to be accessible and available in a standardised format.
 > HTTP: A set of rules for transferring data over the internet. It is the basis of communication between web servers and web browsers.
 
 ### 3. When someone looks up a URI, provide useful information using the RDF and SPARQL standards
+* We need a standard format to represent the data and to use standard query language to find its metadata (information about the data).
+> RDF: Resource description framework is a data model currently considered as a standard way to describe data. It defines relationships between data objects using ‘triples’, based on the subject–predicate–object structure which we know from our human language.
+
+<img src="https://data.europa.eu/sites/default/files/img/media/image2.jpg" width=65% />
+
+> SPARQL: A standardised query language to retrieve and manipulate data stored in RDF format.
+* With SPARQL, you can search in multiple data sources in one go using SPARQL endpoints.
+* The results of SPARQL queries can be returned in multiple formats, including RDF.
 
 ### 4. Include links to other URIs to discover more things
+* Adding more links between pieces of data allows us to discover relationships, gives data more context and meaning and ultimately allows us to find more information.
 
 Source: [European Data](https://data.europa.eu/en/publications/datastories/linking-data-what-does-it-mean)
 

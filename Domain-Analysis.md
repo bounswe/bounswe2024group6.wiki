@@ -37,7 +37,7 @@ Aim: Data needs to be accessible and available in a standardised format.
 * We need a standard format to represent the data and to use standard query language to find its metadata (information about the data).
 > RDF: Resource description framework is a data model currently considered as a standard way to describe data. It defines relationships between data objects using ‘triples’, based on the subject–predicate–object structure which we know from our human language.
 
-<img src="https://data.europa.eu/sites/default/files/img/media/image2.jpg" width=65% />
+<img src="https://data.europa.eu/sites/default/files/img/media/image2.jpg" width=100% />
 
 > SPARQL: A standardised query language to retrieve and manipulate data stored in RDF format.
 * With SPARQL, you can search in multiple data sources in one go using SPARQL endpoints.

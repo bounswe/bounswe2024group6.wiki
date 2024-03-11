@@ -19,7 +19,7 @@ Above given distribution is of course not the single method to do it. There are 
 
 It should be created in the beginning of project, not in the middle or not in the end.
 
-**Steps of creating Responsibility Assignment Matrix: **
+### Steps of creating Responsibility Assignment Matrix:
 
 1- Identify the team members that are going to work on the project.
 2- Identify the deliverables and define their borders extensively.

@@ -25,6 +25,8 @@ Aim: Data needs to be accessible and available in a standardised format.
 
 ## Four Principles of Linked Data
 
+There are several features of linked data that allow it to interlink with other data. The inventor of the World Wide Web, Tim Berners-Lee, outlined four principles to define them.
+
 ### 1. Use URIs as names for things
 > URI: Uniform Resource Identifier is a sequence of characters which can give a unique name to virtually anything – digital online content, a real object or an abstract concept.
 * URIs allow us to distinguish things and recognize things which are the same.

@@ -18,3 +18,9 @@
 * The developers must also take into account that mobile devices, although having improved drastically within the years, are still being run on battery with scarce resources. Therefore, mobile applications must be as light as possible, putting as less pressure on the hardware as possible.
 
 # Linked Data and SPARQL Semantic Queries
+
+Aim: Data needs to be accessible and available in a standardised format.
+
+> Linked Data: A set of design principles for publishing structured machine-readable data that allow to link it with other data.
+
+Source: [European Data](https://data.europa.eu/en/publications/datastories/linking-data-what-does-it-mean)

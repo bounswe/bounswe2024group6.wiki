@@ -30,8 +30,10 @@ Stay tuned for details about our project...
 | 04.03.2024 | [Notes](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-3) |
 
 ## 🔬 Research
-[⭐️ Our Favourite Repositories](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Favourite-Repositories)
-[🔍 Domain Analysis](https://github.com/bounswe/bounswe2024group6/wiki/Domain-Analysis)
+| Research                     |
+|------------------------------|
+| [⭐️ Our Favourite Repositories](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Favourite-Repositories) |
+| [🔍 Domain Analysis](https://github.com/bounswe/bounswe2024group6/wiki/Domain-Analysis)            |
 
 ## 📋 Templates
 | Template |

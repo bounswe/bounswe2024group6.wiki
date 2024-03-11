@@ -31,6 +31,7 @@ Stay tuned for details about our project...
 
 ## 🔬 Research
 [⭐️ Our Favourite Repositories](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Favourite-Repositories)
+[🔍 Domain Analysis](https://github.com/bounswe/bounswe2024group6/wiki/Domain-Analysis)
 
 ## 📋 Templates
 | Template |

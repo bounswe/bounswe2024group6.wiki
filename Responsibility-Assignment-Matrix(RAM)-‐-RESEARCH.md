@@ -7,8 +7,8 @@ The most important resource in a project coordination is human, so we need to ma
 <img width="545" alt="ram-template" src="https://github.com/bounswe/bounswe2024group6/assets/57640531/e990f50e-088b-4a16-9c02-9d8546b7d718">
 
 Here you can see a Responsibility Assignment Matrix Example (Source: [StakeHolderMap](https://www.stakeholdermap.com/project-templates/responsibility-assignment-template.html))
-
-
+` `  
+` `  
 
 Responsiblity Assignment Matrices are also known as RACI Matrix. Here RACI is the abbreviation of Responsible, Accountable, Consulted, Informed. It is basically used to clarify that who is working which part of the project in teams doing a whole task in distributed parts. Here it is very important to clearly express the borders of the subtasks.
 

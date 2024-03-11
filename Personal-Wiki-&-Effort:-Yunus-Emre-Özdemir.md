@@ -37,3 +37,4 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 2. Updated my personal favourite repository description.
 3. Created the new meeting notes template.
 4. Updated the first three meeting's notes according to the new template.
+5. Did a research on Linked Data and SPARQL Semantic Queries and documented my research on the [Domain Analysis](https://github.com/bounswe/bounswe2024group6/wiki/Domain-Analysis) page under the Research section of the wiki.

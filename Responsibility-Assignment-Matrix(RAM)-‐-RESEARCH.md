@@ -8,6 +8,8 @@ The most important resource in a project coordination is human, so we need to ma
 
 Here you can see a Responsibility Assignment Matrix Example (Source: [StakeHolderMap](https://www.stakeholdermap.com/project-templates/responsibility-assignment-template.html))
 
+
+
 Responsiblity Assignment Matrices are also known as RACI Matrix. Here RACI is the abbreviation of Responsible, Accountable, Consulted, Informed. It is basically used to clarify that who is working which part of the project in teams doing a whole task in distributed parts. Here it is very important to clearly express the borders of the subtasks.
 
 * **R - Responsible:** Responsible is the person or multiple persons who are in charge of execution of the task.
@@ -21,9 +23,9 @@ It should be created in the beginning of project, not in the middle or not in th
 
 ### Steps of creating Responsibility Assignment Matrix:
 
-1- Identify the team members that are going to work on the project.
-2- Identify the deliverables and define their borders extensively.
-3- Meet the team members and discuss who can assume responsbility on which tasks.
-4- Create Responsibility Assignment Matrix and share with team members.
+1. Identify the team members that are going to work on the project.
+2. Identify the deliverables and define their borders extensively.
+3. Meet the team members and discuss who can assume responsibility on which tasks.
+4. Create Responsibility Assignment Matrix and share with team members.
 
 Note That: There are online tools and websites that are helpful creating those tables.

@@ -23,4 +23,13 @@ Aim: Data needs to be accessible and available in a standardised format.
 
 > Linked Data: A set of design principles for publishing structured machine-readable data that allow to link it with other data.
 
+## Four Principles of Linked Data
+
+1. Use URIs as names for things
+2. Use HTTP URIs so that people can look up those names
+3. When someone looks up a URI, provide useful information using the RDF and SPARQL standards
+4. Include links to other URIs to discover more things
+
 Source: [European Data](https://data.europa.eu/en/publications/datastories/linking-data-what-does-it-mean)
+
+## Additional Resources

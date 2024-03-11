@@ -36,3 +36,7 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 ### Week 3: February 27 - March 4
 1. Attended the weekly meeting.
 2. Got my task about researching mobile app development.
+### Week 3: March 5 - March 11
+1. Attended the weekly meeting.
+2. Written outcomes of domain analysis research on mobile app development.
+

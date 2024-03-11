@@ -51,3 +51,5 @@ There are several features of linked data that allow it to interlink with other 
 Source: [European Data](https://data.europa.eu/en/publications/datastories/linking-data-what-does-it-mean)
 
 ## Additional Resources
+* A great collection of resources on [Linked Data](https://www.w3.org/wiki/LinkedData) from W3C Wiki.
+* MDN Web Docs on [HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP).

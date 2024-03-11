@@ -32,6 +32,7 @@ Stay tuned for details about our project...
 ## 🔬 Research
 | Research                     |
 |------------------------------|
+| [💾 Git as a Version Management System](https://github.com/bounswe/bounswe2024group6/wiki/Git-as-a-Version-Management-System) |
 | [⭐️ Our Favourite Repositories](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Favourite-Repositories) |
 | [🔍 Domain Analysis](https://github.com/bounswe/bounswe2024group6/wiki/Domain-Analysis)            |
 

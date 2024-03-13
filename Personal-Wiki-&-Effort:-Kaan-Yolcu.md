@@ -35,7 +35,7 @@
 
 ### Week 3 :  February 27 - March 4 
 1. Participated the weekly meeting.
+2. Documented web application development.
+3. Updated my personal wiki page.
 
-### Week 3 :  February 27 - March 4 
-1. Participated the weekly meeting.
 

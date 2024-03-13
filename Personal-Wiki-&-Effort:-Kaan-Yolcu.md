@@ -30,5 +30,12 @@
 ### Week 2 :  February 20 - February 26 
 1. Participated the weekly meeting.
 2. Updated personal wiki & effort page.
-3. Tracked team members' Personal wiki & Effort pages
+3. Tracked team members' Personal wiki & Effort pages.
 4. Updated the repository that I liked most.
+
+### Week 3 :  February 27 - March 4 
+1. Participated the weekly meeting.
+
+### Week 3 :  February 27 - March 4 
+1. Participated the weekly meeting.
+

@@ -20,22 +20,32 @@ WORKING ON IT!!!!!!!!!!!!! IGNORE THIS PAGE
 | 🟢 | Kaan Yolcu           |
 
 ## 💬 Topics:
-* Divided research tasks of the week.
-* Talked about how to handle issues.
+* Reminding to update Effort pages to everyone.
+* Deciding to the domain of the assignment.
+* Disscussion about possible topics, elaborating them and analyzing their feasibility.
+* Deciding to the roadmap for the deliverable.
+* Deciding to the next meeting date.
+* Splitting the tasks for the deliverable.
+
+
 
 ## 📌 Outcomes:
-* The meeting host will open the issues discussed at the meeting.
-* The meeting host will be the tracker of the week.
+* Everyone is going to update their effort pages.
+* We picked the topic as Architectural Styles among the topic list: Music, Architectural Styles, Video Games, Football and Eurovision.
+* Spokesperson(Oktay) is going to inform Suzan Hoca and assistant of the class about the  domain selection and deliver our questions. 
+* We are going to complete given tasks until Friday night and gather again in order to catch up with the requirement deadline.
+* We are going to meet again on Saturday morning.
 
 ## 🚀 Action Items:
 | 🚀 Action             | 👤 Assigned to              | ❗️ Deadline              | Issue              |
 |--------------------|------------------------|------------------------|------------------------|
-| Do a research about Responsibility Assignment Matrix |  Oktay Özel       | March 10th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/28) |
-| Document the Github research of the first week |  Ebru Özçakı - Elif Nur Deniz      | March 10th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/36) |
-| Do a research about Wikidata and Wikidata API |  Anıl Köse       | March 10th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/29)  |
-| Do a research about Linked Data and SPARQL semantic queries | Battal Hazar - Yunus Emre Özdemir       | March 10th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/30) |
-| Do a research about Mobile application development |  Aras Taşçı       |  March 10th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/31) |
-| Do a research about Web application development |  Kaan Yolcu       |  March 10th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/32)  |
-| Do a research about Application Programming Interface (API) use and development |  Eymen Çeliktürk - Halil Özkan    | March 10th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/33) |
-| Tracking the tasks of the week |  Elif Nur Deniz       | March 10th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/34) |
-| Create a template for meeting notes |  Yunus Emre Özdemir       | March 10th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/35)  |
+|Create a RACI-RAM Matrix  | Yunus Emre Özdemir       | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/28) |
+| Create a banner for the homepage and make it look more beautiful |  Ebru Özçakı      | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/36) |
+|Perform an analysis of the selected domain by examining related software systems. Document your observations of their features specifically noting what is missing. | Aras Taşçı| March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/29)  |
+| Create 5 scenearios for the project and document them | Eymen Çeliktürk      | March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/30) |
+| Work on user requirements of the project and document them in a way presented in lecture slides.| Oktay Özel      |  March 10th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/31) |
+| Work on system requirements of the project and document them in a way presented in lecture slides. |  Anıl Köse      |  March 10th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/32)  |
+| Work on non-functional requirements of the project and document them in a way presented in lecture slides. |  Kaan Yolcu      | March 10th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/33) |
+| Tracking the tasks of the week |  Oktay Özel      | March 10th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/34) |
+| Create a template for Glossary and define some keywords as example. |  Elif Nur Deniz     | March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/35)  |
+| Think about question for elicitation part and document them. |   Elif Nur Deniz         | March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/35)  |

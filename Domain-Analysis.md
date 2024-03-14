@@ -91,10 +91,10 @@ Resources to delve deeper into Sparql:
 
 Note that you can find code versions of your Sparql queries in several programming languages like Python, Java, Javascript and so forth by clicking </>Code button in Wikidata Query Service after making a successful query.
 
-### Responsibility Assignment Matrix(RAM) Research
+#  Responsibility Assignment Matrix(RAM) Research
 
 
-**What is a Responsibility Assignment Matrix?**
+## What is a Responsibility Assignment Matrix?
 
 The most important resource in a project coordination is human, so we need to maintain our labor correctly and make everything clear in project management. It is very important everyone to know what they are doing and what they are not doing. Here Responsibility Assignment Matrix comes in. It is a powerful tool in project management.
 

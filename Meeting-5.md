@@ -46,6 +46,6 @@ WORKING ON IT!!!!!!!!!!!!! IGNORE THIS PAGE
 | Work on user requirements of the project and document them in a way presented in lecture slides.| Oktay Özel      |  March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/31) |
 | Work on system requirements of the project and document them in a way presented in lecture slides. |  Anıl Köse      |  March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/32)  |
 | Work on non-functional requirements of the project and document them in a way presented in lecture slides. |  Kaan Yolcu      | March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/33) |
-| Tracking the tasks of the week |  Oktay Özel      | March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/34) |
-| Create a template for Glossary and define some keywords as example. |  Elif Nur Deniz     | March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/35)  |
-| Think about question for elicitation part and document them. |   Elif Nur Deniz         | March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/35)  |
+| Tracking the tasks of the week |  Oktay Özel      | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/34) |
+| Create a template for Glossary and define some keywords as example. |  Elif Nur Deniz     | March 18th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/35)  |
+| Think about question for elicitation part and document them. |   Elif Nur Deniz         | March 18th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/35)  |

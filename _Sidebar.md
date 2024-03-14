@@ -17,6 +17,8 @@
 * [Meeting 2](./Meeting-2)
 * [Meeting 3](./Meeting-3)
 * [Meeting 4](./Meeting-4)
+* [Meeting 5](./Meeting-5)
+
 ## 🔬 Research
 * [Git as a Version Management System](./Git-as-a-Version-Management-System)
 * [Our Favourite Repos](./Personal-Favourite-Repositories)

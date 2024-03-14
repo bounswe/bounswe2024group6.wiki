@@ -39,13 +39,13 @@ WORKING ON IT!!!!!!!!!!!!! IGNORE THIS PAGE
 ## 🚀 Action Items:
 | 🚀 Action             | 👤 Assigned to              | ❗️ Deadline              | Issue              |
 |--------------------|------------------------|------------------------|------------------------|
-|Create a RACI-RAM Matrix  | Yunus Emre Özdemir       | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/28) |
-| Create a banner for the homepage and make it look more beautiful. Update the missing parts|  Ebru Özçakı      | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/36) |
-|Perform an analysis of the selected domain by examining related software systems. Document your observations of their features specifically noting what is missing. | Aras Taşçı| March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/29)  |
-| Create 5 scenearios for the project and document them | Eymen Çeliktürk      | March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/30) |
-| Work on user requirements of the project and document them in a way presented in lecture slides.| Oktay Özel  , Halil Özkan   |  March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/31) |
-| Work on system requirements of the project and document them in a way presented in lecture slides. |  Anıl Köse ,Battal Hazar     |  March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/32)  |
-| Work on non-functional requirements of the project and document them in a way presented in lecture slides. |  Kaan Yolcu      | March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/33) |
-| Tracking the tasks of the week |  Oktay Özel      | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/34) |
-| Create a template for Glossary and define some keywords as example. |  Elif Nur Deniz     | March 18th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/35)  |
-| Think about question for elicitation part and document them. |   Elif Nur Deniz         | March 18th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/35)  |
+|Create a RACI-RAM Matrix  | Yunus Emre Özdemir       | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/41) |
+| Create a banner for the homepage and make it look more beautiful. Update the missing parts|  Ebru Özçakı      | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/42) |
+|Perform an analysis of the selected domain by examining related software systems. Document your observations of their features specifically noting what is missing. | Aras Taşçı| March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/42)  |
+| Create 5 scenearios for the project and document them | Eymen Çeliktürk      | March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/43) |
+| Work on user requirements of the project and document them in a way presented in lecture slides.| Oktay Özel  , Halil Özkan   |  March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/44) |
+| Work on system requirements of the project and document them in a way presented in lecture slides. |  Anıl Köse ,Battal Hazar     |  March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/45)  |
+| Work on non-functional requirements of the project and document them in a way presented in lecture slides. |  Kaan Yolcu      | March 17th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/46) |
+| Tracking the tasks of the week |  Oktay Özel      | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/47) |
+| Create a template for Glossary and define some keywords as example. |  Elif Nur Deniz     | March 18th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/48)  |
+| Think about question for elicitation part and document them. |   Elif Nur Deniz         | March 18th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/49)  |

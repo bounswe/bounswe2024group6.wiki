@@ -30,3 +30,16 @@ I'm a 3rd grade student in Boğaziçi University. I am very passionate about my 
 2. Updated personal wiki & effort page.
 3. Tracked team members' updates on favourite repositories.
 4. Updated my own favourite repository.
+
+### Week 3 :  February 27 - March 4
+1. Joined the weekly meeting.
+
+### Week 4 :  March 5 - March 11 
+1. Hosted the weekly meeting.
+2. Did my own research.
+3. Tracked team members' researches of the week and gave feedback when necessary.
+4. Created issues that where determined in the meeting and created Meeting Notes 3 page.
+5. Joined another meeting to discuss about our project.
+
+### Week 5 :  March 12 - March 18
+1. Joined the weekly meeting.

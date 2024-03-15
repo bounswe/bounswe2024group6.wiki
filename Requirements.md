@@ -9,12 +9,17 @@
 1.1.1 Sign-up Requirements
 Users shall provide their unique username.
 Users shall provide their secure password.
-Users shall provide their 
+Users shall provide their e-mail adresses.
+Users shall provide another e-mail adress for recovery.
+Users shall verify their e-mail adress.
 
-1.1.2 Sign-in Requirements 
 
-* 1.1.1.1 Users shall be create account for system.
-* 1.1.1.1.1 Users should select unique username for their account.
+1.1.2 Sign-in / Sign-out Requirements 
+Users should be able to recover their password given their e-mail.
+Users shall be able to log in to their profile given credentials.
+Users should be able to change their passwords.
+Users shall be able to log out from their profiles and continue with guest user account.
+
 * 1.1.1.1.2 Users should select email and password for registration.
 
 1.1.3 Log-in Requirements

@@ -19,24 +19,20 @@ Users shall verify their e-mail adress.
 
 </details>
 
-
-1.1.1 Sign-up Requirements
-Users shall provide their unique username.
-Users shall provide their secure password.
-Users shall provide their e-mail adresses.
-Users shall provide another e-mail adress for recovery.
-Users shall verify their e-mail adress.
-
-
-1.1.2 Sign-in / Sign-out Requirements 
+<details>
+<summary>1.1.2 Sign-in / Sign-out Requirements</summary>
+<br>
 Users should be able to recover their password given their e-mail.
 Users shall be able to log in to their profile given credentials.
 Users should be able to change their passwords.
 Users shall be able to log out from their profiles and continue with guest user account.
 
+</details>
 
 
-1.1.3 Guest requirements
+<details>
+<summary>1.1.3 Guest requirements</summary>
+<br>
 Guests represents people using system without log-in.
 Guests should be able to see users posts.
 Guests shouldn't be able to post.
@@ -45,9 +41,13 @@ Guests shouldn't be able to comment.
 Guests shouldn't be able to like.
 Guests shouldn't be able to personal message.
 Guests should have an empty avatar in the profile section.
+</details>
 
-1.1.4 Profile Requirements
 
+
+<details>
+<summary>1.1.4 Profile Requirements</summary>
+<br>
 Only Users should have a profile
 A profile shall have an initial avatar.
 A profile shall have biography section.
@@ -58,9 +58,18 @@ A profile should keep track of likes.
 A profile shall keep track of previous posts.
 A profile should include a message box.
 A profile should store previous messages.
+</details>
 
 
-1.1.5 User Interaction Requirements
+<details>
+<summary>1.1.5 User Interaction Requirements</summary>
+<br>
+
+</details>
+
+
+
+
 
 
 -------------------------------------------------------------------------------------------

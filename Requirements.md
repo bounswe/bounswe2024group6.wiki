@@ -20,20 +20,22 @@ Users shall be able to log in to their profile given credentials.
 Users should be able to change their passwords.
 Users shall be able to log out from their profiles and continue with guest user account.
 
-* 1.1.1.1.2 Users should select email and password for registration.
 
-1.1.3 Log-in Requirements
 
-* 1.1.2.1 Registered users shall log-in with username/email and password.
-* 1.1.2.2 Users shall log-out from system.
-* 1.1.2.3 Users shall change their password if they forgot it with using email authentication.
+1.1.3 Guest requirements
+Guests represents people using system without log-in.
+Guests should be able to see users posts.
+Guests shouldn't be able to post.
+Guests shouldn't be able to bookmark.
+Guests shouldn't be able to comment.
+Guests shouldn't be able to like.
+Guests shouldn't be able to personal message.
+Guests should have an empty avatar in the profile section.
 
-1.1.4 Guest requirements
-* 1.1.3.1 Guests represents people using system without log-in.
-* 1.1.3.2 Guests could see users posts.
-* 1.1.3.3 Guests cannot post
+1.1.4 Profile Requirements
 
-1.1.5 Profile Requirements
+Only Users should have profile
+Profile 
 
 1.1.5 User Interaction Requirements
 

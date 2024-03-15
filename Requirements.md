@@ -65,10 +65,10 @@
 
 </details>
 
-
 <details>
 <summary>1.1.5 User Interaction Requirements</summary>
 <br>
+
 * Users shall be able to view other users profiles.
 * Users shall be able to bookmark a post.
 * Users shall be able to view posts.

@@ -11,21 +11,22 @@
 <summary>1.1.1 Sign-up Requirements</summary>
 <br>
 
-Users shall provide their unique username.
-Users shall provide their secure password.
-Users shall provide their e-mail adresses.
-Users shall provide another e-mail adress for recovery.
-Users shall verify their e-mail adress.
+* Users shall provide their unique username.
+* Users shall provide their secure password.
+* Users shall provide their e-mail adresses.
+* Users shall provide another e-mail adress for recovery.
+* Users shall verify their e-mail adress.
 
 </details>
 
 <details>
 <summary>1.1.2 Sign-in / Sign-out Requirements</summary>
 <br>
-Users should be able to recover their password given their e-mail.
-Users shall be able to log in to their profile given credentials.
-Users should be able to change their passwords.
-Users shall be able to log out from their profiles and continue with guest user account.
+
+* Users should be able to recover their password given their e-mail.
+* Users shall be able to log in to their profile given credentials.
+* Users should be able to change their passwords.
+* Users shall be able to log out from their profiles and continue with guest user account.
 
 </details>
 
@@ -33,14 +34,16 @@ Users shall be able to log out from their profiles and continue with guest user 
 <details>
 <summary>1.1.3 Guest requirements</summary>
 <br>
-Guests represents people using system without log-in.
-Guests should be able to see users posts.
-Guests shouldn't be able to post.
-Guests shouldn't be able to bookmark.
-Guests shouldn't be able to comment.
-Guests shouldn't be able to like.
-Guests shouldn't be able to personal message.
-Guests should have an empty avatar in the profile section.
+
+* Guests represents people using system without log-in.
+* Guests should be able to see users posts.
+* Guests shouldn't be able to post.
+* Guests shouldn't be able to bookmark.
+* Guests shouldn't be able to comment.
+* Guests shouldn't be able to like.
+* Guests shouldn't be able to personal message.
+* Guests should have an empty avatar in the profile section.
+
 </details>
 
 
@@ -48,16 +51,18 @@ Guests should have an empty avatar in the profile section.
 <details>
 <summary>1.1.4 Profile Requirements</summary>
 <br>
-Only Users should have a profile
-A profile shall have an initial avatar.
-A profile shall have biography section.
-A profile should let the user to update its avatar.
-A profile should let the user to update the biography.
-A profile shall keep track of bookmarks.
-A profile should keep track of likes.
-A profile shall keep track of previous posts.
-A profile should include a message box.
-A profile should store previous messages.
+
+* Only Users should have a profile
+* A profile shall have an initial avatar.
+* A profile shall have biography section.
+* A profile should let the user to update its avatar.
+* A profile should let the user to update the biography.
+* A profile shall keep track of bookmarks.
+* A profile should keep track of likes.
+* A profile shall keep track of previous posts.
+* A profile should include a message box.
+* A profile should store previous messages.
+
 </details>
 
 

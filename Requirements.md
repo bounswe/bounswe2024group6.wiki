@@ -6,6 +6,20 @@
 ## 1. Functional Requirements
 -----------------------------------------------------------
 ### 1.1 User Requirements
+
+<details>
+<summary>1.1.1 Sign-up Requirements</summary>
+<br>
+
+Users shall provide their unique username.
+Users shall provide their secure password.
+Users shall provide their e-mail adresses.
+Users shall provide another e-mail adress for recovery.
+Users shall verify their e-mail adress.
+
+</details>
+
+
 1.1.1 Sign-up Requirements
 Users shall provide their unique username.
 Users shall provide their secure password.
@@ -34,8 +48,17 @@ Guests should have an empty avatar in the profile section.
 
 1.1.4 Profile Requirements
 
-Only Users should have profile
-Profile 
+Only Users should have a profile
+A profile shall have an initial avatar.
+A profile shall have biography section.
+A profile should let the user to update its avatar.
+A profile should let the user to update the biography.
+A profile shall keep track of bookmarks.
+A profile should keep track of likes.
+A profile shall keep track of previous posts.
+A profile should include a message box.
+A profile should store previous messages.
+
 
 1.1.5 User Interaction Requirements
 

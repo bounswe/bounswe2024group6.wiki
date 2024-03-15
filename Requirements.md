@@ -44,6 +44,25 @@ Profile
 
 ### 1.2 System Requirements
 
+1.2.1 Searching and Sorting Requirements 
+* Users should be able to search for architectural trends using keywords or specific queries.
+* Allow users to sort search results based on relevance, date, popularity, or other relevant factors.
+*Provide options to filter search results based on criteria such as time period, geographical location, architectural style, etc.
+* Implement functionality to save search history for users and provide an option to revisit previous searches.
+
+1.2.2 Integration Requirements
+* Integrate with the Wikidata API to fetch relevant data about architectural trends, ensuring proper handling of API requests and responses.
+* Implement caching mechanisms to optimize performance and reduce the load on the Wikidata API by storing frequently accessed data locally.
+
+1.2.3 Post Requirements
+* A post can contain 3 sections: Style, Architect, Building.
+* Under Style Section, there will be relevant information about stylistic part of that building.
+* Under Architect Section, there will be general information, which trend s(he) is associated with and an image of the architect.
+* Under Building Section, there will be information about the building and a picture.
+* At the bottom of the page, there will be a map showing the location of the building
+* Posts can be liked and disliked
+
+
 ## 2. Non-functional Requirements
 ### 2.1 Availability and Reliability Requirements
 * Compatibility with popular web browsers like Google Chrome , Safari is ensured for the project. 

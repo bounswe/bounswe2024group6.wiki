@@ -72,12 +72,15 @@
 Users shall be able to view other users profiles.
 Users shall be able to bookmark a post.
 Users shall be able to view posts.
-Users shall be able to query a search.
+Users shall be able to query a search giving an architect name.
+Users shall be able to query a search giving an building name.
+Users shall be able to query a search giving an architectural-style name.
 Users shall be able to comment to the posts.
 Users shall be able to like posts.
 Users shall be able to bookmark posts.
 Users shall be able to see the locations on the posts via google maps.
 Users shall be able to navigate to the related pages from a single page.
+
 
 </details>
 

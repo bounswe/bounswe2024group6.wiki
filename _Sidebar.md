@@ -23,7 +23,6 @@
 * [Git as a Version Management System](./Git-as-a-Version-Management-System)
 * [Our Favourite Repos](./Personal-Favourite-Repositories)
 * [Domain Analysis](./Domain-Analysis)
-* [Application Programming Interface (API)](https://github.com/bounswe/bounswe2024group6/wiki/Application-Programming-Interface-(API)-Use-and-Development)
 
 
 ## 📋 Templates

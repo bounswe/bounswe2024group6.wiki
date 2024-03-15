@@ -27,3 +27,15 @@
 1.1.5 Post Requirements
 
 ### 1.2 System Requirements
+
+## 2. Non-functional Requirements
+### 2.1 Availability and Reliability Requirements
+* Compatibility with popular web browsers like Google Chrome , Safari is ensured for the project. 
+* The project should be available in English.
+* The system should be designed to restore functionality within one hour following any unexpected system disruptions
+*
+### 2.2 Performance
+* The system shall respond to requests within 1 seconds.
+* The system is capable of handling up to 5000 requests per second
+
+

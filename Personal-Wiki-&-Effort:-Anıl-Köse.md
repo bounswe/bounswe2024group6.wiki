@@ -29,6 +29,15 @@
 1. Updated the personal wiki & effort page.
 2. Added my favorite repository to the favorite repository list.
 
-### Week 3 :  February 7 - March 4
+### Week 3 :  February 27 - March 4
 1. Joined the weekly meeting.
 2. Started researching Wikidata and Wikidata API.
+
+### Week 4 :  March 5 - March 11
+1. Joined the weekly meeting.
+2. Finished my research and created an informative page. [Issue 29](https://github.com/bounswe/bounswe2024group6/issues/29)
+
+### Week 5 : March 12 - March 18
+1. Joined the weekly meeting.
+2. Contributed to the project decision process.
+2. Completed the System Requirements of the project. [Issue 45](https://github.com/bounswe/bounswe2024group6/issues/45)

@@ -28,6 +28,7 @@ Stay tuned for details about our project...
 | 18.02.2024 | [Notes](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-1) |
 | 25.02.2024 | [Notes](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-2) |
 | 04.03.2024 | [Notes](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-3) |
+| 04.03.2024 | [Notes](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-4) |
 
 ## 🔬 Research
 | Research                     |

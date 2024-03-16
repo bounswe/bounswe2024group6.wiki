@@ -162,7 +162,7 @@
 </details>
 
 <details>
-<summary>Performance</summary>
+<summary>2.3 Performance</summary>
 <br>
 
 * The system shall respond to requests within 3 seconds.

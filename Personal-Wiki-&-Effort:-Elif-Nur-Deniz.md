@@ -43,3 +43,7 @@ I'm a 3rd grade student in Boğaziçi University. I am very passionate about my 
 
 ### Week 5 :  March 12 - March 18
 1. Joined the weekly meeting.
+2. Searched for previous years' milestones to understand the assignment better.
+3. Prepared glossary for the requirements page.
+4. Prepared elicitation questions to make project details more clear.
+5. Created a table for everyone to add their contributions to the first milestone.

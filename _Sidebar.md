@@ -21,8 +21,9 @@
 * [Meeting 6](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-6)
 ## 💻 Project
 * [Requirements](./Requirements)
-* [Elicitation Questions](Elicitation-Questions)
+* [Elicitation Questions](./Elicitation-Questions)
 * [Project Plan](https://github.com/bounswe/bounswe2024group6/wiki/Project-Plan)
+* [Work Done By Each Member](./Work-Done-By-Each-Member)
 
 
 ## 🔬 Research

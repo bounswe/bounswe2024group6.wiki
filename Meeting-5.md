@@ -49,3 +49,4 @@ WORKING ON IT!!!!!!!!!!!!! IGNORE THIS PAGE
 | Tracking the tasks of the week |  Oktay Özel      | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/47) |
 | Create a template for Glossary and define some keywords as example. |  Elif Nur Deniz     | March 18th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/48)  |
 | Think about question for elicitation part and document them. |   Elif Nur Deniz         | March 18th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/49)  |
+|Create a Mock-Up for our SIM|  Yunus Emre Özdemir, Oktay Özel        | March 18th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/49)  |

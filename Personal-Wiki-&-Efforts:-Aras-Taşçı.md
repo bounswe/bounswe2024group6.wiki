@@ -46,14 +46,14 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 | Attended the weekly meeting.       |                         |     70 mins     |
 |  Researched about mobile app development.      | [#31](https://github.com/bounswe/bounswe2024group6/issues/31)                        |     30 mins     |
 
-### Week 3: March 5 - March 11
+### Week 4: March 5 - March 11
 
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 | Attended the weekly meeting.       |                         |     70 mins     |
 | Written outcomes of domain analysis research on mobile app development. | [#31](https://github.com/bounswe/bounswe2024group6/issues/31)  | 40 mins         |
 
-### Week 4: March 12 - March 18
+### Week 5: March 12 - March 18
 
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|

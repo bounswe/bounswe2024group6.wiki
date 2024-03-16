@@ -34,3 +34,4 @@
 | Project Plan |  Kaan Yolcu-Halil Özkan      | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/42) |
 | Template and table for Work Done | Elif Nurd Deniz | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/50)  |
 | Evaluation of tools and processes | Battal Hazar | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/50)  |
+| Create a banner for the homepage and make it look more beautiful. Update the missing parts|  Ebru Özçakı-Yunus Emre Özdemir      | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/42) |

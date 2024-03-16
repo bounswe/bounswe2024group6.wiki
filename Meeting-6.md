@@ -26,3 +26,11 @@
 * Everyone will complete their research tasks by this monday.
 * Execute the issues.
 * Everyone will contribute to report.
+
+## 🚀 Action Items:
+| 🚀 Action             | 👤 Assigned to              | ❗️ Deadline              | Issue              |
+|--------------------|------------------------|------------------------|------------------------|
+| Executive Summary  | Oktay Özel-Aras Taşçı-Anıl Köse       | March 18th, 2024 | [Issue] |
+| Project Plan |  Kaan Yolcu-Halil Özkan      | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/42) |
+| Template and table for Work Done | Elif Nurd Deniz | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/50)  |
+| Evaluation of tools and processes | Battal Hazar | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/50)  |

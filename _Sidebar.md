@@ -22,6 +22,7 @@
 ## 💻 Project
 * [Requirements](./Requirements)
 * [Elicitation Questions](Elicitation-Questions)
+* [Project Plan](https://github.com/bounswe/bounswe2024group6/wiki/Project-Plan)
 
 
 ## 🔬 Research

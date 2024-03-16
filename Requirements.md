@@ -114,19 +114,26 @@
 
 ## 2. Non-functional Requirements
 ### 2.1 Availability and Reliability Requirements
-* Compatibility with popular web browsers like Google Chrome , Safari is ensured for the project. 
 * The project should be available in English.
 * The system should be designed to restore functionality within one hour following any unexpected system disruptions
 * If an issue arises, the platform is expected to resume operation within a maximum downtime of 2 hours.
-### 2.2 Performance
+* The platform must be capable of accommodating a minimum of 100 simultaneous user actions.
+### 2.2 Compatibility
+* Compatibility with popular web browsers like Google Chrome, Safari is ensured for the project. 
+* The users shall be able to enter the system from a smartphone, tablet.
+### 2.3 Performance
 * The system shall respond to requests within 3 seconds.
 * The system is capable of handling up to 5000 requests per second
 * The platform must maintain a minimum uptime of 99%.
-### 2.3 Security
+### 2.4 Security
 * Passwords maintained in the system's database will be secured through encryption.
 * Personal information of users must be concealed from other members
 * Should be used strong passwords for user accounts, combining letters, numbers, and symbols
 * The system will utilize the HTTPS protocol.
 * Unique and valid emails should be used.
+## 2.5 Database
+* The system will store user information, user histories, and user preferences in the database.
+* The information within the database should support updates.
+* The database structure will prioritize efficiency
 
 

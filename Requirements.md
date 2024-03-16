@@ -131,7 +131,7 @@
 * Should be used strong passwords for user accounts, combining letters, numbers, and symbols
 * The system will utilize the HTTPS protocol.
 * Unique and valid emails should be used.
-## 2.5 Database
+### 2.5 Database
 * The system will store user information, user histories, and user preferences in the database.
 * The information within the database should support updates.
 * The database structure will prioritize efficiency

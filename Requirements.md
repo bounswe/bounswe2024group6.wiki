@@ -1,7 +1,9 @@
 # Project Requirements
 ## Glossary
 * Guest: Uses system without creating account.
-* User: Uses system with log-in after creating account.
+* Registered User: Uses system with log-in after creating account.
+* User: Describes both guest and the registered user.
+
 
 ## 1. Functional Requirements
 -----------------------------------------------------------

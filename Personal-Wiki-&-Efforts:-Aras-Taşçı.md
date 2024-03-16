@@ -26,7 +26,7 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 | Attended the first meeting.        |                        |   90 mins       |
-| Created issue labels.              | [#1](https://github.com/bounswe/bounswe2024group6/issues/1)]                        |    30 mins      |
+| Created issue labels.              | [#1](https://github.com/bounswe/bounswe2024group6/issues/1)                        |    30 mins      |
 | Created my own personal effort page.| [#3](https://github.com/bounswe/bounswe2024group6/issues/3)                     |    20 mins      |
 | Documented my favourite repo.      | [#2](https://github.com/bounswe/bounswe2024group6/issues/2)                       |     30 mins     |
 

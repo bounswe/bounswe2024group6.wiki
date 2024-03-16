@@ -22,21 +22,42 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 ## My Weekly Personal Effort Journal
 
 ### Week 1: February 13 - February 19
-- Attended the first meeting.
-- Created issue labels.
-- Created my own personal effort page.
-- Documented my favourite repo.
 
-### Week 2:  February 20 - February 26 
-1. Attended and hosted the weekly meeting.
-2. Created discussed issues at the meeting.
-3. Edited my favourite repository.
-4. Created my **personal wiki and efforts** page.
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Attended the first meeting.        |                        |   90 mins       |
+| Created issue labels.              | [#1](https://github.com/bounswe/bounswe2024group6/issues/1)]                        |    30 mins      |
+| Created my own personal effort page.| [#3](https://github.com/bounswe/bounswe2024group6/issues/3)                     |    20 mins      |
+| Documented my favourite repo.      | [#2](https://github.com/bounswe/bounswe2024group6/issues/2)                       |     30 mins     |
+
+### Week 2: February 20 - February 26
+
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Attended and hosted the weekly meeting. |       [#14](https://github.com/bounswe/bounswe2024group6/issues/14)            |     80 mins     |
+| Created discussed issues at the meeting. | [#14](https://github.com/bounswe/bounswe2024group6/issues/14)                    |    20 mins      |
+| Edited my favourite repository.     | [#22](https://github.com/bounswe/bounswe2024group6/issues/22)                        |     20 mins     |
+| Created my personal wiki and efforts page.| [#16](https://github.com/bounswe/bounswe2024group6/issues/16)                    |    20 mins      |
 
 ### Week 3: February 27 - March 4
-1. Attended the weekly meeting.
-2. Got my task about researching mobile app development.
+
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Attended the weekly meeting.       |                         |     70 mins     |
+|  Researched about mobile app development.      | [#31](https://github.com/bounswe/bounswe2024group6/issues/31)                        |     30 mins     |
+
 ### Week 3: March 5 - March 11
-1. Attended the weekly meeting.
-2. Written outcomes of domain analysis research on mobile app development.
+
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Attended the weekly meeting.       |                         |     70 mins     |
+| Written outcomes of domain analysis research on mobile app development. | [#31](https://github.com/bounswe/bounswe2024group6/issues/31)  | 40 mins         |
+
+### Week 4: March 12 - March 18
+
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Attended the weekly meeting and the extra meeting, got to meet with people in-person. |                |   140 mins       |
+| Written the related software analysis for the project. | [#50](https://github.com/bounswe/bounswe2024group6/issues/50)            |    90 mins      |
+
 

@@ -3,6 +3,19 @@
 * Guest: Uses system without creating account.
 * Registered User: Uses system with log-in after creating account.
 * User: Describes both guest and the registered user.
+* Admin: A type of users with more authority such as deleting a post.
+* Authentication: The steps of establishing identity and verifying permission to access the platform.
+* Profile Page: A page that collects registered users' own posts.
+* Home Page: An introductory page for a user when they log in to the system. It includes posts of followed users, most popular posts of the week etc.
+* Post: A content which contains information and pictures about an architect, a building or a style.
+* Comment: A content that contains additional information to its related post.
+* Follow: A contact between users in order to view their activities easily.
+* Like: A feature in communication software where the user can express that they like, enjoy or support certain content.
+* Dislike: A feature in communication software where the user can express their dissatisfaction with the content.
+* Misinformation Tag: A tag that can be added to posts which contains false information.
+* Hateful Speech Tag: A tag that can be added to posts which contains hate speech, slang, racist discourses etc.
+* Architect: Professionals trained in the art and science of building design.
+* Architectural Style: A classification of buildings based on a set of characteristics, including overall appearance, method of construction, historic and regional character.
 
 
 ## 1. Functional Requirements

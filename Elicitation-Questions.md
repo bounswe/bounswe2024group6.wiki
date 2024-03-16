@@ -15,3 +15,5 @@
 **8.** Should there be a saved posts section or just liked posts section is enough?
 
 **9.** Should there be a question-answer part of the app? Or should it be a part of posts with a 'question' tag?
+
+**10.** Should there be notifications from the app? What they should be about?

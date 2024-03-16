@@ -31,7 +31,7 @@
 | 🚀 Action             | 👤 Assigned to              | ❗️ Deadline              | Issue              |
 |--------------------|------------------------|------------------------|------------------------|
 | Executive Summary  | Oktay Özel-Aras Taşçı-Anıl Köse       | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/54) |
-| Project Plan |  Kaan Yolcu-Halil Özkan      | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/55 |
+| Project Plan |  Kaan Yolcu-Halil Özkan      | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/55) |
 | Template and table for Work Done | Elif Nur Deniz | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/56)  |
 | Evaluation of tools and processes | Battal Hazar | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/57)  |
 | Create a banner for the homepage and make it look more beautiful. Update the missing parts|  Ebru Özçakı -Yunus Emre Özdemir      | March 19th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/42) |

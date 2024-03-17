@@ -24,7 +24,7 @@
 Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 | Participated the first meeting.   |                        |   90 mins       |
-| Created issue labels.              | [#1](https://github.com/bounswe/bounswe2024group6/issues/1)                        |    30 mins      |
+| Created issue for my first tasks.              | [#1](https://github.com/bounswe/bounswe2024group6/issues/1)                        |    30 mins      |
 |  Created my personal effort page.| [#3](https://github.com/bounswe/bounswe2024group6/issues/3)                     |    20 mins      |
 | Written my favorite repository.     | [#2](https://github.com/bounswe/bounswe2024group6/issues/2)                       |     30 mins     |
 

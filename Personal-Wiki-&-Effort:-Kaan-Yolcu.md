@@ -21,24 +21,43 @@
 
 ## KAAN YOLCU's Weekly Personal Effort Journal
 
-### Week 1: February 13 - February 19
-1. Participated the first meeting.
-2. Created issue labels.
-3. Created my personal effort page.
-4. Written my favorite repository.
+Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Participated the first meeting.   |                        |   90 mins       |
+| Created issue labels.              | [#1](https://github.com/bounswe/bounswe2024group6/issues/1)                        |    30 mins      |
+|  Created my personal effort page.| [#3](https://github.com/bounswe/bounswe2024group6/issues/3)                     |    20 mins      |
+| Written my favorite repository.     | [#2](https://github.com/bounswe/bounswe2024group6/issues/2)                       |     30 mins     |
 
-### Week 2 :  February 20 - February 26 
-1. Participated the weekly meeting.
-2. Updated personal wiki & effort page.
-3. Tracked team members' Personal wiki & Effort pages.
-4. Updated the repository that I liked most.
+### Week 2: February 20 - February 26
 
-### Week 3 :  February 27 - March 4 
-1. Participated the weekly meeting.
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+|  Participated the weekly meeting.|       [#14](https://github.com/bounswe/bounswe2024group6/issues/14)            |     80 mins     |
+|  Updated personal wiki & effort page. | [#14](https://github.com/bounswe/bounswe2024group6/issues/14)                    |    20 mins      |
+|  Tracked team members' Personal wiki & Effort pages.   | [#22](https://github.com/bounswe/bounswe2024group6/issues/22)                        |     20 mins     |
+| Updated the repository that I liked most.| [#16](https://github.com/bounswe/bounswe2024group6/issues/16)                    |    20 mins      |
 
-### Week 4 : March 5 - March 11
-1. Participated the weekly meeting.
-2. Documented web application development.
-3. Updated my personal wiki page.
+### Week 3: February 27 - March 4
+
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Participated the weekly meeting.      |                         |     70 mins     |
+|  Researched about web app development   | [#31](https://github.com/bounswe/bounswe2024group6/issues/31)                        |     30 mins     |
+
+### Week 4: March 5 - March 11
+
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Attended the weekly meeting.       |                         |     70 mins     |
+| Documented web application development. | [#31](https://github.com/bounswe/bounswe2024group6/issues/31)  | 40 mins         |
+| Updated my personal wiki page. |||
+
+### Week 5: March 12 - March 18
+
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+|Attended meetings twice both from Discord and alsı face-to face  |                |   140 mins       |
+| Documented Non-Functional Requirements | [#50](https://github.com/bounswe/bounswe2024group6/issues/50)            |    90 mins      |
+| Created Project Plan from ProjectLibre | [#50](https://github.com/bounswe/bounswe2024group6/issues/50)            |    90 mins      |
 
 

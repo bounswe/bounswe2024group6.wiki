@@ -16,4 +16,4 @@
 
 **9.** Should there be a question-answer part of the app? Or should it be a part of posts with a 'question' tag?
 
-**10.** Should there be notifications from the app? What they should be about?
+**10.** Should there be notifications from the app? What should they be about?

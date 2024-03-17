@@ -24,7 +24,7 @@
 * [Elicitation Questions](./Elicitation-Questions)
 * [Project Plan](https://github.com/bounswe/bounswe2024group6/wiki/Project-Plan)
 * [Work Done By Each Member](./Work-Done-By-Each-Member)
-
+* [Scenarios](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios)
 
 ## 🔬 Research
 * [Git as a Version Management System](./Git-as-a-Version-Management-System)

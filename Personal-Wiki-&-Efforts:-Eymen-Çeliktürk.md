@@ -18,3 +18,17 @@ eymenesad123@gmail.com
 * Attended the weekly meeting.
 * Edited my favourite repository.
 * Created my personal wiki and efforts page.
+
+### Week 3 :  February 27 - March 4
+* Joined the weekly meeting.
+
+### Week 4 :  March 5 - March 11 
+* Joined the weekly meeting.
+* Did my own research.
+* Joined another meeting to discuss about our project.
+
+### Week 5 :  March 12 - March 18
+* Hosted the weekly meeting.
+* Searched for previous years' milestones to understand the assignment better.
+* Created issues that where determined in the meeting 
+* Did a final review of the milestone report

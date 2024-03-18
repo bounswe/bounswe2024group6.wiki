@@ -32,6 +32,8 @@
 
 **9.** Should there be a question-answer part of the app? Or should it be a part of posts with a 'question' tag?
 
+> Answer: A question tag is fine.
+
 **10.** Should there be notifications from the app? What should they be about?
 
 > Answer: Notifications are not necessary.

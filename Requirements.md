@@ -16,6 +16,7 @@
 * Hateful Speech Tag: A tag that can be added to posts which contains hate speech, slang, racist discourses etc.
 * Architect: Professionals trained in the art and science of building design.
 * Architectural Style: A classification of buildings based on a set of characteristics, including overall appearance, method of construction, historic and regional character.
+* Tag: A label to categorise content (#question, #information, #meme etc.).
 
 
 ## 1. Functional Requirements

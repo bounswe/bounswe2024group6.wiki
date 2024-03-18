@@ -37,9 +37,15 @@ mail address : mail.oktayozel@gmail.com
 1. Joined to weekly meeting.
 2. I did a research about Responsibility Assignment Matrix and documented it.
 3. I organized our extra meeting for the upcoming deadlines and chaired the meeting.
+4. I have assigned issues to group members.
 
 ### Week 5 :  March 12 - March 19
 1. I have documented User Requirements of the project.
+2. I have followed the progress of the issues that I have opened and either sent to revision or closed them.
+3. I have contemplated project Mock-Up with Yunus Emre.
+4. I have written executive summary for Milestone-1.
+
+
 
 
 

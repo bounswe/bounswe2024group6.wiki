@@ -149,8 +149,8 @@
 <br>
 
 * The project should be available in English.
-* The system should be designed to restore functionality within one hour following any unexpected system disruptions
-* If an issue arises, the platform is expected to resume operation within a maximum downtime of 2 hours.
+* The system should be designed to restore functionality within one or two hours following any unexpected system disruptions
+* Should set up backups to protect against data loss and quickly fix any problems if data gets corrupted or lost.
 * The platform must be capable of accommodating a minimum of 100 simultaneous user actions.
 </details>
 
@@ -160,6 +160,8 @@
 
 * Compatibility with popular web browsers like Google Chrome, Safari is ensured for the project. 
 * The users shall be able to enter the system from a smartphone, tablet.
+* It should be compatible with different popular Operating Systems.
+* Testing must be regularly conducted to ensure that updates to browsers or operating systems do not affect the system's usability or accessibility
 </details>
 
 <details>
@@ -189,5 +191,5 @@
 * The system will store user information, user histories, and user preferences in the database.
 * The information within the database should support updates.
 * The database structure will prioritize efficiency
-
+* The database should be designed to support scalability, allowing for easy expansion as the number of users and the volume of data grows
 

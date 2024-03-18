@@ -39,7 +39,7 @@ Our project team consists of 10 members, all of whom are 3rd or 4th-year compute
 
 ## Tasks:
 
-issue tablosu koy
+"C:\Users\kaany\Downloads\pdf2png (1) 2\Project-plan\Project-plan-1.png"
 
 ## Risks:
 

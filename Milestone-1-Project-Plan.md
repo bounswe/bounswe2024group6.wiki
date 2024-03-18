@@ -7,15 +7,35 @@ The aim of our project is to create an application focused on architectural styl
 
 ## Scope:
 
-Our application will include user registration, user profiles, posts , likes etc
+Our application will include user registration, user profiles, posts, likes, comments, search functionalities, and integration with external APIs for retrieving architectural data. It will provide both guest and registered user access, allowing users to explore architectural content and interact with the platform.
 
 ## Timeline:
 
-Our project will take approximately 4.5 months to complete, 
+### Phase 1: Planning and Preparation (1 month)
+* Define project requirements and objectives
+* Assign roles and responsibilities within the team
+* Set up development environment and tools
+* Conduct initial research on architectural styles and related APIs
+### Phase 2: Development (2 months)
+* Implement user registration and authentication functionalities
+* Develop user profile management features
+* Build post creation, viewing, and interaction functionalities
+* Integrate search and sorting functionalities for architectural content
+* Implement like/dislike and comment features for posts
+* Integrate Google Maps API for location display
+### Phase 3: Testing and Quality Assurance (1 month)
+* Conduct comprehensive testing of all features and functionalities
+* Identify and resolve any bugs or issues
+* Ensure compatibility across different browsers and devices
+* Perform security testing and implement necessary measures
+### Phase 4: Deployment and Maintenance (0.5 month)
+* Deploy the application to a production environment
+* Monitor performance and address any performance issues
+* Provide ongoing maintenance and support for the application
 
 ## Resources:
 
-Our project team consists of 10 members, all of whom are 3rd or 4th year computer engineering students at Bogazici University. We divide tasks based on our knowledge and skills and have weekly planning meetings to ensure progress.
+Our project team consists of 10 members, all of whom are 3rd or 4th-year computer engineering students at Bogazici University. Each member brings unique skills and expertise to the project, including web development, database management, UI/UX design, and project management. We will utilize collaborative tools such as project management platforms and version control systems to facilitate communication and coordination within the team.
 
 ## Tasks:
 
@@ -23,8 +43,13 @@ issue tablosu koy
 
 ## Risks:
 
-We need to consider potential risks to our project as technical issues, api costs and project delays.
+We need to consider potential risks to our project, including technical issues, API costs, and project delays. Some specific risks include:
 
+* Unforeseen technical challenges during development
+* API limitations or changes in external data sources
+* Delays due to unforeseen circumstances such as illness or personal commitments
+* Lack of communication or coordination within the team
+To mitigate these risks, we will maintain open communication within the team, regularly monitor progress, and have contingency plans in place for potential setbacks.
 
 ## Dependencies:
 
@@ -40,6 +65,7 @@ gantt chard koy
 
 ### Developing Web Application & API:
 
+We will use "wikiarquitectura.com" as main API to take our knowledge, we described it in "Related Software Analysis" in details. We 
 
 ### Quality Assurance:
 

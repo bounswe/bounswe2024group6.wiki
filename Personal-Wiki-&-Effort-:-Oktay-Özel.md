@@ -20,10 +20,29 @@ mail address : mail.oktayozel@gmail.com
 
 ## NAME SURNAME's Weekly Personal Effort Journal
 ### Week 1: February 13 - February 19
-1. Example Task is done.
-2. Project report on XYZ is written.
+1. Made a research about git and documented my personal favourite github page.
+2. Joined to the Meeting-1.
 
 ### Week 2 :  February 20 - February 26 
-1. Joined weekly meeting.
+1. Joined to weekly meeting.
 2. Created my Personal Wiki & Effort page.
-3. Arranged links accorginly in the wiki page of the group.
+3. Arranged links accordingly in the wiki page of the group.
+4. Created a weekly effort template for the group.
+
+### Week 3 :  February 27 - March 4 
+1. Joined to weekly meeting.
+2. I have created my personal wiki page namely this page using the template.
+
+### Week 4 :  March 5 - March 11
+1. Joined to weekly meeting.
+2. I did a research about Responsibility Assignment Matrix and documented it.
+3. I organized our extra meeting for the upcoming deadlines and chaired the meeting.
+
+### Week 5 :  March 12 - March 19
+1. I have documented User Requirements of the project.
+
+
+
+
+ 
+

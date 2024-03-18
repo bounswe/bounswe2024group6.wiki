@@ -1,5 +1,5 @@
 ## Project Name: 
-architectural styles-bounswe2024group6
+Architectural Sytles-bounswe2024group6
 
 ## Objective:
 

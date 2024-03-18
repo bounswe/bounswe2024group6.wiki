@@ -41,7 +41,7 @@
 > | I have done a research and contemplated User Requirements of our project. I have documented it in our Wiki.  | [Issue](https://github.com/bounswe/bounswe2024group6/issues/44) |  [User Requirements](https://github.com/bounswe/bounswe2024group6/wiki/Requirements)| |
 > | I have arranged an extra meeting with Yunus Emre and designed our project Mock-Up  | [Issue](https://github.com/bounswe/bounswe2024group6/issues/52) |  | |
 > | I have contributed to executive summary of the Milestone-1. I have also arranged the medium for report of the milestone and helped arrangements in the page. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/54) | [Link to Document](https://docs.google.com/document/d/1zHwrnKiOEMv_KnrnVA7y9_8T83-ZisE0LjoqENGcs9g/edit)  |  |
-> |  |  |  | |
+> | Assumed the responsibility to be communicator of the group. Communicated to the lecturers and to the instructor about our common issues and inquiries |  |  | |
 > |  |  |  | |
 > |  |  |  | |
 

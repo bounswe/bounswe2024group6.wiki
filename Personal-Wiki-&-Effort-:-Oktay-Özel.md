@@ -50,6 +50,7 @@ mail address : mail.oktayozel@gmail.com
 2. I have followed the progress of the issues that I have opened and either sent to revision or closed them.
 3. I have contemplated project Mock-Up with Yunus Emre.
 4. I have written executive summary for Milestone-1.
+5. Joined to the weekly meeting.
 
 
 

@@ -1,6 +1,6 @@
 ### Elif Nur Deniz
-> | Task Details | Issue Link | Wiki Link |
-> | ------------- | ------------- | ------------- |
+> | Task Details | Issue Link | Wiki Link | Duration |
+> | ------------- | ------------- | ------------- | ------------- |
 > | Attended all meetings including weekly meetings and project specific meetings. Also, actively participated in discussions and decision making.  | -  | [#1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-1), [#2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-2), [#3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-3), [#4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-4), [#5](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-5), [#6](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-6)  |
 > | Examined previous years' group repositories, wikis regularly to understand the tasks better | - | - |
 > | Created and updated my personal efforts/wiki page and wrote my personal efforts on a weekly basis | [issue](https://github.com/bounswe/bounswe2024group6/issues/18)  | [Personal Wiki Page](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Elif-Nur-Deniz)  |

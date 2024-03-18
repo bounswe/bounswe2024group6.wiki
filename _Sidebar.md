@@ -25,6 +25,7 @@
 * [Project Plan](https://github.com/bounswe/bounswe2024group6/wiki/Project-Plan)
 * [Work Done By Each Member](./Work-Done-By-Each-Member)
 * [Scenarios](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios)
+* [Responsibility Assignment Matrix](./Responsibility-Assignment-Matrix)
 
 ## 🔬 Research
 * [Git as a Version Management System](./Git-as-a-Version-Management-System)

@@ -34,13 +34,13 @@
 > | Studied Git and made a documentation about my personal favourite  repository.| [Issue](https://github.com/bounswe/bounswe2024group6/issues/2) |  [Documentation](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Favourite-Repositories)| |
 > | Created Weekly Effort template| [Issue](https://github.com/bounswe/bounswe2024group6/issues/4) | [Template](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Effort-Journal-Template) | |
 > | Created my personal Effort page | [Issue](https://github.com/bounswe/bounswe2024group6/issues/3) | [Page](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Effort:-Oktay-%C3%96zel) | |
-> | Created my Personal Wiki & Effort Journal Page |  |  | |
+> | Created my Personal Wiki & Effort Journal Page | [Issue](https://github.com/bounswe/bounswe2024group6/issues/37) | [My Page](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort-:-Oktay-%C3%96zel) | |
 > | I have done a research about Responsibility Assignment Matrix(RAM/RACI), documented it and presented in weekly meeting. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/28) | [Documentation](https://github.com/bounswe/bounswe2024group6/wiki/Responsibility-Assignment-Matrix(RAM)-%E2%80%90-RESEARCH) | |
 > | I have organized and chaired our meeting 5. I have written meeting notes and mentioned group member's task there. |  | [Meeting Notes](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-5) | |
 > | I have conducted my tracker task in week 5 opened issues accordingly and kept track of them. I have either closed completed issues or demanded a revision. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/47) |  | |
 > | I have done a research and contemplated User Requirements of our project. I have documented it in our Wiki.  | [Issue](https://github.com/bounswe/bounswe2024group6/issues/44) |  [User Requirements](https://github.com/bounswe/bounswe2024group6/wiki/Requirements)| |
 > | I have arranged an extra meeting with Yunus Emre and designed our project Mock-Up  | [Issue](https://github.com/bounswe/bounswe2024group6/issues/52) |  | |
-> | I have contributed to executive summary of the Milestone-1. I have also arranged the medium for report of the milestone and helped arrangements in the page. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/54) | [Link to Document](https://docs.google.com/document/d/1zHwrnKiOEMv_KnrnVA7y9_8T83-ZisE0LjoqENGcs9g/edit)  | |
+> | I have contributed to executive summary of the Milestone-1. I have also arranged the medium for report of the milestone and helped arrangements in the page. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/54) | [Link to Document](https://docs.google.com/document/d/1zHwrnKiOEMv_KnrnVA7y9_8T83-ZisE0LjoqENGcs9g/edit)  |  |
 > |  |  |  | |
 > |  |  |  | |
 > |  |  |  | |

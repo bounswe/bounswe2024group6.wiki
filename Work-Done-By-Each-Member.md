@@ -46,5 +46,17 @@
 > |Studying previous years' repositories regularly to have a better grasp  |  |  | continious |
 > |Compiled my work done since the beginning of the semester and ut them into this table | [Issue](https://github.com/bounswe/bounswe2024group6/issues/60) | [Work Done Page](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member/) | 1 hour |
 
-
+### Battal Hazar
+> | Task Details | Issue Link | Wiki Link | Duration |
+> | ------------- | ------------- | ------------- | ------------- |
+> | Attended all meetings(except M-5) including weekly meetings and project specific meetings. Also, actively participated in discussions and decision making.  | -  | [#M-1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-1), [#M-2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-2), [#M-3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-3), [#M-4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-4), , [#M-6](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-6)  | total 6.30 hours |
+> | Reviewed past group repositories and wikis consistently to gain a deeper understanding of the tasks | - | - | continuous |
+> | Created and updated my personal efforts/wiki page and wrote my personal efforts on a weekly basis | [issue](https://github.com/bounswe/bounswe2024group6/issues/18)  | [Personal Wiki Page](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort--Battal-Hazar)  | 15 mins each week |
+> | Studied git as a version control system from the suggested sources and some additional ones and documented it | [issue](https://github.com/bounswe/bounswe2024group6/issues/36) | [Documentation](https://github.com/bounswe/bounswe2024group6/wiki/Git-as-a-Version-Management-System) | 3 hours |
+> | Researched several GitHub repositories and extensively documented my favorites in a wiki(Chess). | [issue](https://github.com/bounswe/bounswe2024group6/issues/40) | [Personal Fav Repo](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Favourite-Repositories) | 1.30 hour |
+> | Hosted meeting 5 and distributed tasks among team members after discussing them in detail | - | [Meeting 5](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-4) | 30 mins |
+> | Chose a project domain and collaborated with group members to outline features. Discussed strategies for creating the requirements page by examining examples. | - | [Meeting 5](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-5) | 2 hours |
+> | Prepared the glossary page and added terms that will be used in our project | [issue](https://github.com/bounswe/bounswe2024group6/issues/48) | [Glossary](https://github.com/bounswe/bounswe2024group6/wiki/Requirements) | 2 hours |
+> | Prepared elicitation questions and asked them to the customer to make project details more clear by doing a research on elicitation questions | [issue](https://github.com/bounswe/bounswe2024group6/issues/49) | [Elicitation Questions](https://github.com/bounswe/bounswe2024group6/wiki/Elicitation-Questions) | 2.30 hours |
+> | Created Work Done By Each Member page template for everyone to fill their contributions and filled it myself | [issue](https://github.com/bounswe/bounswe2024group6/issues/56) | [Work Done By Each Member](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member) | 40 mins |
 

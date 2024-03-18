@@ -11,7 +11,7 @@
 > | Decided on project domain and discussed features with group members. Talked about how to form the requirements page by studying examples | - | [Meeting 5](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-5) | 2.45 hours |
 > | Prepared the glossary page and added terms that will be used in our project | [issue](https://github.com/bounswe/bounswe2024group6/issues/48) | [Glossary](https://github.com/bounswe/bounswe2024group6/wiki/Requirements) | 2 hours |
 > | Prepared elicitation questions and asked them to the customer to make project details more clear by doing a research on elicitation questions | [issue](https://github.com/bounswe/bounswe2024group6/issues/49) | [Elicitation Questions](https://github.com/bounswe/bounswe2024group6/wiki/Elicitation-Questions) | 2.30 hours |
-> | Created Work Done By Each Member page template for everyone to fill their contributions | [issue](https://github.com/bounswe/bounswe2024group6/issues/56) | [Work Done By Each Member](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member) | 20 mins |
+> | Created Work Done By Each Member page template for everyone to fill their contributions and filled it myself | [issue](https://github.com/bounswe/bounswe2024group6/issues/56) | [Work Done By Each Member](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member) | 40 mins |
 
 ### Kaan Yolcu
 > | Task Details | Issue Link | Wiki Link | Duration |

@@ -114,9 +114,9 @@
 <br>
 
 * Users should be able to search for architectural trends using keywords or specific queries.
-* Allow users to sort search results based on relevance, date, popularity, or other relevant factors.
-*Provide options to filter search results based on criteria such as time period, geographical location, architectural style, etc.
-* Implement functionality to save search history for users and provide an option to revisit previous searches.
+* Users should be allowed to sort search results based on relevance, date, popularity, or other relevant factors.
+* Users should be provided with options to filter search results based on criteria such as time period, geographical location, architectural style, etc.
+* Functionality should be implemented to save search history for users and provide an option to revisit previous searches.
 
 </details>
 
@@ -124,8 +124,8 @@
 <summary>1.2.2 Integration Requirements </summary>
 <br>
 
-* Integrate with the Wikidata API to fetch relevant data about architectural trends, ensuring proper handling of API requests and responses.
-* Implement caching mechanisms to optimize performance and reduce the load on the Wikidata API by storing frequently accessed data locally.
+* Integration with the Wikidata API should be implemented to fetch relevant data about architectural trends, ensuring proper handling of API requests and responses.
+* Caching mechanisms should be implemented to optimize performance and reduce the load on the Wikidata API by storing frequently accessed data locally.
 
 </details>
 
@@ -133,13 +133,12 @@
 <summary>1.2.3 Post Requirements </summary>
 <br>
 
-* A post can contain 3 sections: Style, Architect, Building.
-* Under Style Section, there will be relevant information about stylistic part of that building.
-* Under Architect Section, there will be general information, which trend s(he) is associated with and an image of the architect.
-* Under Building Section, there will be information about the building and a picture.
-* At the bottom of the page, there will be a map showing the location of the building
-* Posts can be liked and disliked
-
+* A post should contain 3 sections: Style, Architect, Building.
+* Under the Style section, relevant information about the stylistic part of the building should be included.
+* Under the Architect section, general information about the architect, the trends they are associated with, and an image of the architect should be provided.
+* Under the Building section, information about the building and a picture should be included.
+* At the bottom of the page, a map should be displayed showing the location of the building.
+* Posts should have the functionality to be liked and disliked.
 </details>
 
 ## 2. Non-functional Requirements

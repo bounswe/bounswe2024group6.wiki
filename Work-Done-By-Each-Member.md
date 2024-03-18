@@ -28,13 +28,20 @@
 ### Oktay Özel
 > | Task Details | Issue Link | Wiki Link | Duration |
 > | ------------- | ------------- | ------------- | ------------- |
+> | Attended all meetings and have been active in the group. Took responsibility in both decision making and group activities.|  |  | |
+> | Studied Git and made a documentation about my personal favourite  repository.|  |  | |
+> | Created Weekly Effort template|  |  | |
+> | Created my personal Effort page |  |  | |
+> | Created my Personal Wiki & Effort Journal Page |  |  | |
+> | I have done a research about Responsibility Assignment Matrix(RAM/RACI), documented it and presented in weekly meeting. |  |  | |
+> | I have organized and chaired our meeting 5. I have written meeting notes and mentioned group member's task there. |  |  | |
+> | I have conducted my tracker task in week 5 opened issues accordingly and kept track of them. I have either closed completed issues or demanded a revision. |  |  | |
+> | I have done a research and contemplated User Requirements of our project. I have documented it in our Wiki.  |  |  | |
+> | I have arranged an extra meeting with Yunus Emre and designed our project Mock-Up  |  |  | |
+> | I have contributed to executive summary of the Milestone-1. I have also arranged the medium for report of the milestone and helped arrangements in the page. |  |  | |
 > |  |  |  | |
 > |  |  |  | |
 > |  |  |  | |
-> |  |  |  | |
-> |  |  |  | |
-> |  |  |  | |
-> |  |  |  | |
-> |  |  |  | |
-> |  |  |  | |
+
+
 

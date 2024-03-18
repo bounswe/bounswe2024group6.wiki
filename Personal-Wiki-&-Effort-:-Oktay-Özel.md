@@ -18,10 +18,16 @@ You can contact me by dropping an e-mail.
 
 mail address : mail.oktayozel@gmail.com
 
-## NAME SURNAME's Weekly Personal Effort Journal
+## Oktay Özel's Weekly Personal Effort Journal
+
+
+
+
 ### Week 1: February 13 - February 19
 1. Made a research about git and documented my personal favourite github page.
 2. Joined to the Meeting-1.
+
+
 
 ### Week 2 :  February 20 - February 26 
 1. Joined to weekly meeting.

@@ -6,7 +6,9 @@ We are junior/senior Computer Engineering students at Boğaziçi University. We 
 See our [💬 Communication Plan](https://github.com/bounswe/bounswe2024group6/wiki/Communication-Plan)
 
 ## 🛠️ About Our Project
-Stay tuned for details about our project...
+
+We are working on a semantic information browser for architecture domain. We have completed requirements page of the project, which is available on the right bar under Requirements section. Stay tuned for further developments!!!
+
 
 ## 👤 Team Members
 | Member             | Personal Wiki & Effort |

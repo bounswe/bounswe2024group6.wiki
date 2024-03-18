@@ -28,7 +28,7 @@
 ### Oktay Özel
 > | Task Details | Issue Link | Wiki Link | Duration |
 > | ------------- | ------------- | ------------- | ------------- |
-> | Attended all meetings and have been active in the group. Took responsibility in both decision making and group activities.|  |  | |
+> | Attended all meetings and have been active in the group. Took responsibility in both decision making and group activities.|  |   [#1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-1), [#2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-2), [#3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-3), [#4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-4), [#5](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-5), [#6](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-6)  | |
 > | Studied Git and made a documentation about my personal favourite  repository.|  |  | |
 > | Created Weekly Effort template|  |  | |
 > | Created my personal Effort page |  |  | |

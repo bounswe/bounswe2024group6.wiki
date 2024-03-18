@@ -29,9 +29,9 @@
 > | Task Details | Issue Link | Wiki Link | Duration |
 > | ------------- | ------------- | ------------- | ------------- |
 > | Attended all meetings and have been active in the group. Took responsibility in both decision making and group activities.|  |   [#1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-1), [#2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-2), [#3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-3), [#4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-4), [#5](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-5), [#6](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-6)  | |
-> | Studied Git and made a documentation about my personal favourite  repository.|  |  | |
-> | Created Weekly Effort template|  |  | |
-> | Created my personal Effort page |  |  | |
+> | Studied Git and made a documentation about my personal favourite  repository.| [Issue](https://github.com/bounswe/bounswe2024group6/issues/2) |  [Documentation](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Favourite-Repositories)| |
+> | Created Weekly Effort template| [Issue](https://github.com/bounswe/bounswe2024group6/issues/4) | [Template](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Effort-Journal-Template) | |
+> | Created my personal Effort page | [Issue](https://github.com/bounswe/bounswe2024group6/issues/3) | [Page](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Effort:-Oktay-%C3%96zel) | |
 > | Created my Personal Wiki & Effort Journal Page |  |  | |
 > | I have done a research about Responsibility Assignment Matrix(RAM/RACI), documented it and presented in weekly meeting. |  |  | |
 > | I have organized and chaired our meeting 5. I have written meeting notes and mentioned group member's task there. |  |  | |

@@ -1,6 +1,5 @@
 ## 📢 Meeting Information
 
-WORKING ON IT!!!!!!!!!!!!! IGNORE THIS PAGE
 
 
 

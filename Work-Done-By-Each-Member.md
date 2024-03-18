@@ -17,7 +17,7 @@
 > | Task Details | Issue Link | Wiki Link | Duration |
 > | ------------- | ------------- | ------------- |------------- |
 > |Participated almost all weekly meetings, contributed important discussions and desicion makings .|-|-|total 7.05 hours|
-> | Documented my favorite repository and stated what I liked most about it why it is beneficial | [#58](https://github.com/bounswe/bounswe2024group6/issues/58)  | [page](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Favourite-Repositories)  |30 mins|
+> | Documented my favorite repository and stated what I liked most about it why it is beneficial | [#58](https://github.com/bounswe/bounswe2024group6/issues/58)  | [page](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Favourite-Repositories)  |1 hours|
 > | Watched the video advance in git understood git commands and the structure | -  | -  |60 mins|
 > | Created Personal Wiki Page for what I have done that week and brief information about myself . Updated it weekly basis documented and organized my wiki page with tables  | [#24](https://github.com/bounswe/bounswe2024group6/issues/24)  | [page](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Kaan-Yolcu)  | 10 mins each week|
 > |Was the tracker for my teammates' personal wiki and effort page process , checked all of the wiki pages and closed the issues|[#13](https://github.com/bounswe/bounswe2024group6/issues/13)|-|30 mins |

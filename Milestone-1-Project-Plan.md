@@ -37,9 +37,8 @@ Our application will include user registration, user profiles, posts, likes, com
 
 Our project team consists of 10 members, all of whom are 3rd or 4th-year computer engineering students at Bogazici University. Each member brings unique skills and expertise to the project, including web development, database management, UI/UX design, and project management. We will utilize collaborative tools such as project management platforms and version control systems to facilitate communication and coordination within the team.
 
-## Tasks:
-
-"https://github.com/bounswe/bounswe2024group6/blob/main/issues.png"
+# Tasks
+![issues](https://github.com/bounswe/bounswe2024group6/assets/24993956/4bdf0bc1-3dd7-466f-9124-d2ce9707dcaf)
 
 ## Risks:
 
@@ -51,9 +50,9 @@ We need to consider potential risks to our project, including technical issues, 
 * Lack of communication or coordination within the team
 To mitigate these risks, we will maintain open communication within the team, regularly monitor progress, and have contingency plans in place for potential setbacks.
 
-## Dependencies:
+# Dependencies
+![grandchart](https://github.com/bounswe/bounswe2024group6/assets/24993956/fc50a58b-d073-4be3-bd4c-64fe79d682af)
 
-gantt chard koy
 
 ## Future Plans:
 

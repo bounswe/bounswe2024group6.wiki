@@ -57,7 +57,7 @@ Task                                | Issue Link                                
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 |Attended meetings twice both from Discord and alsı face-to face  |                |   140 mins       |
-| Documented Non-Functional Requirements | [#46](https://github.com/bounswe/bounswe2024group6/issues/46)            |    90 mins      |
+| Documented Non-Functional Requirements | [#46](https://github.com/bounswe/bounswe2024group6/issues/46)            |    80 mins      |
 | Created Project Plan from ProjectLibre | [#55](https://github.com/bounswe/bounswe2024group6/issues/55)            |    120 mins      |
 
 

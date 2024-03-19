@@ -69,7 +69,7 @@ Teams will be determined based on individual skills and interests, with each tea
 We will use "wikiarquitectura.com" as the main API to gather architectural knowledge. Additionally, we will explore other relevant APIs identified during the research phase to enhance the functionality and content of our application.
 
 ### UI/UX Design
-Will implement the UI according to our scenarios and mock ups [here](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios-And-Mockup).We will have user pages , login pages and other searching pages like architectural and architecht .
+Will implement the UI according to our scenarios and mock ups [here](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios-And-Mockup).We will have user pages , login pages and other searching pages like architectural styles and architechts .
 
 ### Quality Assurance:
 

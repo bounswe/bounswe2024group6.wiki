@@ -37,4 +37,5 @@
 * [Personal Wiki & Effort](./Personal-Wiki-&-Effort-Template)
 * [Meeting Notes](.//Meeting-Notes-Template)
 
-
+## Milestone Reports
+"[Milestone Report 1](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-1-Report)

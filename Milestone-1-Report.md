@@ -365,3 +365,12 @@ Realizing his mistake, he navigates back to the feed and correctly clicks the op
 ![13](https://github.com/bounswe/bounswe2024group6/assets/114950236/f0d9fc7a-9609-4091-b6c4-77e15cf15732)
 
 
+## Repository
+
+[Issues](https://github.com/bounswe/bounswe2024group6/issues)
+[Communication plan](https://github.com/bounswe/bounswe2024group6/wiki/Communication-Plan)
+[Project Plan](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-1-Project-Plan)
+[Requirements](https://github.com/bounswe/bounswe2024group6/wiki/Requirements)
+[Scenarios and Mockups](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios-And-Mockup)
+[Research]()
+[Meeting Notes](https://github.com/bounswe/bounswe2024group6/wiki//Meeting-Notes-Template)

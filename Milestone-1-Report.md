@@ -160,14 +160,14 @@ A final report will be prepared at the conclusion of the project, summarizing ou
 > | ------------- | ------------- | ------------- |------------- |
 > |Participated almost all weekly meetings, contributed important discussions and desicion makings .|-|-|total 7.05 hours|
 > | Documented my favorite repository and stated what I liked most about it why it is beneficial | [#58](https://github.com/bounswe/bounswe2024group6/issues/58)  | [page](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Favourite-Repositories)  |1 hours|
-> | Watched the video advance in git understood git commands and the structure | -  | -  |3 hours|
+> | Watched the video advance in git understood git commands and the structure | -  | -  |60 mins|
 > | Created Personal Wiki Page for what I have done that week and brief information about myself . Updated it weekly basis documented and organized my wiki page with tables  | [#24](https://github.com/bounswe/bounswe2024group6/issues/24)  | [page](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Kaan-Yolcu)  | 10 mins each week|
 > |Was the tracker for my teammates' personal wiki and effort page process , checked all of the wiki pages and closed the issues|[#13](https://github.com/bounswe/bounswe2024group6/issues/13)|-|30 mins |
 > |Studied the recent years' repositiories for contributing the wiki page and readme also editing my personal wiki page|-|-| continous|
 > | I made a brief web application development research examined various web sites documented my foundings and found a couple of videos documented beneficial for learning what web development is and ts fundamental parts | [#32](https://github.com/bounswe/bounswe2024group6/issues/32)| [page](https://github.com/bounswe/bounswe2024group6/wiki/Domain-Analysis) | 1 hour |
-> | I made a project plan in ProjectLibre documented my team members contributions so far by examining the oppened and closed issues and discussed the plan of the rest and according to this documented the future work  | [#55](https://github.com/bounswe/bounswe2024group6/issues/55)  | [page](https://github.com/bounswe/bounswe2024group6/wiki/Project-Plan)| 3.5 hours|
-> | I researched and discussed with my teammates about Non-Functional requirements determined them for our Project. | [#46](https://github.com/bounswe/bounswe2024group6/issues/46)  | [page](https://github.com/bounswe/bounswe2024group6/wiki/Requirements)  | 1.5 hours |
->|Filled my work done here and my personal wiki page checking what I have done for now | - | - | 30 mins |
+> | I made a project plan in ProjectLibre documented my team members contributions so far by examining the oppened and closed issues and discussed the plan of the rest and according to this documented the future work  | [#55](https://github.com/bounswe/bounswe2024group6/issues/55)  | [page](https://github.com/bounswe/bounswe2024group6/wiki/Project-Plan)| 2.5 hours|
+> | I researched and discussed with my teammates about Non-Functional requirements determined them for our Project. | [#46](https://github.com/bounswe/bounswe2024group6/issues/46)  | [page](https://github.com/bounswe/bounswe2024group6/wiki/Requirements)  | 1 hours 20 minutes |
+
 
 ### Oktay Özel
 > | Task Details | Issue Link | Wiki Link | Duration |
@@ -260,6 +260,25 @@ A final report will be prepared at the conclusion of the project, summarizing ou
 > | Contributed to the evaluation of tools and processes part at the milestone report by writing the subsections of GitHub, WhatsApp and Discord and Remarks | [#57](https://github.com/bounswe/bounswe2024group6/issues/57) | -  | 30 mins |
 > | Reviewed the scenarios and mockups part | [#67](https://github.com/bounswe/bounswe2024group6/issues/67) | [Scenarios and Mockup](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios-And-Mockup) | 10 mins | 
 > | Filled my work done by each member part | [#66](https://github.com/bounswe/bounswe2024group6/issues/66) | -  | 25 mins |
+
+
+### Anıl Köse
+> | Task Details | Issue Link | Wiki Link | Duration |
+> | ------------- | ------------- | ------------- | ------------- |
+> | Participated in all meetings (both weekly and project-specific) and actively took part in discussions and decision making.  | -  | [#1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-1), [#2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-2), [#3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-3), [#4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-4), [#5](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-5), [#6](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-6)  | 7.5 hours total |
+> | Helped to determine the team's issue labels | [#1](https://github.com/bounswe/bounswe2024group6/issues/1) | - | 30 mins |
+> | I assigned the task to every group member to get advanced in git and also did it myself. | [#2](https://github.com/bounswe/bounswe2024group6/issues/2) | - | 20 mins |
+> | Hosted the first week's meeting and created meeting notes |[#5](https://github.com/bounswe/bounswe2024group6/issues/5) | - | 3 hour |
+> | Made research and updated my fav repository |[#23](https://github.com/bounswe/bounswe2024group6/issues/23) | - | 2 hour |
+> | Researched about Wikidata |[#29](https://github.com/bounswe/bounswe2024group6/issues/29) | - | 1 hour |
+> | Created the system requirements for our project |[#45](https://github.com/bounswe/bounswe2024group6/issues/45) | - | 3 hour |
+
+
+
+
+
+
+
 
 
 ## 4. Evaluation of tools and processes

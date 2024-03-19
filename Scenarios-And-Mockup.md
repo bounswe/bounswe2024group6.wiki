@@ -1,7 +1,7 @@
 5 Scenarios of the possible usage of the website:
 ![1](https://github.com/bounswe/bounswe2024group6/assets/114950236/423b92d2-0341-4a3f-aa05-dfd28c79a84a)
-
-* First-year architecture student James needs to submit a paper that compares two architectural designs. To do this, he visits a website, and separately inputs "classical architecture" and "Gothic architecture" into the search bar. Afterwards, he collects photos from the site, reads the information provided, and notes down their locations.
+# USER STORY
+* First-year architecture student James needs to submit a paper that specific about an architectural design. To do this, he visits a website, and separately inputs "classical architecture" and "Gothic architecture" into the search bar. Afterwards, he collects photos from the site, reads the information provided, and notes down their locations.
 
 * John, an engineering student, is seeking inspiration for his thesis on bridge structures. He accesses an online architecture database to explore various bridge designs. John types "suspension bridges" and "arch bridges" into the search bar on separate occasions. He’s presented with a wealth of images and articles. Intrigued by particular designs, John downloads high-resolution images, reads detailed descriptions, and takes note of the bridges' locations for potential site visits. His research on the website is instrumental in shaping his thesis on the evolution and engineering of bridge designs.
 

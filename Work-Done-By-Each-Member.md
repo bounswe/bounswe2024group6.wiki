@@ -90,4 +90,6 @@
 > | Task Details | Issue Link | Wiki Link | Duration |
 > | ------------- | ------------- | ------------- | ------------- |
 > | Attended all weekly meetings except Meeting-6, contributed to discussions and decision making process. |-|[#1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-1), [#2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-2), [#3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-3), [#4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-4), [#5](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-5) |6.30 hours|
-
+> |||||
+> | Discussed and created the initial sketch of the app in a meeting with Oktay Özel  | [Issue](https://github.com/bounswe/bounswe2024group6/issues/52) |  | 1 hour 30 mins |
+> | Designed 20+ pages of mockups (Web/Desktop)  | [Issue](https://github.com/bounswe/bounswe2024group6/issues/52) | [Scenarios and Mockup](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios-And-Mockup) | 1 hour 30 mins |

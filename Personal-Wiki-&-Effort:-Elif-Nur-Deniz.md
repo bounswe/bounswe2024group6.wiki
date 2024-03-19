@@ -45,5 +45,7 @@ I'm a 3rd grade student in Boğaziçi University. I am very passionate about my 
 1. Joined the weekly meeting.
 2. Searched for previous years' milestones to understand the assignment better.
 3. Prepared glossary for the requirements page.
-4. Prepared elicitation questions to make project details more clear.
-5. Created a table for everyone to add their contributions to the first milestone.
+4. Prepared elicitation questions to make project details more clear and documented it with the answers.
+5. Created a table for everyone to add their contributions to the first milestone and filled it for myself.
+6. Created Responsibility Assignment Matrix and filled it for everyone.
+7. Joined a review meeting for mock-ups.

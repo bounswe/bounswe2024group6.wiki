@@ -48,3 +48,18 @@ Noticing that his profile photo is outdated, Oktay clicks on the profile icon lo
 Oktay taps on the settings icon to access the options where he can make the desired changes to his profile, including updating his profile picture.
 
 ![20](https://github.com/bounswe/bounswe2024group6/assets/114950236/f72376be-816d-4722-b8a4-044e1635328c)
+
+# USER STORY 4
+
+
+Sunay, a friend of Oktay, learns about Searchitect through him and decides to visit the website. Upon arrival, she opts not to sign up immediately, choosing instead to browse as a guest. 
+![1](https://github.com/bounswe/bounswe2024group6/assets/114950236/16e6488b-7347-49c2-b631-266ea59853b5)
+
+As she explores the feed section, she spots a post by her friend Oktay and feels compelled to react to it. 
+
+![21](https://github.com/bounswe/bounswe2024group6/assets/114950236/def1a65c-b8de-4521-b71a-d595388f7c92)
+
+However, as she tries to engage with the post, a pop-up interrupts her, prompting her to register for an account in order to interact with the content.
+
+![22](https://github.com/bounswe/bounswe2024group6/assets/114950236/c42f6a4a-a9f1-4f1e-8085-1452fa70b98d)
+

@@ -1,4 +1,4 @@
-5 Scenarios of the possible usage of the website:
+5 Scenarios and their mockups of the possible usage of the website:
 
 # USER STORY 1
 

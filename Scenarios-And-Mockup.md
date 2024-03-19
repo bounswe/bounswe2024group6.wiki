@@ -3,7 +3,7 @@
 # USER STORY 1
 
 
-Younus, a history student, is conducting research on neoclassical architecture for a class assignment. He navigates to a Searchitect, where he proceeds to register an account.  
+Younus, a history student, is conducting research on neoclassical architecture for a class assignment. He navigates to Searchitect, where he proceeds to register an account.  
 
 ![1](https://github.com/bounswe/bounswe2024group6/assets/114950236/423b92d2-0341-4a3f-aa05-dfd28c79a84a)
 
@@ -22,7 +22,7 @@ To gain a broader perspective, he also explores public opinions on neoclassical 
 
 # USER STORY 2
 
-While exploring Barcelona, Younus finds herself captivated by the breathtaking La Sagrada Familia. Eager to learn more, he takes out her phone, launches the web browser, and navigates to a Searchitect to search for "La Sagrada Familia."
+While exploring Barcelona, Younus finds himself captivated by the breathtaking La Sagrada Familia. Eager to learn more, he takes out his phone, launches the web browser, and navigates to a Searchitect to search for "La Sagrada Familia."
 
 ![4](https://github.com/bounswe/bounswe2024group6/assets/114950236/41a47e48-f501-4bba-ad6c-531867e636cc)
 
@@ -30,7 +30,7 @@ He realizes that he already logged in the Searchitect. Reaches the search bar.
 
 ![5](https://github.com/bounswe/bounswe2024group6/assets/114950236/db55389b-7ece-4a85-a860-e80ef4f8c600)
 
-Immersed in the rich history of this architectural marvel, his curiosity grows when she encounters the name Gaudi. Clicking on the link, he is directed to a dedicated page where he delves into the biography of Antoni Gaudi. 
+Immersed in the rich history of this architectural marvel, his curiosity grows when he encounters the name Gaudi. Clicking on the link, he is directed to a dedicated page where he delves into the biography of Antoni Gaudi. 
 Enthralled, Younus spends time admiring the various examples of Gaudi's work showcased on the Searchitect, appreciating the genius behind the designs.
 
 ![7](https://github.com/bounswe/bounswe2024group6/assets/114950236/7f44f87f-7898-416d-b4ff-f5a44d9d0efa)
@@ -52,10 +52,10 @@ Oktay taps on the settings icon to access the options where he can make the desi
 # USER STORY 4
 
 
-Sunay, a friend of Oktay, learns about Searchitect through him and decides to visit the website. Upon arrival, she opts not to sign up immediately, choosing instead to browse as a guest. 
+Sunay, a friend of Oktay, learns about Searchitect through him and decides to visit the website. Upon arrival, she opts not to sign up immediately, choosing instead to browse as a guest and uses the guest search bar in order to search for Colloseum. 
 ![1](https://github.com/bounswe/bounswe2024group6/assets/114950236/16e6488b-7347-49c2-b631-266ea59853b5)
 
-As she explores the feed section, she spots a post by her friend Oktay and feels compelled to react to it. 
+As she explores the posts under the Colleseum, she spots a post by her friend Oktay and feels compelled to react to it. 
 
 ![21](https://github.com/bounswe/bounswe2024group6/assets/114950236/def1a65c-b8de-4521-b71a-d595388f7c92)
 
@@ -73,11 +73,13 @@ While in Rome, Yunus opens the Searchitect app and types "#iwashere Colosseum" i
 Curious, he browses through Oktay's other posts and decides to interact with one of them, leaving a like and a comment. 
 ![10](https://github.com/bounswe/bounswe2024group6/assets/114950236/7b916af1-b1ed-41bc-89f8-1b86c1303390)
 After posting his text comment,
-![11](https://github.com/bounswe/bounswe2024group6/assets/114950236/6331625b-d651-4116-a3fb-30cdaa85af62)
-Younus wants to add a photo as well 
-![12](https://github.com/bounswe/bounswe2024group6/assets/114950236/10ca13d5-f8ad-4825-bbc4-8b76f3814420)
-
+Yunus wants to add a photo as well 
+![14](https://github.com/bounswe/bounswe2024group6/assets/114950236/be183c39-4cfb-4f8e-a079-edba9ebc50d7)
 but accidentally clicks the report button
-![13](https://github.com/bounswe/bounswe2024group6/assets/114950236/ee2d94fa-addf-4e4b-b141-ea6cebcd5655)
-Realizing his mistake, he navigates back to the feed options and selects the 'top' filter to view the most interacted-with posts.
-![14](https://github.com/bounswe/bounswe2024group6/assets/114950236/fe62aeea-6d37-42a9-8511-910d00f2e3c9)
+![15](https://github.com/bounswe/bounswe2024group6/assets/114950236/9bc80e40-f645-4c5b-98ef-4f9ca41a371b)
+Realizing his mistake, he navigates back to the feed options 
+
+![13](https://github.com/bounswe/bounswe2024group6/assets/114950236/f0d9fc7a-9609-4091-b6c4-77e15cf15732)
+and selects the 'top' filter to view the most interacted-with posts.
+
+![16](https://github.com/bounswe/bounswe2024group6/assets/114950236/db754464-a158-42be-a0c0-9d79c1e80241)

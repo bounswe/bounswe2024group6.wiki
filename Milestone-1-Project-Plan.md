@@ -51,10 +51,7 @@ We need to consider potential risks to our project, including technical issues, 
 To mitigate these risks, we will maintain open communication within the team, regularly monitor progress, and have contingency plans in place for potential setbacks.
 
 # Dependencies
-![new_gntchrd](https://github.com/bounswe/bounswe2024group6/assets/98773887/01a31e7f-23f7-4fe5-8cbd-2abbcd1ceeac)
-
-
-
+![aaaaaaaa](https://github.com/bounswe/bounswe2024group6/assets/98773887/3564ac16-de7d-4a8d-afeb-665da8df1206)
 
 ## Future Plans:
 

@@ -54,18 +54,18 @@ Every Wednesday 9-9.30 P.M. / Every Monday 9-11 P.M.
 The plan presented above is our regular meeting basis. However, the program is tentative. We might cancel meetings if there are not many topics on the agenda. As well as this, we are gathering occasionally, especially before deadlines to catch up with deadlines. Also in the cases that we can arrange all together, we can opt for meeting face to face in the Computer Engineering Building / North Campus.
 
 ## 2. Project Plan
-## Project Name: 
+### Project Name: 
 Searchitect-bounswe2024group6
 
-## Objective:
+### Objective:
 
 The aim of our project is to create an application focused on architectural styles, designed to provide users with the opportunity to explore different types of structures, learn about their historical significance, discover the regions they are located in, identify their architects, and access a wealth of related information. Additionally, users who have visited these architectural sites will have the opportunity to share comments, offer recommendations, and provide insights to others who have yet to visit, fostering a collaborative and informed community of architecture enthusiasts.
 
-## Scope:
+### Scope:
 
 Our application will include user registration, user profiles, posts, likes, comments, search functionalities, and integration with external APIs for retrieving architectural data. It will provide both guest and registered user access, allowing users to explore architectural content and interact with the platform.
 
-## Timeline:
+### Timeline:
 
 ### Phase 1: Planning and Preparation (1 month)
 * Define project requirements and objectives
@@ -89,14 +89,14 @@ Our application will include user registration, user profiles, posts, likes, com
 * Monitor performance and address any performance issues
 * Provide ongoing maintenance and support for the application
 
-## Resources:
+### Resources:
 
 Our project team consists of 10 members, all of whom are 3rd or 4th-year computer engineering students at Bogazici University. Each member brings unique skills and expertise to the project, including web development, database management, UI/UX design, and project management. We will utilize collaborative tools such as project management platforms and version control systems to facilitate communication and coordination within the team.
 
-# Tasks
+### Tasks
 ![issues](https://github.com/bounswe/bounswe2024group6/assets/98773887/86ecd9be-a1d2-4e78-ae0f-79d420e1d7b1)
 
-## Risks:
+### Risks:
 
 We need to consider potential risks to our project, including technical issues, API costs, and project delays. Some specific risks include:
 
@@ -106,10 +106,10 @@ We need to consider potential risks to our project, including technical issues, 
 * Lack of communication or coordination within the team
 To mitigate these risks, we will maintain open communication within the team, regularly monitor progress, and have contingency plans in place for potential setbacks.
 
-# Dependencies
+### Dependencies
 ![aaaaaaaa](https://github.com/bounswe/bounswe2024group6/assets/98773887/3564ac16-de7d-4a8d-afeb-665da8df1206)
 
-## Future Plans:
+### Future Plans:
 
 ### Implementation Issues:
 
@@ -283,7 +283,7 @@ After observing how other groups utilized various tools, we see that although ou
 
 5 Scenarios and their mockups of the possible usage of the website:
 
-# USER STORY 1
+### USER STORY 1
 
 
 Younus, a history student, is conducting research on neoclassical architecture for a class assignment. He navigates to Searchitect, where he proceeds to register an account.  
@@ -303,7 +303,7 @@ To gain a broader perspective, he also explores public opinions on neoclassical 
 ![11](https://github.com/bounswe/bounswe2024group6/assets/114950236/9fb0a821-dfd9-4449-90ae-3b30d3d33050)
 
 
-# USER STORY 2
+### USER STORY 2
 
 While exploring Barcelona, Younus finds himself captivated by the breathtaking La Sagrada Familia. Eager to learn more, he takes out his phone, launches the web browser, and navigates to a Searchitect to search for "La Sagrada Familia."
 
@@ -318,7 +318,7 @@ Enthralled, Younus spends time admiring the various examples of Gaudi's work sho
 
 ![7](https://github.com/bounswe/bounswe2024group6/assets/114950236/7f44f87f-7898-416d-b4ff-f5a44d9d0efa)
 
-# USER STORY 3
+### USER STORY 3
 
 Oktay, an avid architecture enthusiast and computer engineering student at Boğaziçi University, logs into his account on the website 'Searchitect.' On his feed, he shares his passion by posting a question.
 
@@ -332,7 +332,7 @@ Oktay taps on the settings icon to access the options where he can make the desi
 
 ![20](https://github.com/bounswe/bounswe2024group6/assets/114950236/f72376be-816d-4722-b8a4-044e1635328c)
 
-# USER STORY 4
+### USER STORY 4
 
 
 Sunay, a friend of Oktay, learns about Searchitect through him and decides to visit the website. Upon arrival, she opts not to sign up immediately, choosing instead to browse as a guest and uses the guest search bar in order to search for Colloseum. 
@@ -347,7 +347,7 @@ However, as she tries to engage with the post, a pop-up interrupts her, promptin
 ![22](https://github.com/bounswe/bounswe2024group6/assets/114950236/c42f6a4a-a9f1-4f1e-8085-1452fa70b98d)
 
 
-# USER STORY 5
+### USER STORY 5
 
 While in Rome, Yunus opens the Searchitect app and types "#iwashere Colosseum" into the search bar. He finds a post by Oktay that includes the same hashtag.
 
@@ -368,9 +368,19 @@ Realizing his mistake, he navigates back to the feed and correctly clicks the op
 ## Repository
 
 [Issues](https://github.com/bounswe/bounswe2024group6/issues)
+
 [Communication plan](https://github.com/bounswe/bounswe2024group6/wiki/Communication-Plan)
+
 [Project Plan](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-1-Project-Plan)
+
 [Requirements](https://github.com/bounswe/bounswe2024group6/wiki/Requirements)
+
 [Scenarios and Mockups](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios-And-Mockup)
-[Research]()
+
+### Research
+* [Git as a Version Management System](https://github.com/bounswe/bounswe2024group6/wiki/Git-as-a-Version-Management-System)
+* [Our Favourite Repos](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Favourite-Repositories)
+* [Domain Analysis](https://github.com/bounswe/bounswe2024group6/wiki/Domain-Analysis)
+
+
 [Meeting Notes](https://github.com/bounswe/bounswe2024group6/wiki//Meeting-Notes-Template)

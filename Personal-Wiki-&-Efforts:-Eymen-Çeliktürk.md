@@ -27,7 +27,12 @@ eymenesad123@gmail.com
 * Did my own research.
 * Joined another meeting to discuss about our project.
 
-### Week 5 :  March 12 - March 18
+### Week 5 :  March 12 - March 15
+* Attended the weekly meeting.
+* Searched for previous years' milestones to understand the assignment better.
+* Participated at the issues that where determined in the meeting 
+* Update my wiki page and personal effort page
+### Week 6 :  March 15- March 18
 * Hosted the weekly meeting.
 * Searched for previous years' milestones to understand the assignment better.
 * Created issues that where determined in the meeting 

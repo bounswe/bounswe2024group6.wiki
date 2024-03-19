@@ -19,7 +19,7 @@
 | Searching and documenting Domain Analysis  |  🟨 | 🟨  | 🟨  | 🟨  | 🟩   | 🟨  | 🟨  | 🟨  | 🟨  | ⬜  |
 | Creating Meeting Notes Template  |  ⬜ | ⬜  | 🟥  | ⬜  | ⬜   | ⬜  | 🟨  | ⬜  | ⬜  | ⬜  |
 | Creating Personal Wiki & Efforts Page Template  |  ⬜ | 🟨  | 🟥  | 🟩  | ⬜   | ⬜  | ⬜  | ⬜  | ⬜  | ⬜  |
-| Organising README Page  |  🟥  |  ⬜ | ⬜  | ⬜  | ⬜   | 🟥   | ⬜  | ⬜  | ⬜  | ⬜  |
+| Organising README Page  |  🟥  |  ⬜ | ⬜  | 🟨 | ⬜  | 🟥   | ⬜  | ⬜  | ⬜  | ⬜  |
 | Creating a Personal Wiki & Efforts Page |  🟨 | 🟨  | 🟨  | 🟨 + 🟩  | 🟨  | 🟨  | 🟨  | 🟨  | 🟨  | 🟨  |
 | Organising Wiki Sidebar |  🟨 | 🟥  | 🟨  | 🟨  | 🟨  | 🟨  | 🟨  | 🟨  | 🟨  | 🟨  |
 | Organising Labels |  🟨 | 🟥  | 🟨  | 🟨  | 🟨  | 🟨  | 🟨  | 🟨  | 🟨  | 🟨  |

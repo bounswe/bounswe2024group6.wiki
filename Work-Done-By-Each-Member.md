@@ -61,3 +61,15 @@
 > | I have done a research about Linked Data and SPARQL semantic queries , documented it and presented in weekly meeting with Yunus Emre| [issue](https://github.com/bounswe/bounswe2024group6/issues/30) | [Research](https://github.com/bounswe/bounswe2024group6/wiki/Domain-Analysis) | 1.30 hours |
 > | We did another meeting with Anıl to obtain and document system requirements | [issue](https://github.com/bounswe/bounswe2024group6/issues/45) | [Requirements](https://github.com/bounswe/bounswe2024group6/wiki/Requirements) | 1 hour |
 
+
+### Halil Özkan
+> | Task Details | Issue Link | Wiki Link | Duration |
+> | ------------- | ------------- | ------------- | ------------- |
+> | Attended all meetings(except M-5) including weekly meetings and project specific meetings. Also, actively participated in discussions and decision making.  | -  | [#M-1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-1), [#M-2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-2), [#M-3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-3), [#M-4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-4), , [#M-6](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-6)  | total 6.30 hours |
+> | Reviewed past group repositories and wikis consistently to gain a deeper understanding of the tasks | - | - | continuous |
+> | Created my personal efforts/wiki page and wrote my personal efforts | [issue](https://github.com/bounswe/bounswe2024group6/issues/25)  | [Personal Wiki Page](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Halil-Özkan)  | 30 minutes |
+> | Updated my personal efforts/wiki page and wrote my personal efforts on a weekly basis | [issue](https://github.com/bounswe/bounswe2024group6/issues/25)  | [Personal Wiki Page](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Halil-Özkan)  | 15 mins each week |
+> | Eymen Çeliktürk and I made the research on Application Programming Interface (API) use and development and documented it | [issue](https://github.com/bounswe/bounswe2024group6/issues/33) | [Tools](https://github.com/bounswe/bounswe2024group6/wiki/Application-Programming-Interface-(API)-Use-and-Development) | 6 hours |
+> | Oktay Özel and I created requirements page and prepared the user requirements part | [issue](https://github.com/bounswe/bounswe2024group6/issues/44) | [Tools](https://github.com/bounswe/bounswe2024group6/wiki/Requirements) | 4 hours |
+> | Kaan Yolcu and I created Milestone 1 Project Plan page and prepared it | [issue](https://github.com/bounswe/bounswe2024group6/issues/55) | [Tools](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-1-Project-Plan) | 7 hours |
+

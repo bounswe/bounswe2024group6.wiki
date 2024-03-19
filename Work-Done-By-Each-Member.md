@@ -24,8 +24,8 @@
 > |Was the tracker for my teammates' personal wiki and effort page process , checked all of the wiki pages and closed the issues|[#13](https://github.com/bounswe/bounswe2024group6/issues/13)|-|30 mins |
 > |Studied the recent years' repositiories for contributing the wiki page and readme also editing my personal wiki page|-|-| continous|
 > | I made a brief web application development research examined various web sites documented my foundings and found a couple of videos documented beneficial for learning what web development is and ts fundamental parts | [#32](https://github.com/bounswe/bounswe2024group6/issues/32)| [page](https://github.com/bounswe/bounswe2024group6/wiki/Domain-Analysis) | 1 hour |
-> | I made a project plan in ProjectLibre documented my team members contributions so far by examining the oppened and closed issues and discussed the plan of the rest and according to this documented the future work  | [#55](https://github.com/bounswe/bounswe2024group6/issues/55)  | [page](https://github.com/bounswe/bounswe2024group6/wiki/Project-Plan)| 2.5 hours|
-> | I researched and discussed with my teammates about Non-Functional requirements determined them for our Project. | [#46](https://github.com/bounswe/bounswe2024group6/issues/46)  | [page](https://github.com/bounswe/bounswe2024group6/wiki/Requirements)  | 1 hours 20 minutes |
+> | I made a project plan in ProjectLibre documented my team members contributions so far by examining the oppened and closed issues and discussed the plan of the rest and according to this documented the future work  | [#55](https://github.com/bounswe/bounswe2024group6/issues/55)  | [page](https://github.com/bounswe/bounswe2024group6/wiki/Project-Plan)| 3.5 hours|
+> | I researched and discussed with my teammates about Non-Functional requirements determined them for our Project. | [#46](https://github.com/bounswe/bounswe2024group6/issues/46)  | [page](https://github.com/bounswe/bounswe2024group6/wiki/Requirements)  | 1.5 hours |
 
 
 ### Oktay Özel

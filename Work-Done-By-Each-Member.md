@@ -93,3 +93,21 @@
 > |||||
 > | Discussed and created the initial sketch of the app in a meeting with Oktay Özel  | [Issue](https://github.com/bounswe/bounswe2024group6/issues/52) |  | 1 hour 30 mins |
 > | Designed 20+ pages of mockups (Web/Desktop)  | [Issue](https://github.com/bounswe/bounswe2024group6/issues/52) | [Scenarios and Mockup](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios-And-Mockup) | 11 hours |
+
+### Aras Taşçı
+> | Task Details | Issue Link | Wiki Link | Duration |
+> | ------------- | ------------- | ------------- | ------------- |
+> | Participated in all meetings (both weekly and project-specific) and actively took part in discussions and decision making.  | -  | [#1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-1), [#2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-2), [#3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-3), [#4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-4), [#5](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-5), [#6](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-6)  | 7.5 hours total |
+> | Helped determine our issue labels and manually created them | [#1](https://github.com/bounswe/bounswe2024group6/issues/1) | - | 30 mins |
+> | Organized the wiki sidebar for the first time with a third party tool named [github-wiki-sidebar](https://github.com/adriantanasa/github-wiki-sidebar) | [#6](https://github.com/bounswe/bounswe2024group6/issues/6) | - | 20 mins |
+> | Created the determined personal wiki template at the meeting.| [#10](https://github.com/bounswe/bounswe2024group6/issues/10)| [Personal Wiki Template](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort-Template) | 5 mins |
+> | Created my personal wiki page and wrote my contributions regularly| [#3](https://github.com/bounswe/bounswe2024group6/issues/#3), [#16](https://github.com/bounswe/bounswe2024group6/issues/#16)   | [Personal Wiki Page](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Efforts:-Aras-Taşçı)  | 15 mins each week |
+> | Browsed GitHub to look at some interesting repos and wrote about my favourite one, and then updated it after collective revision| [#2](https://github.com/bounswe/bounswe2024group6/issues/3), [#22](https://github.com/bounswe/bounswe2024group6/issues/22) | [Personal Fav Repo Page](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Favourite-Repositories) | 2 hours |
+> | Hosted the second week's meeting and distributed and assigned issues among group members | [#14](https://github.com/bounswe/bounswe2024group6/issues/14)| [Meeting 2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-2) | 30 mins + 30 mins |
+> | Researched about mobile app development and documented my findings on the wiki |[#31](https://github.com/bounswe/bounswe2024group6/issues/31) | [Research Page](https://github.com/bounswe/bounswe2024group6/wiki/Domain-Analysis) | 1 hour |
+> | At the fifth meeting, collaboratively decided on the project domain and discussed the outline of the features of the site | - | [Meeting 5](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-5) | 2.45 hours |
+> | After deciding on the project topic, found a website with a similar domain and documented my analysis on the interesting parts and shortcomings of it| [#50](https://github.com/bounswe/bounswe2024group6/issues/50)| [Related Software Analysis](https://github.com/bounswe/bounswe2024group6/wiki/Related-Software-Analysis)| 1.5 hours |
+> | For the milestone report, contributed to the executive summary part by providing textual information for all the subsections and creating the list of deliverables and their status | [#54](https://github.com/bounswe/bounswe2024group6/issues/54) | -  | 2 hours |
+> | Contributed to the evaluation of tools and processes part at the milestone report by writing the subsections of GitHub, WhatsApp and Discord and Remarks | [#57](https://github.com/bounswe/bounswe2024group6/issues/57) | -  | 30 mins |
+> | Reviewed the scenarios and mockups part | [#67](https://github.com/bounswe/bounswe2024group6/issues/67) | [Scenarios and Mockup](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios-And-Mockup) | 10 mins | 
+> | Filled my work done by each member part | [#66](https://github.com/bounswe/bounswe2024group6/issues/66) | -  | 25 mins |

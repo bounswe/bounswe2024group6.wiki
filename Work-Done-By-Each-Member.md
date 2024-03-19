@@ -26,6 +26,7 @@
 > | I made a brief web application development research examined various web sites documented my foundings and found a couple of videos documented beneficial for learning what web development is and ts fundamental parts | [#32](https://github.com/bounswe/bounswe2024group6/issues/32)| [page](https://github.com/bounswe/bounswe2024group6/wiki/Domain-Analysis) | 1 hour |
 > | I made a project plan in ProjectLibre documented my team members contributions so far by examining the oppened and closed issues and discussed the plan of the rest and according to this documented the future work  | [#55](https://github.com/bounswe/bounswe2024group6/issues/55)  | [page](https://github.com/bounswe/bounswe2024group6/wiki/Project-Plan)| 3.5 hours|
 > | I researched and discussed with my teammates about Non-Functional requirements determined them for our Project. | [#46](https://github.com/bounswe/bounswe2024group6/issues/46)  | [page](https://github.com/bounswe/bounswe2024group6/wiki/Requirements)  | 1.5 hours |
+>|Filled my work done here and my personal wiki page checking what I have done for now | - | - | 30 mins |
 
 
 ### Oktay Özel

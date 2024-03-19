@@ -24,7 +24,7 @@
 * [Elicitation Questions](./Elicitation-Questions)
 * [Project Plan](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-1-Project-Plan)
 * [Work Done By Each Member](./Work-Done-By-Each-Member)
-* [Scenarios](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios)
+* [Scenarios-Mockups](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios-And-Mockup)
 * [Responsibility Assignment Matrix](./Responsibility-Assignment-Matrix)
 
 ## 🔬 Research

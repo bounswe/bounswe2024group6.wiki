@@ -63,3 +63,21 @@ However, as she tries to engage with the post, a pop-up interrupts her, promptin
 
 ![22](https://github.com/bounswe/bounswe2024group6/assets/114950236/c42f6a4a-a9f1-4f1e-8085-1452fa70b98d)
 
+
+# USER STORY 5
+
+While in Rome, Yunus opens the Searchitect app and types "#iwashere Colosseum" into the search bar. He finds a post by Oktay that includes the same hashtag.
+
+![9](https://github.com/bounswe/bounswe2024group6/assets/114950236/4c4a52b5-0c94-40e9-8c5a-94d564bb8f12)
+
+Curious, he browses through Oktay's other posts and decides to interact with one of them, leaving a like and a comment. 
+![10](https://github.com/bounswe/bounswe2024group6/assets/114950236/7b916af1-b1ed-41bc-89f8-1b86c1303390)
+After posting his text comment,
+![11](https://github.com/bounswe/bounswe2024group6/assets/114950236/6331625b-d651-4116-a3fb-30cdaa85af62)
+Younus wants to add a photo as well 
+![12](https://github.com/bounswe/bounswe2024group6/assets/114950236/10ca13d5-f8ad-4825-bbc4-8b76f3814420)
+
+but accidentally clicks the report button
+![13](https://github.com/bounswe/bounswe2024group6/assets/114950236/ee2d94fa-addf-4e4b-b141-ea6cebcd5655)
+Realizing his mistake, he navigates back to the feed options and selects the 'top' filter to view the most interacted-with posts.
+![14](https://github.com/bounswe/bounswe2024group6/assets/114950236/fe62aeea-6d37-42a9-8511-910d00f2e3c9)

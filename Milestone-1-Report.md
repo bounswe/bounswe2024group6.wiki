@@ -364,6 +364,13 @@ Instead, he wants to add a photo to Oktay's post, but accidentally clicks the re
 Realizing his mistake, he navigates back to the feed and correctly clicks the option to upload a photo. 
 ![13](https://github.com/bounswe/bounswe2024group6/assets/114950236/f0d9fc7a-9609-4091-b6c4-77e15cf15732)
 
+### Mobile version 
+![1](https://github.com/bounswe/bounswe2024group6/assets/114950236/2e77920f-38e8-44de-8646-aac5a45e8cda)
+![2](https://github.com/bounswe/bounswe2024group6/assets/114950236/4c9cb2e6-1ca9-41c8-a40d-5dc85932052c)
+![3](https://github.com/bounswe/bounswe2024group6/assets/114950236/1847ca10-8ef3-45d4-b386-1663d0c9834e)
+![4](https://github.com/bounswe/bounswe2024group6/assets/114950236/13d9743d-a6a6-465d-b00b-5ebcce13733e)
+![5](https://github.com/bounswe/bounswe2024group6/assets/114950236/95c1d01e-0178-4354-b0dd-eada01b76af6)
+
 
 ## Repository
 

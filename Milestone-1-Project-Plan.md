@@ -1,5 +1,5 @@
 ## Project Name: 
-Architectural Sytles-bounswe2024group6
+Searchitect-bounswe2024group6
 
 ## Objective:
 
@@ -64,11 +64,12 @@ We will address any implementation issues as they arise during the development p
 
 Teams will be determined based on individual skills and interests, with each team focusing on specific aspects of development, testing, and deployment.
 
-
-
 ### Developing Web Application & API:
 
 We will use "wikiarquitectura.com" as the main API to gather architectural knowledge. Additionally, we will explore other relevant APIs identified during the research phase to enhance the functionality and content of our application.
+
+### UI/UX Design
+Will implement the UI according to our scenarios and mock ups [here](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios-And-Mockup).We will have user pages , login pages and other searching pages like architectural and architecht .
 
 ### Quality Assurance:
 

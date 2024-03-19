@@ -1,11 +1,19 @@
 5 Scenarios of the possible usage of the website:
 ![1](https://github.com/bounswe/bounswe2024group6/assets/114950236/423b92d2-0341-4a3f-aa05-dfd28c79a84a)
 # USER STORY
-* First-year architecture student James needs to submit a paper that specific about an architectural design. To do this, he visits a website, and separately inputs "classical architecture" and "Gothic architecture" into the search bar. Afterwards, he collects photos from the site, reads the information provided, and notes down their locations.
 
-* John, an engineering student, is seeking inspiration for his thesis on bridge structures. He accesses an online architecture database to explore various bridge designs. John types "suspension bridges" and "arch bridges" into the search bar on separate occasions. He’s presented with a wealth of images and articles. Intrigued by particular designs, John downloads high-resolution images, reads detailed descriptions, and takes note of the bridges' locations for potential site visits. His research on the website is instrumental in shaping his thesis on the evolution and engineering of bridge designs.
 
-* History student Alex is researching ancient Roman architecture for a class assignment. He visits an educational website, enters "Roman aqueducts" into the search bar, examines the images, reads up on their history, and records their locations for a potential future visit.
+* History student Alex is researching neoclassical architecture for a class assignment. He visits the website, creates an account, logs in, enters "neoclassical architecture" into the search bar, examines the images, reads up on their history, and records their locations for a potential future visit. Then he access the people's view on neoclassical architecture on feed. 
+![2](https://github.com/bounswe/bounswe2024group6/assets/114950236/83722c90-4345-4d3b-8841-88331647ae89)
+
+![3](https://github.com/bounswe/bounswe2024group6/assets/114950236/83225b2c-7dd7-45ae-a4bb-c11e5582a8a7)
+
+![8](https://github.com/bounswe/bounswe2024group6/assets/114950236/32e43242-4e1e-4e81-a1aa-12d180d186f8)
+
+![11](https://github.com/bounswe/bounswe2024group6/assets/114950236/9fb0a821-dfd9-4449-90ae-3b30d3d33050)
+
+
+
 
 * While touring Barcelona, Emma stands in awe in front of the majestic Sagrada Familia. Curious about its past, she opens her web browser on her phone, visits a popular travel information website, and searches for "Sagrada Familia." She reads about the basilica's long history, Gaudí's vision, and the ongoing construction efforts, all on the website's dedicated page for this architectural wonder.
 

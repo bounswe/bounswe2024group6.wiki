@@ -3,14 +3,22 @@
 # USER STORY 1
 
 
-* History student Alex is researching neoclassical architecture for a class assignment. He visits the website, creates an account, logs in, enters "neoclassical architecture" into the search bar, examines the images, reads up on their history, and records their locations for a potential future visit. Then he access the people's view on neoclassical architecture on feed. 
+Alex, a history student, is conducting research on neoclassical architecture for a class assignment. He navigates to a website, where he proceeds to register an account.  
+
 ![1](https://github.com/bounswe/bounswe2024group6/assets/114950236/423b92d2-0341-4a3f-aa05-dfd28c79a84a)
+
 
 ![2](https://github.com/bounswe/bounswe2024group6/assets/114950236/83722c90-4345-4d3b-8841-88331647ae89)
 
+After logging in, he inputs "neoclassical architecture" into the search bar and begins to explore the available images
+
 ![3](https://github.com/bounswe/bounswe2024group6/assets/114950236/83225b2c-7dd7-45ae-a4bb-c11e5582a8a7)
 
+Intrigued by the visual representation of neoclassical architecture, Alex delves into the historical context of these structures and notes their locations, contemplating a future visit to see them in person. 
+
 ![8](https://github.com/bounswe/bounswe2024group6/assets/114950236/32e43242-4e1e-4e81-a1aa-12d180d186f8)
+
+To gain a broader perspective, he also explores public opinions on neoclassical architecture by accessing the site's feed section.
 
 ![11](https://github.com/bounswe/bounswe2024group6/assets/114950236/9fb0a821-dfd9-4449-90ae-3b30d3d33050)
 

@@ -1,6 +1,6 @@
 5 Scenarios of the possible usage of the website:
 
-# USER STORY
+# USER STORY 1
 
 
 * History student Alex is researching neoclassical architecture for a class assignment. He visits the website, creates an account, logs in, enters "neoclassical architecture" into the search bar, examines the images, reads up on their history, and records their locations for a potential future visit. Then he access the people's view on neoclassical architecture on feed. 
@@ -15,7 +15,7 @@
 ![11](https://github.com/bounswe/bounswe2024group6/assets/114950236/9fb0a821-dfd9-4449-90ae-3b30d3d33050)
 
 
-
+# USER STORY 2
 
 * While touring Barcelona, Emma stands in awe in front of the majestic La Sagrada Familia. Curious about its architect, she opens her web browser on her phone, visits the website, and searches for "La Sagrada Familia" She reads about the building's history, then sees Gaudi, clicks the link. She reads the biography of Antoni Gaudi, and enjoys the views of his artwork, all on the website's dedicated page for this architectural wonder.
 ![4](https://github.com/bounswe/bounswe2024group6/assets/114950236/41a47e48-f501-4bba-ad6c-531867e636cc)

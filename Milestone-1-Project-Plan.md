@@ -57,18 +57,24 @@ To mitigate these risks, we will maintain open communication within the team, re
 
 ### Implementation Issues:
 
+We will address any implementation issues as they arise during the development phase, prioritizing tasks based on their impact on project timelines and objectives.
+
 
 ### Determining Teams:
+
+Teams will be determined based on individual skills and interests, with each team focusing on specific aspects of development, testing, and deployment.
+
 
 
 ### Developing Web Application & API:
 
-We will use "wikiarquitectura.com" as main API to take our knowledge, we described it in "Related Software Analysis" in details. We 
+We will use "wikiarquitectura.com" as the main API to gather architectural knowledge. Additionally, we will explore other relevant APIs identified during the research phase to enhance the functionality and content of our application.
 
 ### Quality Assurance:
 
-
+We will conduct thorough testing and quality assurance measures to ensure the reliability, security, and usability of our application before deployment.
 
 ### Final Report:
 
+A final report will be prepared at the conclusion of the project, summarizing our achievements, challenges, lessons learned, and recommendations for future improvements.
 

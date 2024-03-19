@@ -73,3 +73,15 @@
 > | Oktay Özel and I created requirements page and prepared the user requirements part | [issue](https://github.com/bounswe/bounswe2024group6/issues/44) | [Requirements](https://github.com/bounswe/bounswe2024group6/wiki/Requirements) | 2 hours |
 > | Kaan Yolcu and I created Milestone 1 Project Plan page and prepared it | [issue](https://github.com/bounswe/bounswe2024group6/issues/55) | [Project Plan](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-1-Project-Plan) | 5 hours |
 
+
+### Eymen Çeliktürk
+> | Task Details | Issue Link | Wiki Link | Duration |
+> | ------------- | ------------- | ------------- | ------------- |
+> | Attended all meetings including weekly meetings and project specific meetings. Also, actively participated in discussions and decision making.  | -  | [#M-1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-1), [#M-2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-2), [#M-3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-3), [#M-4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-4), , [#M-6](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-6)  | total 8 hours |
+> | Reviewed past group repositories and wikis consistently to gain a deeper understanding of the tasks | - | - | continuous |
+> | Created my personal efforts/wiki page and wrote my personal efforts | [issue](https://github.com/bounswe/bounswe2024group6/issues/61)  | [Personal Wiki Page](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Halil-Özkan)  | 30 minutes |
+> | Updated my personal efforts/wiki page and wrote my personal efforts on a weekly basis | [issue](https://github.com/bounswe/bounswe2024group6/issues/25)  | [Personal Wiki Page](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Efforts:-Eymen-Çeliktürk)  | 20 mins each week |
+> | Halil Özkan and I made the research on Application Programming Interface (API) use and development and documented it | [issue](https://github.com/bounswe/bounswe2024group6/issues/33) | [API&Development](https://github.com/bounswe/bounswe2024group6/wiki/Application-Programming-Interface-(API)-Use-and-Development) | 3 hours |
+> | I created scenarios and mockups(Yunus Emre Özdemir) page and update when Yunus Emre Özdemir updates the mockups| [issue](https://github.com/bounswe/bounswe2024group6/issues/43) [update](https://github.com/bounswe/bounswe2024group6/issues/67) | [Scenarios-Mockups](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios-And-Mockup) | 4 hours |
+> | I updated the readme page for better styling | [issue](https://github.com/bounswe/bounswe2024group6/issues/55) | [issue](https://github.com/bounswe/bounswe2024group6/issues/15) | 5 hours |
+> | I was the tracker of the last week and had the responsibility to review final version of milestone 1 | [issue](https://github.com/bounswe/bounswe2024group6/issues/53) |

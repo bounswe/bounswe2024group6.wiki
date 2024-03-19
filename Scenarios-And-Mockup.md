@@ -29,10 +29,11 @@ While exploring Barcelona, Emma finds herself captivated by the breathtaking La 
 
 ![4](https://github.com/bounswe/bounswe2024group6/assets/114950236/41a47e48-f501-4bba-ad6c-531867e636cc)
 
-Immersed in the rich history of this architectural marvel, her curiosity grows when she encounters the name Gaudi. Clicking on the link, she is directed to a dedicated page where she delves into the biography of Antoni Gaudi. 
+She realizes that she already logged in the website. Reaches the search bar.
 
 ![5](https://github.com/bounswe/bounswe2024group6/assets/114950236/db55389b-7ece-4a85-a860-e80ef4f8c600)
 
+Immersed in the rich history of this architectural marvel, her curiosity grows when she encounters the name Gaudi. Clicking on the link, she is directed to a dedicated page where she delves into the biography of Antoni Gaudi. 
 Enthralled, Emma spends time admiring the various examples of Gaudi's work showcased on the website, appreciating the genius behind the designs.
 
 ![7](https://github.com/bounswe/bounswe2024group6/assets/114950236/7f44f87f-7898-416d-b4ff-f5a44d9d0efa)

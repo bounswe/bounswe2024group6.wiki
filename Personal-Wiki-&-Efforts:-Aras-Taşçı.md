@@ -55,9 +55,16 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 
 ### Week 5: March 12 - March 18
 
+| Task                                | Issue Link                                | Estimated Duration | Duration|
+|-------------------------------------|-------------------------------------------|----------|
+| Attended the weekly meeting and the extra meeting, got to meet with people in-person. |                |  120 mins | 140 mins       |
+| Written the related software analysis for the project. | [#50](https://github.com/bounswe/bounswe2024group6/issues/50)    | 1 hour        |    90 mins      |
+| Contributed to the executive summary part of the milestone report |  [#54](https://github.com/bounswe/bounswe2024group6/issues/54) | 2 hours  | 2 hours |
+
+
+### Week 6: March 19 - March 25
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
-| Attended the weekly meeting and the extra meeting, got to meet with people in-person. |                |   140 mins       |
-| Written the related software analysis for the project. | [#50](https://github.com/bounswe/bounswe2024group6/issues/50)            |    90 mins      |
-
+| Reviewed Scenarios and Mockup |      [#67](https://github.com/bounswe/bounswe2024group6/issues/67)          |   10 mins       |
+| Filled my work done by each member part | [#66](https://github.com/bounswe/bounswe2024group6/issues/66) | 30 mins | 25 mins |
 

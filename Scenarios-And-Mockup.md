@@ -17,6 +17,10 @@
 
 
 
-* While touring Barcelona, Emma stands in awe in front of the majestic Sagrada Familia. Curious about its past, she opens her web browser on her phone, visits a popular travel information website, and searches for "Sagrada Familia." She reads about the basilica's long history, Gaudí's vision, and the ongoing construction efforts, all on the website's dedicated page for this architectural wonder.
+* While touring Barcelona, Emma stands in awe in front of the majestic La Sagrada Familia. Curious about its architect, she opens her web browser on her phone, visits the website, and searches for "La Sagrada Familia" She reads about the building's history, then sees Gaudi, clicks the link. She reads the biography of Antoni Gaudi, and enjoys the views of his artwork, all on the website's dedicated page for this architectural wonder.
+![4](https://github.com/bounswe/bounswe2024group6/assets/114950236/41a47e48-f501-4bba-ad6c-531867e636cc)
+![5](https://github.com/bounswe/bounswe2024group6/assets/114950236/db55389b-7ece-4a85-a860-e80ef4f8c600)
+![7](https://github.com/bounswe/bounswe2024group6/assets/114950236/7f44f87f-7898-416d-b4ff-f5a44d9d0efa)
+
 
 * Art history major Sophie is exploring Gothic architecture for her thesis. She navigates to a digital library, types "Gothic cathedrals" into the search field, scrutinizes the detailed photographs, studies their structural features, and notes the evolution of the rib vault and flying buttress designs through different periods.

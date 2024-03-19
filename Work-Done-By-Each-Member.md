@@ -95,8 +95,8 @@
 > | Updated my Personal Effort Journal every week |-|[Personal Wiki & Effort Page](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Yunus-Emre-Özdemir)|50 minutes|
 > | Restructured the wiki home page |[Issue](https://github.com/bounswe/bounswe2024group6/issues/11)|[Wiki Home Page](https://github.com/bounswe/bounswe2024group6/wiki)|1 hour|
 > | Did a research on Linked Data and SPARQL semantic queries and documented it with Battal Hazar |[Issue](https://github.com/bounswe/bounswe2024group6/issues/30)|[Domain Analysis](https://github.com/bounswe/bounswe2024group6/wiki/Domain-Analysis)|1.30 hours|
-> | Created a new meeting notes template |[Issue](https://github.com/bounswe/bounswe2024group6/issues/35)||30 minutes|
-> | Updated previous meetings' notes according to the new template|[Issue](https://github.com/bounswe/bounswe2024group6/issues/35)|[Meeting Notes Template](https://github.com/bounswe/bounswe2024group6/wiki//Meeting-Notes-Template)|1 hour|
+> | Created a new meeting notes template |[Issue](https://github.com/bounswe/bounswe2024group6/issues/35)|[Meeting Notes Template](https://github.com/bounswe/bounswe2024group6/wiki//Meeting-Notes-Template)|30 minutes|
+> | Updated previous meetings' notes according to the new template|[Issue](https://github.com/bounswe/bounswe2024group6/issues/35)|[#1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-1), [#2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-2), [#3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-3)|1 hour|
 > | Discussed and created the initial sketch of the app in a meeting with Oktay Özel  | [Issue](https://github.com/bounswe/bounswe2024group6/issues/52) |  | 1 hour 30 minutes |
 > | Designed 20+ pages of mockups (Web/Desktop)  | [Issue](https://github.com/bounswe/bounswe2024group6/issues/52) | [Scenarios and Mockup](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios-And-Mockup) | 11 hours |
 

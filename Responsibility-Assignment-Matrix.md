@@ -38,5 +38,5 @@
 | Creating a Template Table for Work Done By Each Member Page | ⬜  | ⬜   | ⬜  | ⬜  | 🟥  | 🟩  | ⬜   | ⬜  | ⬜  | ⬜  |
 | Filling the Table for Work Done By Each Member Page | 🟨  | 🟨  | 🟨  | 🟨  | 🟨  | 🟨 + 🟩 | 🟨  | 🟨  | 🟨  | 🟨  |    ??
 | Creating Evaluation of Tools and Processes Part | ⬜  | 🟥   | ⬜  | ⬜  | ⬜  | ⬜ + 🟩 | ⬜   | 🟨  | ⬜  | ⬜  |
-| Creating Mock-ups For the Project | 🟥 + 🟩  | ⬜  | 🟥  | ⬜  | ⬜  |  ⬜ | ⬜   | ⬜  | ⬜  | ⬜  |
+| Creating Mock-ups For the Project | 🟥 + 🟩  | 🟩  | 🟥  | ⬜  | 🟩  |  ⬜ | ⬜   | ⬜  | ⬜  | ⬜  |
 | Creating Responsibility Assignment Matrix  | ⬜  | ⬜  | 🟩  | ⬜  | 🟥  | ⬜  | ⬜   | ⬜  | ⬜  | ⬜  |

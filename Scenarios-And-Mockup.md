@@ -7,9 +7,6 @@ Younus, a history student, is conducting research on neoclassical architecture f
 
 ![1](https://github.com/bounswe/bounswe2024group6/assets/114950236/423b92d2-0341-4a3f-aa05-dfd28c79a84a)
 
-
-![2](https://github.com/bounswe/bounswe2024group6/assets/114950236/83722c90-4345-4d3b-8841-88331647ae89)
-
 After logging in, he inputs "neoclassical architecture" into the search bar and begins to explore the available images
 
 ![3](https://github.com/bounswe/bounswe2024group6/assets/114950236/83225b2c-7dd7-45ae-a4bb-c11e5582a8a7)

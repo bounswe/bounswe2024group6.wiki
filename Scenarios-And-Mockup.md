@@ -25,9 +25,16 @@ To gain a broader perspective, he also explores public opinions on neoclassical 
 
 # USER STORY 2
 
-* While touring Barcelona, Emma stands in awe in front of the majestic La Sagrada Familia. Curious about its architect, she opens her web browser on her phone, visits the website, and searches for "La Sagrada Familia" She reads about the building's history, then sees Gaudi, clicks the link. She reads the biography of Antoni Gaudi, and enjoys the views of his artwork, all on the website's dedicated page for this architectural wonder.
+While exploring Barcelona, Emma finds herself captivated by the breathtaking La Sagrada Familia. Eager to learn more, she takes out her phone, launches the web browser, and navigates to a website to search for "La Sagrada Familia."
+
 ![4](https://github.com/bounswe/bounswe2024group6/assets/114950236/41a47e48-f501-4bba-ad6c-531867e636cc)
+
+Immersed in the rich history of this architectural marvel, her curiosity grows when she encounters the name Gaudi. Clicking on the link, she is directed to a dedicated page where she delves into the biography of Antoni Gaudi. 
+
 ![5](https://github.com/bounswe/bounswe2024group6/assets/114950236/db55389b-7ece-4a85-a860-e80ef4f8c600)
+
+Enthralled, Emma spends time admiring the various examples of Gaudi's work showcased on the website, appreciating the genius behind the designs.
+
 ![7](https://github.com/bounswe/bounswe2024group6/assets/114950236/7f44f87f-7898-416d-b4ff-f5a44d9d0efa)
 
 

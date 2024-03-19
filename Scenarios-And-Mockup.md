@@ -3,7 +3,7 @@
 # USER STORY 1
 
 
-Alex, a history student, is conducting research on neoclassical architecture for a class assignment. He navigates to a website, where he proceeds to register an account.  
+Younus, a history student, is conducting research on neoclassical architecture for a class assignment. He navigates to a website, where he proceeds to register an account.  
 
 ![1](https://github.com/bounswe/bounswe2024group6/assets/114950236/423b92d2-0341-4a3f-aa05-dfd28c79a84a)
 
@@ -25,7 +25,7 @@ To gain a broader perspective, he also explores public opinions on neoclassical 
 
 # USER STORY 2
 
-While exploring Barcelona, Emma finds herself captivated by the breathtaking La Sagrada Familia. Eager to learn more, she takes out her phone, launches the web browser, and navigates to a website to search for "La Sagrada Familia."
+While exploring Barcelona, Younus finds herself captivated by the breathtaking La Sagrada Familia. Eager to learn more, she takes out her phone, launches the web browser, and navigates to a website to search for "La Sagrada Familia."
 
 ![4](https://github.com/bounswe/bounswe2024group6/assets/114950236/41a47e48-f501-4bba-ad6c-531867e636cc)
 
@@ -40,7 +40,7 @@ Enthralled, Emma spends time admiring the various examples of Gaudi's work showc
 
 # USER STORY 3
 
-Oktay Özel, an avid architecture enthusiast and computer engineering student at Boğaziçi University, logs into his account on the website 'Searchitect.' On his feed, he shares his passion by posting a question.
+Oktay, an avid architecture enthusiast and computer engineering student at Boğaziçi University, logs into his account on the website 'Searchitect.' On his feed, he shares his passion by posting a question.
 
 ![18](https://github.com/bounswe/bounswe2024group6/assets/114950236/80d8f4fc-067c-4060-ac5e-de313d8762bf)
 

@@ -288,4 +288,4 @@ Realizing his mistake, he navigates back to the feed and correctly clicks the op
 | Creating Evaluation of Tools and Processes Part | ⬜  | 🟥   | ⬜  | ⬜  | ⬜  | ⬜ + 🟩 | ⬜   | 🟨  | ⬜  | ⬜  |
 | Creating Scenarios and Mock-ups For the Project | 🟥 + 🟩  | 🟩  | ⬜  | ⬜  | 🟩  |   🟩  +  🟥 | ⬜   | ⬜  | ⬜  | ⬜  |
 | Creating Responsibility Assignment Matrix  | ⬜  | ⬜  | 🟩  | ⬜  | 🟥  | ⬜  | ⬜   | ⬜  | ⬜  | ⬜  |
-
+| Final review, preparation and submission  | 🟩  | ⬜  | ⬜ | ⬜  | 🟩  | 🟥  | ⬜   | ⬜  | ⬜  | ⬜  |

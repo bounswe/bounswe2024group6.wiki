@@ -85,3 +85,9 @@
 > | I created scenarios and mockups(Yunus Emre Özdemir) page and update when Yunus Emre Özdemir updates the mockups| [issue](https://github.com/bounswe/bounswe2024group6/issues/43) [update](https://github.com/bounswe/bounswe2024group6/issues/67) | [Scenarios-Mockups](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios-And-Mockup) | 4 hours |
 > | I updated the readme page for better styling | [issue](https://github.com/bounswe/bounswe2024group6/issues/55) | [issue](https://github.com/bounswe/bounswe2024group6/issues/15) | 5 hours |
 > | I was the tracker of the last week and had the responsibility to review final version of milestone 1 | [issue](https://github.com/bounswe/bounswe2024group6/issues/53) |  | 2 hours |
+
+### Yunus Emre Özdemir
+> | Task Details | Issue Link | Wiki Link | Duration |
+> | ------------- | ------------- | ------------- | ------------- |
+> |||||
+

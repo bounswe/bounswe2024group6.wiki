@@ -1,9 +1,11 @@
 5 Scenarios of the possible usage of the website:
-![1](https://github.com/bounswe/bounswe2024group6/assets/114950236/423b92d2-0341-4a3f-aa05-dfd28c79a84a)
+
 # USER STORY
 
 
 * History student Alex is researching neoclassical architecture for a class assignment. He visits the website, creates an account, logs in, enters "neoclassical architecture" into the search bar, examines the images, reads up on their history, and records their locations for a potential future visit. Then he access the people's view on neoclassical architecture on feed. 
+![1](https://github.com/bounswe/bounswe2024group6/assets/114950236/423b92d2-0341-4a3f-aa05-dfd28c79a84a)
+
 ![2](https://github.com/bounswe/bounswe2024group6/assets/114950236/83722c90-4345-4d3b-8841-88331647ae89)
 
 ![3](https://github.com/bounswe/bounswe2024group6/assets/114950236/83225b2c-7dd7-45ae-a4bb-c11e5582a8a7)

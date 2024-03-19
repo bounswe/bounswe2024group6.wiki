@@ -89,5 +89,5 @@
 ### Yunus Emre Özdemir
 > | Task Details | Issue Link | Wiki Link | Duration |
 > | ------------- | ------------- | ------------- | ------------- |
-> |||||
+> | Attended all weekly meetings except Meeting-6, contributed to discussions and decision making process. |-|[#1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-1), [#2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-2), [#3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-3), [#4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-4), [#5](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-5), [#6](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-6)|6.30 hours|
 

@@ -72,12 +72,11 @@ While in Rome, Yunus opens the Searchitect app and types "#iwashere Colosseum" i
 
 Curious, he browses through Oktay's other posts and decides to interact with one of them, leaving a like and a comment. 
 ![10](https://github.com/bounswe/bounswe2024group6/assets/114950236/7b916af1-b1ed-41bc-89f8-1b86c1303390)
-After posting his text comment, he selects the 'top' filter to view the most interacted-with posts, but doesn't do the filtering.
-
-![16](https://github.com/bounswe/bounswe2024group6/assets/114950236/db754464-a158-42be-a0c0-9d79c1e80241)
-Instead, he wants to add a photo to Oktay's post,
+After posting his text comment, 
 ![14](https://github.com/bounswe/bounswe2024group6/assets/114950236/be183c39-4cfb-4f8e-a079-edba9ebc50d7)
-but accidentally clicks the report button.
+he selects the 'top' filter to view the most interacted-with posts, but doesn't do the filtering.
+![16](https://github.com/bounswe/bounswe2024group6/assets/114950236/db754464-a158-42be-a0c0-9d79c1e80241)
+Instead, he wants to add a photo to Oktay's post, but accidentally clicks the report button.
 ![15](https://github.com/bounswe/bounswe2024group6/assets/114950236/9bc80e40-f645-4c5b-98ef-4f9ca41a371b)
 Realizing his mistake, he navigates back to the feed and correctly clicks the option to upload a photo. 
 ![13](https://github.com/bounswe/bounswe2024group6/assets/114950236/f0d9fc7a-9609-4091-b6c4-77e15cf15732)

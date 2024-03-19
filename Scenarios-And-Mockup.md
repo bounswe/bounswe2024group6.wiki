@@ -38,5 +38,16 @@ Enthralled, Emma spends time admiring the various examples of Gaudi's work showc
 
 ![7](https://github.com/bounswe/bounswe2024group6/assets/114950236/7f44f87f-7898-416d-b4ff-f5a44d9d0efa)
 
+# USER STORY 3
 
-* Art history major Sophie is exploring Gothic architecture for her thesis. She navigates to a digital library, types "Gothic cathedrals" into the search field, scrutinizes the detailed photographs, studies their structural features, and notes the evolution of the rib vault and flying buttress designs through different periods.
+Oktay Özel, an avid architecture enthusiast and computer engineering student at Boğaziçi University, logs into his account on the website 'Searchitect.' On his feed, he shares his passion by posting a question.
+
+![18](https://github.com/bounswe/bounswe2024group6/assets/114950236/80d8f4fc-067c-4060-ac5e-de313d8762bf)
+
+Noticing that his profile photo is outdated, Oktay clicks on the profile icon located on the top right side of the page. He then selects the "Profile" button to proceed with updating his information.
+
+![19](https://github.com/bounswe/bounswe2024group6/assets/114950236/154c7a86-d899-4c5f-b1b9-8b05e2c17520)
+
+Oktay taps on the settings icon to access the options where he can make the desired changes to his profile, including updating his profile picture.
+
+![20](https://github.com/bounswe/bounswe2024group6/assets/114950236/f72376be-816d-4722-b8a4-044e1635328c)

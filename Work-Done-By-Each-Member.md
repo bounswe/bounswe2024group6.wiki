@@ -99,6 +99,7 @@
 > | Updated previous meetings' notes according to the new template|[Issue](https://github.com/bounswe/bounswe2024group6/issues/35)|[#1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-1), [#2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-2), [#3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-3)|1 hour|
 > | Discussed and created the initial sketch of the app in a meeting with Oktay Özel  | [Issue](https://github.com/bounswe/bounswe2024group6/issues/52) |  | 1 hour 30 minutes |
 > | Designed 20+ pages of mockups (Web/Desktop)  | [Issue](https://github.com/bounswe/bounswe2024group6/issues/52) | [Scenarios and Mockup](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios-And-Mockup) | 11 hours |
+> | Filled my part in the Work Done by Each Member page ||[Work Done Page](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member)|20 minutes|
 
 ### Aras Taşçı
 > | Task Details | Issue Link | Wiki Link | Duration |

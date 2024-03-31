@@ -19,6 +19,7 @@
 * [Meeting 4](./Meeting-4)
 * [Meeting 5](./Meeting-5)
 * [Meeting 6](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-6)
+* [Meeting 7](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-7)
 ## 💻 Project
 * [Requirements](./Requirements)
 * [Elicitation Questions](./Elicitation-Questions)

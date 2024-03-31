@@ -2,7 +2,7 @@
 
 | 📅 Date | 🕐 Time | ⏲️ Duration | 📍 Context | 👤 Host |
 |---|---|---|---|---|
-| 31.03.2024 | 23.00 | 35 Minutes | Discord | Kaan Yolcu |
+| March 31st, 2024, Wednesday | 23.00 | 35 Minutes | Discord | Kaan Yolcu |
 
 ## 👤 Attendees
 | ❔ | 👤 Member             |

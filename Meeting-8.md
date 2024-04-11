@@ -40,5 +40,5 @@
 | Use case Diagrams  | Oktay and Kaan       | April 12th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/69) |
 | Class Diagrams |  Elif, Halil, Aras, and Battal      | April 12th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/70) |
 | Sequence Diagrams | Ebru, Anıl, Eymen, and Yunus Emre | April 12th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/71)  |
-| Tracker of the week and diagrams | Halil | March 12th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/72)  |
+| Tracker of the week and diagrams | Halil | April 12th, 2024 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/72)  |
 

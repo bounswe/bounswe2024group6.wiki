@@ -68,7 +68,7 @@
 <summary>1.1.4 Profile Requirements</summary>
 <br>
 
-* Only Users should have a profile
+* Only Registered Users should have a profile
 * A profile shall have an initial avatar.
 * A profile shall have biography section.
 * A profile should let the user to update its avatar.

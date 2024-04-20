@@ -12,11 +12,11 @@ sequenceDiagram
   alt success
     AccountServer->>Database: Credentials
     Database-->>AccountServer: Success
-    AccountServer-->>User: Success
+    AccountServer-->>User: <200, Success>
   else username/email exists
     Database-->>AccountServer: <1062, ER_DUP_ENTRY>
     deactivate Database
-    AccountServer-->>User: 409 Conflict (Email Already Exists)
+    AccountServer-->>User: <409, Conflict>
     deactivate AccountServer
   end
 ```

@@ -8,16 +8,18 @@ sequenceDiagram
   participant Database
   User->>AccountServer: createAccount(username, email, password)
   activate AccountServer
-  AccountServer->>Database: Validate Credentials
+  AccountServer->>Database: Credentials
   activate Database
   alt success
-    Database-->>AccountServer: User Data
-    AccountServer->>AccountServer: Issue JWT
-    AccountServer-->>User: JWT
-  else failure
-    Database-->>AccountServer: failure
+    Database-->>AccountServer: Success
+    AccountServer-->>User: Success
+  else username exists
+    Database-->>AccountServer: Username Already Exists
+    AccountServer-->>User: 409 Conflict (Username Already Exists)
+  else email exists
+    Database-->>AccountServer: Email Already Exists
     deactivate Database
-    AccountServer-->>User: 401 Unauthorized
+    AccountServer-->>User: 409 Conflict (Email Already Exists)
     deactivate AccountServer
   end
 ```

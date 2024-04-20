@@ -20,6 +20,8 @@
 * [Meeting 5](./Meeting-5)
 * [Meeting 6](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-6)
 * [Meeting 7](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-7)
+* [Meeting 8](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-8)
+* [Meeting 9](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-9)
 * [Meeting 9 - Class Diagrams](./Meeting-Notes-%239-‐-Class-Diagram)
 ## 💻 Project
 * [Requirements](./Requirements)

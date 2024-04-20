@@ -35,8 +35,8 @@ sequenceDiagram
     Database-->>AuthServer: <200, User Data>
     AuthServer->>AuthServer: Issue JWT
     AuthServer-->>User: <200, JWT>
-  else failure
-    Database-->>AuthServer: failure
+  else no match
+    Database-->>AuthServer: no match
     deactivate Database
     AuthServer-->>User: <401, "Unauthorized">
     deactivate AuthServer
@@ -56,7 +56,7 @@ sequenceDiagram
   alt success
     Wikidata API-->>WikidataClient: <200, matchList[itemID]>
     WikidataClient-->>User: <200, matchList[itemID]>
-  else failure
+  else error
     Wikidata API-->>WikidataClient: <ERROR_CODE, ERROR_MESSAGE>
     WikidataClient-->>User: <ERROR_CODE, ERROR_MESSAGE>
   end 

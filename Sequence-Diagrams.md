@@ -1,6 +1,26 @@
 # Auth
 
 ## Create Account
+```mermaid
+sequenceDiagram
+  actor User
+  participant AccountServer
+  participant Database
+  User->>AccountServer: createAccount(username, email, password)
+  activate AccountServer
+  AccountServer->>Database: Validate Credentials
+  activate Database
+  alt success
+    Database-->>AccountServer: User Data
+    AccountServer->>AccountServer: Issue JWT
+    AccountServer-->>User: JWT
+  else failure
+    Database-->>AccountServer: failure
+    deactivate Database
+    AccountServer-->>User: 401 Unauthorized
+    deactivate AccountServer
+  end
+```
 
 ## Login
 ```mermaid

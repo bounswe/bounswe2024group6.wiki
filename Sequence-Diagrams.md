@@ -3,6 +3,21 @@
 ## Create Account
 
 ## Login
+```mermaid
+sequenceDiagram
+  actor User
+  participant AuthServer
+  participant Database
+  User->>AuthServer: login(username, password)
+  activate AuthServer
+  AuthServer->>Database: Validate Credentials
+  activate Database
+  Database-->>AuthServer: User Data
+  deactivate Database
+  AuthServer->>AuthServer: Issue JWT
+  AuthServer-->>User: JWT
+  deactivate AuthServer
+```
 
 # Wikidata
 

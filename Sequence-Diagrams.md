@@ -12,11 +12,11 @@ sequenceDiagram
   alt success
     AccountServer->>Database: Credentials
     Database-->>AccountServer: Success
-    AccountServer-->>User: <200, Success>
+    AccountServer-->>User: <200, "Success">
   else username/email exists
     Database-->>AccountServer: <1062, ER_DUP_ENTRY>
     deactivate Database
-    AccountServer-->>User: <409, Conflict>
+    AccountServer-->>User: <409, "Conflict">
     deactivate AccountServer
   end
 ```
@@ -29,16 +29,16 @@ sequenceDiagram
   participant Database
   User->>AuthServer: login(username, password)
   activate AuthServer
-  AuthServer->>Database: Validate Credentials
+  AuthServer->>Database: Credentials
   activate Database
   alt success
-    Database-->>AuthServer: User Data
+    Database-->>AuthServer: <200, User Data>
     AuthServer->>AuthServer: Issue JWT
-    AuthServer-->>User: JWT
+    AuthServer-->>User: <200, JWT>
   else failure
     Database-->>AuthServer: failure
     deactivate Database
-    AuthServer-->>User: 401 Unauthorized
+    AuthServer-->>User: <401, "Unauthorized">
     deactivate AuthServer
   end
 ```

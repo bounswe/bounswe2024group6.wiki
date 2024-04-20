@@ -24,6 +24,7 @@
 * [Meeting 9](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-9)
 * [Meeting 9 - Class Diagrams](./Meeting-Notes-%239-‐-Class-Diagram)
 ## 💻 Project
+* [Sequence Diagrams](./Sequence-Diagrams)
 * [Requirements](./Requirements)
 * [Elicitation Questions](./Elicitation-Questions)
 * [Project Plan](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-1-Project-Plan)

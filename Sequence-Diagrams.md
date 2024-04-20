@@ -12,11 +12,16 @@ sequenceDiagram
   activate AuthServer
   AuthServer->>Database: Validate Credentials
   activate Database
-  Database-->>AuthServer: User Data
-  deactivate Database
-  AuthServer->>AuthServer: Issue JWT
-  AuthServer-->>User: JWT
-  deactivate AuthServer
+  alt success
+    Database-->>AuthServer: User Data
+    AuthServer->>AuthServer: Issue JWT
+    AuthServer-->>User: JWT
+  else failure
+    Database-->>AuthServer: failure
+    deactivate Database
+    AuthServer-->>User: 401 Unauthorized
+    deactivate AuthServer
+  end
 ```
 
 # Wikidata

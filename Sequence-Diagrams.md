@@ -56,8 +56,8 @@ sequenceDiagram
   WikidataClient->>Wikidata API: searchText
   activate Wikidata API
   alt success
-    Wikidata API-->>WikidataClient: <200, matchList[itemID]>
-    WikidataClient-->>User: <200, matchList[itemID]>
+    Wikidata API-->>WikidataClient: <200, matchList[{itemID, itemName, itemCategory}]>
+    WikidataClient-->>User: <200, matchList[{itemID, itemName, itemCategory}]>
   else error
     Wikidata API-->>WikidataClient: <ERROR_CODE, ERROR_MESSAGE>
     deactivate Wikidata API
@@ -77,8 +77,8 @@ sequenceDiagram
   WikidataClient->Wikidata API: getArchitectInfo(itemID)
   activate Wikidata API
   alt success
-    Wikidata API-->>WikidataClient: <200, {architectProfileImageURL, buildingList[{itemID, buildingImageURL, buildingStyle, buildingCoordinates}]}>
-    WikidataClient-->>User: <200, {architectProfileImageURL, buildingList[{itemID, buildingImageURL, buildingStyle, buildingCoordinates}]}>
+    Wikidata API-->>WikidataClient: <200, {{architectName, architectDescription, architectProfileImageURL}, buildingList[{itemID, buildingName, buildingImageURL, buildingStyleID, buildingStyleName, buildingStyleImageURL, buildingCoordinates}]}>
+    WikidataClient-->>User: <200, {{architectName, architectDescription, architectProfileImageURL}, buildingList[{itemID, buildingName, buildingImageURL, buildingStyleID, buildingStyleName, buildingStyleImageURL, buildingCoordinates}]}>
   else error
     Wikidata API-->>WikidataClient: <ERROR_CODE, ERROR_MESSAGE>
     deactivate Wikidata API
@@ -98,8 +98,8 @@ sequenceDiagram
   WikidataClient->Wikidata API: getStyleInfo(itemID)
   activate Wikidata API
   alt success
-    Wikidata API-->>WikidataClient: <200, {relatedStyles[itemID], architects[{itemID, architectProfileImageURL}], buildingList[{itemID, buildingImageURL, buildingCoordinates}]}>
-    WikidataClient-->>User: <200, {relatedStyles[itemID], architects[{itemID, architectProfileImageURL}], buildingList[{itemID, buildingImageURL, buildingCoordinates}]}>
+    Wikidata API-->>WikidataClient: <200, {{styleName, styleDescription}, relatedStyles[{itemId, styleName, styleImageURL}], architects[{itemID, architectName, architectProfileImageURL}], buildingList[{itemID, buildingName, buildingImageURL, buildingCoordinates}]}>
+    WikidataClient-->>User: <200, {{styleName, styleDescription}, relatedStyles[{itemId, styleName, styleImageURL}], architects[{itemID, architectName, architectProfileImageURL}], buildingList[{itemID, buildingName, buildingImageURL, buildingCoordinates}]}>
   else error
     Wikidata API-->>WikidataClient: <ERROR_CODE, ERROR_MESSAGE>
     deactivate Wikidata API
@@ -114,14 +114,18 @@ sequenceDiagram
   actor User
   participant WikidataClient
   participant Wikidata API
-  User->>WikidataClient: browse(searchText)
-  WikidataClient->>Wikidata API: searchText
+  User->>WikidataClient: getBuildingInfo(itemID)
+  activate WikidataClient
+  WikidataClient->Wikidata API: getBuildingInfo(itemID)
+  activate Wikidata API
   alt success
-    Wikidata API-->>WikidataClient: matchList
-    WikidataClient-->>User: matchList
-  else failure
-    Wikidata API-->>WikidataClient: error code
-    WikidataClient-->>User: error code
+    Wikidata API-->>WikidataClient: <200, {{buildingName, buildingDescription, buildingImageURL, buildingCoordinates}], architects[{itemID, architectName, architectProfileImageURL}], {itemID, styleName, styleImageURL}}>
+    WikidataClient-->>User: <200, {{buildingName, buildingDescription, buildingImageURL, buildingCoordinates}], architects[{itemID, architectName, architectProfileImageURL}], {itemID, styleName, styleImageURL}}>
+  else error
+    Wikidata API-->>WikidataClient: <ERROR_CODE, ERROR_MESSAGE>
+    deactivate Wikidata API
+    WikidataClient-->>User: <ERROR_CODE, ERROR_MESSAGE>
+    deactivate WikidataClient
   end 
 ```
 

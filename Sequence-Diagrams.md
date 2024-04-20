@@ -49,12 +49,72 @@ sequenceDiagram
 # Wikidata
 
 ## Browse
+```mermaid
+sequenceDiagram
+  actor User
+  participant WikidataClient
+  participant Wikidata API
+  User->>WikidataClient: browse(searchText)
+  WikidataClient->>Wikidata API: searchText
+  alt success
+    Wikidata API-->>WikidataClient: matchList
+    WikidataClient-->>User: matchList
+  else failure
+    Wikidata API-->>WikidataClient: error code
+    WikidataClient-->>User: error code
+  end 
+```
 
 ## View Architect Page
+```mermaid
+sequenceDiagram
+  actor User
+  participant WikidataClient
+  participant Wikidata API
+  User->>WikidataClient: browse(searchText)
+  WikidataClient->>Wikidata API: searchText
+  alt success
+    Wikidata API-->>WikidataClient: matchList
+    WikidataClient-->>User: matchList
+  else failure
+    Wikidata API-->>WikidataClient: error code
+    WikidataClient-->>User: error code
+  end 
+```
 
 ## View Style Page
+```mermaid
+sequenceDiagram
+  actor User
+  participant WikidataClient
+  participant Wikidata API
+  User->>WikidataClient: browse(searchText)
+  WikidataClient->>Wikidata API: searchText
+  alt success
+    Wikidata API-->>WikidataClient: matchList
+    WikidataClient-->>User: matchList
+  else failure
+    Wikidata API-->>WikidataClient: error code
+    WikidataClient-->>User: error code
+  end 
+```
 
 ## View Building Page
+```mermaid
+sequenceDiagram
+  actor User
+  participant WikidataClient
+  participant Wikidata API
+  User->>WikidataClient: browse(searchText)
+  WikidataClient->>Wikidata API: searchText
+  alt success
+    Wikidata API-->>WikidataClient: matchList
+    WikidataClient-->>User: matchList
+  else failure
+    Wikidata API-->>WikidataClient: error code
+    WikidataClient-->>User: error code
+  end 
+```
 
 # Feed
 

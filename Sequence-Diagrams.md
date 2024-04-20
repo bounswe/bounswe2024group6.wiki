@@ -8,16 +8,13 @@ sequenceDiagram
   participant Database
   User->>AccountServer: createAccount(username, email, password)
   activate AccountServer
-  AccountServer->>Database: Credentials
   activate Database
   alt success
+    AccountServer->>Database: Credentials
     Database-->>AccountServer: Success
     AccountServer-->>User: Success
-  else username exists
-    Database-->>AccountServer: Username Already Exists
-    AccountServer-->>User: 409 Conflict (Username Already Exists)
-  else email exists
-    Database-->>AccountServer: Email Already Exists
+  else username/email exists
+    Database-->>AccountServer: <1062, ER_DUP_ENTRY>
     deactivate Database
     AccountServer-->>User: 409 Conflict (Email Already Exists)
     deactivate AccountServer

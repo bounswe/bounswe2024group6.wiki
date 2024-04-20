@@ -24,7 +24,7 @@
 ## 🚀 Action Items:
 | 🚀 Action             | 👤 Assigned to              | ❗️ Deadline              | Issue              |
 |--------------------|------------------------|------------------------|------------------------|
-| Complete User and Messaging class diagrams |  Elif Nur Deniz      | 22.04.2024 | Issue Link |
-| Complete Post class diagrams |  Aras Taşçı      | 22.04.2024 | Issue Link |
-| Complete Profile and Feed class diagrams |  Halil Özkan | 22.04.2024 | Issue Link |
-| Complete Search Engine class diagrams |  Battal Hazar      | 22.04.2024 | Issue Link |
+| Complete User and Messaging class diagrams |  Elif Nur Deniz      | 22.04.2024 | [Issue Link](https://github.com/bounswe/bounswe2024group6/issues/73) |
+| Complete Post class diagrams |  Aras Taşçı      | 22.04.2024 | [Issue Link](https://github.com/bounswe/bounswe2024group6/issues/74) |
+| Complete Profile and Feed class diagrams |  Halil Özkan | 22.04.2024 | [Issue Link](https://github.com/bounswe/bounswe2024group6/issues/75) |
+| Complete Search Engine class diagrams |  Battal Hazar      | 22.04.2024 | [Issue Link](https://github.com/bounswe/bounswe2024group6/issues/76) |

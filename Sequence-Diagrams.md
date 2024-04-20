@@ -52,13 +52,17 @@ sequenceDiagram
   participant WikidataClient
   participant Wikidata API
   User->>WikidataClient: browse(searchText)
+  activate WikidataClient
   WikidataClient->>Wikidata API: searchText
+  activate Wikidata API
   alt success
     Wikidata API-->>WikidataClient: <200, matchList[itemID]>
     WikidataClient-->>User: <200, matchList[itemID]>
   else error
     Wikidata API-->>WikidataClient: <ERROR_CODE, ERROR_MESSAGE>
+    deactivate Wikidata API
     WikidataClient-->>User: <ERROR_CODE, ERROR_MESSAGE>
+    deactivate WikidataClient
   end 
 ```
 
@@ -69,13 +73,17 @@ sequenceDiagram
   participant WikidataClient
   participant Wikidata API
   User->>WikidataClient: getArchitectInfo(itemID)
+  activate WikidataClient
   WikidataClient->Wikidata API: getArchitectInfo(itemID)
+  activate Wikidata API
   alt success
     Wikidata API-->>WikidataClient: <200, {profileImageURL, buildingList[{itemID, buildingImageURL, buildingStyle, buildingCoordinates}]}>
     WikidataClient-->>User: <200, {profileImageURL, buildingList[{itemID, buildingImageURL, buildingStyle, buildingCoordinates}]}>
   else error
     Wikidata API-->>WikidataClient: <ERROR_CODE, ERROR_MESSAGE>
+    deactivate Wikidata API
     WikidataClient-->>User: <ERROR_CODE, ERROR_MESSAGE>
+    deactivate WikidataClient
   end 
 ```
 

@@ -32,7 +32,7 @@ sequenceDiagram
   AuthServer->>Database: Credentials
   activate Database
   alt success
-    Database-->>AuthServer: <200, User Data>
+    Database-->>AuthServer: <200, UserData>
     AuthServer->>AuthServer: Issue JWT
     AuthServer-->>User: <200, JWT>
   else no match

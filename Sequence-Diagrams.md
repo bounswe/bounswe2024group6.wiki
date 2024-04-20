@@ -57,11 +57,11 @@ sequenceDiagram
   User->>WikidataClient: browse(searchText)
   WikidataClient->>Wikidata API: searchText
   alt success
-    Wikidata API-->>WikidataClient: matchList
-    WikidataClient-->>User: matchList
+    Wikidata API-->>WikidataClient: <200, matchList[itemID]>
+    WikidataClient-->>User: <200, matchList[itemID]>
   else failure
-    Wikidata API-->>WikidataClient: error code
-    WikidataClient-->>User: error code
+    Wikidata API-->>WikidataClient: <ERROR_CODE, ERROR_MESSAGE>
+    WikidataClient-->>User: <ERROR_CODE, ERROR_MESSAGE>
   end 
 ```
 

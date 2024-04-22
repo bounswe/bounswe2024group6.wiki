@@ -80,6 +80,19 @@ Even though it can be tuned, below are the most useful url parameters.
 
 You can give it a try by just copying and modifying what you would like to search and examine the response.
 
+![Wikidata API Item Response ](https://iili.io/JS02Np4.png)
+
+Let's examine an example request and its response for the most common endpoint:
+
+Endpoint: https://wikidata.org/w/rest.php/wikibase/v0/entities/items/Q4964
+
+![Example Response-1](https://iili.io/JS0cmPt.png)
+
+Get the property (P4212) from the response and use it in the following URL:
+
+https://wikidata.org/w/rest.php/wikibase/v0/entities/properties/P4212/descriptions
+
+![Example Response-2](https://iili.io/JS0Vt71.png)
 
 ### SPARQL
 

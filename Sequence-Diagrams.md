@@ -189,8 +189,8 @@ sequenceDiagram
   activate PostService
   activate Database
   alt SUCCESS
-    Database-->>PostService: post[{postHeader, postBody, postImage}]
-    PostService-->>User: <200, post[{postHeader, postBody}]>
+    Database-->>PostService: post[{postID}]
+    PostService-->>User: <200, post[{postID}]>
 
   else POST ERROR
     deactivate Database

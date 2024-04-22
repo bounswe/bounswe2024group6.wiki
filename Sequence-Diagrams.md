@@ -155,13 +155,60 @@ sequenceDiagram
 
 ## Browse
 
+```mermaid
+sequenceDiagram
+  actor User
+  participant FeedService
+  participant Database
+  User->>FeedService: getRelevantPosts(userID, searchText)
+  FeedService->>Database: findAllRelevantPosts(userID, searchText)
+  activate FeedService
+  activate Database
+  alt SUCCESS
+    Database-->>FeedService: postList[{postHeader,author,postBody,metadata}]
+    FeedService-->>User: <200, postList[{postHeader,author,postBody,metadata}]>
+
+  else USER UNAUTHORIZED
+    deactivate Database
+    FeedService-->>User: <401, Unauthorized>
+    deactivate FeedService
+  end
+```
+
 # Post
 
 ## Create Post
 
+```mermaid
+sequenceDiagram
+  actor User
+  participant PostService
+  participant Database
+  User->>PostService: createPost(userID, postHeader, postBody, postImage)
+  PostService->>Database: savePost(userID, postHeader, postBody, postImage)
+  activate PostService
+  activate Database
+  alt SUCCESS
+    Database-->>PostService: post[{postHeader, postBody, postImage}]
+    PostService-->>User: <200, post[{postHeader, postBody}]>
+
+  else POST ERROR
+    deactivate Database
+    Database-->>PostService: DB ERROR
+    PostService-->>User: <500, Server Error>
+    deactivate PostService
+
+
+  else USER UNAUTHORIZED
+    PostService-->>User: <401, Unauthorized>
+  end
+```
+
 ## Delete Post
 
 ## Comment
+
+
 
 ## Like
 

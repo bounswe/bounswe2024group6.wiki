@@ -110,13 +110,14 @@ Let's dive into an example for SPARQL, too:
 
 This SPARQL query retrieves information about items that are instances of the "cat" (Q146) entity in Wikidata. Let's break down the query step by step:
 
-`SELECT ?item ?itemLabel`
-`WHERE`
-`{`
-`  ?item wdt:P31 wd:Q146. # Must be a cat`
-`  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". } # Helps get the label in your language, if not, then en language`
-`}`
-
+```
+SELECT ?item ?itemLabel
+WHERE
+{
+  ?item wdt:P31 wd:Q146. # Must be a cat
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". } # Helps get the label in your language, if not, then en language
+}
+```
 
 SELECT ?item ?itemLabel: This line specifies the variables we want to retrieve in the query results. Here, we're interested in two variables: ?item, which represents the Wikidata item itself, and ?itemLabel, which represents the label or name of the item.
 

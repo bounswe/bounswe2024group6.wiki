@@ -132,6 +132,26 @@ sequenceDiagram
 # Feed
 
 ## View Feed
+```mermaid
+sequenceDiagram
+  actor User
+  participant FeedService
+  participant Database
+  User->>FeedService: getRelevantPosts(userID)
+  FeedService->>Database: findAllRelevantPosts(userID)
+  activate FeedService
+  activate Database
+  alt SUCCESS
+    Database-->>FeedService: postList[{postHeader,author,postBody,metadata}]
+    FeedService-->>User: <200, postList[{postHeader,author,postBody,metadata}]>
+
+  else USER UNAUTHORIZED
+    deactivate Database
+    FeedService-->>User: <401, Unauthorized>
+    deactivate FeedService
+  end
+
+```
 
 ## Browse
 

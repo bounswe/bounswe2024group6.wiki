@@ -106,6 +106,33 @@ Resources to delve deeper into Sparql:
 
 Note that you can find code versions of your Sparql queries in several programming languages like Python, Java, Javascript and so forth by clicking </>Code button in Wikidata Query Service after making a successful query.
 
+Let's dive into an example for SPARQL, too:
+
+This SPARQL query retrieves information about items that are instances of the "cat" (Q146) entity in Wikidata. Let's break down the query step by step:
+
+`SELECT ?item ?itemLabel`
+`WHERE`
+`{`
+`  ?item wdt:P31 wd:Q146. # Must be a cat`
+`  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". } # Helps get the label in your language, if not, then en language`
+`}`
+
+
+SELECT ?item ?itemLabel: This line specifies the variables we want to retrieve in the query results. Here, we're interested in two variables: ?item, which represents the Wikidata item itself, and ?itemLabel, which represents the label or name of the item.
+
+WHERE: The WHERE clause specifies the conditions that the data must meet to be included in the query results.
+?item wdt:P31 wd:Q146: This line is a triple pattern that describes the conditions for selecting items. It specifies that the ?item variable must have a statement with property P31 (instance of) and value Q146 (the entity ID for "cat" in Wikidata). In other words, it selects items that are instances of the "cat" entity.
+
+SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }: This line is a service call that retrieves the labels (names) of the selected items. It ensures that the labels are returned in the language specified by the user's preference (AUTO_LANGUAGE) or in English if the preferred language is not available. The retrieved labels are associated with the variable ?itemLabel.
+
+So, overall, this SPARQL query selects Wikidata items that are instances of the "cat" entity and retrieves their labels in either the user's preferred language or English if the preferred language is not available. The results will include pairs of item IDs (?item) and their corresponding labels (?itemLabel).
+
+
+A lot of more examples can be found in the following link:
+
+https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/queries/examples#Simple_queries
+
+
 #  Responsibility Assignment Matrix(RAM) Research
 
 

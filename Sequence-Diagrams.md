@@ -206,6 +206,30 @@ sequenceDiagram
 
 ## Delete Post
 
+```mermaid
+sequenceDiagram
+  actor User
+  participant PostService
+  participant Database
+  User->>PostService: deletePost(userID, postHeader, postBody, postImage)
+  PostService->>Database: deletePost(userID, postHeader, postBody, postImage)
+  activate PostService
+  activate Database
+  alt SUCCESS
+    Database-->>PostService: deletedPost[{postID}]
+    PostService-->>User: <200, deletedPost[{postID}]>
+
+  else POST ERROR
+    deactivate Database
+    Database-->>PostService: DB ERROR
+    PostService-->>User: <500, Server Error>
+    deactivate PostService
+
+
+  else USER UNAUTHORIZED
+    PostService-->>User: <401, Unauthorized>
+  end
+```
 ## Comment
 
 

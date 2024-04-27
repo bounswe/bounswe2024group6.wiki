@@ -53,11 +53,11 @@
 
 * Guests represents people using system without log-in.
 * Guests should be able to see users posts.
-* Guests shouldn't be able to post.
-* Guests shouldn't be able to bookmark.
-* Guests shouldn't be able to comment.
-* Guests shouldn't be able to like.
-* Guests shouldn't be able to personal message.
+* Guests shall not be able to post.
+* Guests shall not be able to bookmark.
+* Guests shall not be able to comment.
+* Guests shall not be able to like.
+* Guests shall not be able to send personal message.
 * Guests should have an empty avatar in the profile section.
 
 </details>
@@ -86,22 +86,22 @@
 <br>
 
 * Users shall be able to view other users profiles.
-* Users shall be able to post a new post.
-* Users shall be able to bookmark a post.
+* Registered users shall be able to post a new post.
+* Registered users shall be able to bookmark a post.
 * Users shall be able to view posts.
 * Users shall be able to query a search giving an architect name.
 * Users shall be able to query a search giving an building name.
 * Users shall be able to query a search giving an architectural-style name.
-* Users shall be able to comment to the posts.
-* Users should be able to delete the comment to the posts.
-* Users shall be able to like posts.
-* Users shall be able to undo like posts.
-* Users shall be able to bookmark posts.
-* Users shall be able to undo bookmark posts.
+* Registered users shall be able to comment to the posts.
+* Registered users should be able to delete the comment to the posts.
+* Registered users shall be able to like posts.
+* Registered users shall be able to undo like posts.
+* Registered users shall be able to bookmark posts.
+* Registered users shall be able to undo bookmark posts.
 * Users shall be able to see the locations on the posts via google maps.
 * Users shall be able to navigate to the related pages from a single page.
-* Users shall be able to follow other users.
-* Users shall be able to undo follow other users.
+* Registered users shall be able to follow other users.
+* Registered users shall be able to undo follow other users.
 
 
 
@@ -121,9 +121,9 @@
 <summary>1.2.1 Searching and Sorting Requirements </summary>
 <br>
 
-* Users should be able to search for architectural trends using keywords or specific queries.
-* Users should be allowed to sort search results based on relevance, date, popularity, or other relevant factors.
-* Users should be provided with options to filter search results based on criteria such as time period, geographical location, architectural style, etc.
+* Architectural trends should be able to be searched using keywords or specific queries.
+* Results should be allowed to be sorted based on relevance, date, popularity, or other relevant factors.
+* Results should be allowed to be filtered based on criteria such as time period, geographical location, architectural style, etc.
 * Functionality should be implemented to save search history for users and provide an option to revisit previous searches.
 * Users should be able to do semantic search. Providing a keyword they should get the result for closest query.
 </details>

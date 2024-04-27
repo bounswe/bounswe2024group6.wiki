@@ -96,6 +96,8 @@
 * Users shall be able to bookmark posts.
 * Users shall be able to see the locations on the posts via google maps.
 * Users shall be able to navigate to the related pages from a single page.
+* Users shall be able to follow other users.
+
 
 
 </details>
@@ -117,7 +119,7 @@
 * Users should be allowed to sort search results based on relevance, date, popularity, or other relevant factors.
 * Users should be provided with options to filter search results based on criteria such as time period, geographical location, architectural style, etc.
 * Functionality should be implemented to save search history for users and provide an option to revisit previous searches.
-
+* Users should be able to do semantic search. Providing a keyword they should get the result for closest query.
 </details>
 
 <details>
@@ -140,6 +142,16 @@
 * At the bottom of the page, a map should be displayed showing the location of the building.
 * Posts should have the functionality to be liked and disliked.
 </details>
+
+
+* A post should contain 3 sections: Style, Architect, Building.
+* Under the Style section, relevant information about the stylistic part of the building should be included.
+* Under the Architect section, general information about the architect, the trends they are associated with, and an image of the architect should be provided.
+* Under the Building section, information about the building and a picture should be included.
+* At the bottom of the page, a map should be displayed showing the location of the building.
+* Posts should have the functionality to be liked and disliked.
+</details>
+
 
 ## 2. Non-functional Requirements
 

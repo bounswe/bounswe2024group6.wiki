@@ -86,17 +86,23 @@
 <br>
 
 * Users shall be able to view other users profiles.
+* Users shall be able to post a new post.
 * Users shall be able to bookmark a post.
 * Users shall be able to view posts.
 * Users shall be able to query a search giving an architect name.
 * Users shall be able to query a search giving an building name.
 * Users shall be able to query a search giving an architectural-style name.
 * Users shall be able to comment to the posts.
+* Users should be able to delete the comment to the posts.
 * Users shall be able to like posts.
+* Users shall be able to undo like posts.
 * Users shall be able to bookmark posts.
+* Users shall be able to undo bookmark posts.
 * Users shall be able to see the locations on the posts via google maps.
 * Users shall be able to navigate to the related pages from a single page.
 * Users shall be able to follow other users.
+* Users shall be able to undo follow other users.
+
 
 
 

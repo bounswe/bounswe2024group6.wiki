@@ -45,6 +45,7 @@
 ## 📋 Templates
 * [Personal Wiki & Effort](./Personal-Wiki-&-Effort-Template)
 * [Meeting Notes](.//Meeting-Notes-Template)
+* [Issue Template](https://github.com/bounswe/bounswe2024group6/blob/main/.github/ISSUE_TEMPLATE/custom_issue_template.md)
 
 ## Milestone Reports
 * [Milestone Report 1](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-1-Report)

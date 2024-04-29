@@ -56,7 +56,7 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 ### Week 5: March 12 - March 18
 
 | Task                                | Issue Link                                | Estimated Duration | Duration|
-|-------------------------------------|-------------------------------------------|----------|
+|-------------------------------------|-------------------------------------------|----------|-------|
 | Attended the weekly meeting and the extra meeting, got to meet with people in-person. |                |  120 mins | 140 mins       |
 | Written the related software analysis for the project. | [#50](https://github.com/bounswe/bounswe2024group6/issues/50)    | 1 hour        |    90 mins      |
 | Contributed to the executive summary part of the milestone report |  [#54](https://github.com/bounswe/bounswe2024group6/issues/54) | 2 hours  | 2 hours |
@@ -68,3 +68,20 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 | Reviewed Scenarios and Mockup |      [#67](https://github.com/bounswe/bounswe2024group6/issues/67)          |   10 mins       |
 | Filled my work done by each member part | [#66](https://github.com/bounswe/bounswe2024group6/issues/66) | 30 mins | 25 mins |
 
+### Week 7: March 26 - April 1
+
+### Week 8: April 2 - April 8
+
+### Week 9: April 9 - April 15
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Got my task for class diagrams and reviewed UML class diagram creation |      [#74](https://github.com/bounswe/bounswe2024group6/issues/74)          |    1.5 hours       |
+### Week 10: April 16 - April 22
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Created the class diagrams related to properties of 'Post'  |      [#74](https://github.com/bounswe/bounswe2024group6/issues/74)          |    2 hours       |
+### Week 11: April 23 - April 29
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Researched and practiced SPARQL and the WikiData API  |      [#93](https://github.com/bounswe/bounswe2024group6/issues/93)          |    1.5 hours     |
+| Implemented searching functionality for the backend with Kaan  |      [#94](https://github.com/bounswe/bounswe2024group6/issues/94)          |    4 hours       |

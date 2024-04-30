@@ -31,7 +31,7 @@
 * [Use Case Diagrams](https://github.com/bounswe/bounswe2024group6/wiki/Use-Case-Diagram)
 * [Requirements](./Requirements)
 * [Elicitation Questions](./Elicitation-Questions)
-* [Project Plan](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-1-Project-Plan)
+* [Project Plan](https://github.com/bounswe/bounswe2024group6/wiki/Project-Plan)
 * [Work Done By Each Member](./Work-Done-By-Each-Member)
 * [Scenarios-Mockups](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios-And-Mockup)
 * [Responsibility Assignment Matrix](./Responsibility-Assignment-Matrix)

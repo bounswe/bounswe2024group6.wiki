@@ -20,16 +20,19 @@ Our application will include user registration, user profiles, posts, likes, com
 ### Phase 2: Development (2 months)
 * Implement user registration and authentication functionalities
 * Develop user profile management features
+* Develop searching functionality using Wikidata API and SPARQL
 * Build post creation, viewing, and interaction functionalities
 * Integrate search and sorting functionalities for architectural content
-* Implement like/dislike and comment features for posts
+* Implement like/dislike , comment , report, tag features for posts
 * Integrate Google Maps API for location display
-### Phase 3: Testing and Quality Assurance (1 month)
+
+### Phase 3: Testing and Quality Assurance (1 week)
 * Conduct comprehensive testing of all features and functionalities
 * Identify and resolve any bugs or issues
 * Ensure compatibility across different browsers and devices
 * Perform security testing and implement necessary measures
-### Phase 4: Deployment and Maintenance (0.5 month)
+
+### Phase 4: Deployment and Maintenance (1 week)
 * Deploy the application to a production environment
 * Monitor performance and address any performance issues
 * Provide ongoing maintenance and support for the application

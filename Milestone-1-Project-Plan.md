@@ -39,7 +39,9 @@ Our application will include user registration, user profiles, posts, likes, com
 Our project team consists of 10 members, all of whom are 3rd or 4th-year computer engineering students at Bogazici University. Each member brings unique skills and expertise to the project, including web development, database management, UI/UX design, and project management. We will utilize collaborative tools such as project management platforms and version control systems to facilitate communication and coordination within the team.
 
 # Tasks
-![issues](https://github.com/bounswe/bounswe2024group6/assets/98773887/86ecd9be-a1d2-4e78-ae0f-79d420e1d7b1)
+
+## Milestone 1
+![issues](https://github.com/bounswe/bounswe2024group6/blob/projectplan-patch-1/Milestone1_chart.png)
 
 ## Risks:
 

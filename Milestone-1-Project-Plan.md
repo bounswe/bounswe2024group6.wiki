@@ -50,10 +50,10 @@ Our project team consists of 10 members, all of whom are 3rd or 4th-year compute
 
 ## Milestone 2
 
-### Milestone 2 Plan 
+### Final Plan
 ![issues](https://github.com/bounswe/bounswe2024group6/blob/projectplan-patch-1/Milestone2_3_plan.png)
 
-### Milestone 2 Chart
+### Final Chart
 ![issues](https://github.com/bounswe/bounswe2024group6/blob/projectplan-patch-1/Milestone2_3_charts.png)
 
 

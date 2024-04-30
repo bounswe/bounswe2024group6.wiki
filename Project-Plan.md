@@ -1,3 +1,4 @@
+Last Update : 30 April 2024
 ## Project Name: 
 Searchitect-bounswe2024group6
 
@@ -52,6 +53,52 @@ To mitigate these risks, we will maintain open communication within the team, re
 
 # Dependencies
 ![aaaaaaaa](https://github.com/bounswe/bounswe2024group6/assets/98773887/3564ac16-de7d-4a8d-afeb-665da8df1206)
+
+# Responsibility Assignment Matrix
+
+* Responsible: R
+* Accountable(Reviewer or Contributor): A
+* Informed: I
+* None Involved: N
+
+| Tasks | Oktay Özel | Aras Taşçı | Yunus Emre Özdemir | Kaan Yolcu | Elif Nur Deniz | Eymen Çeliktürk | Anıl Köse | Battal Hazar | Halil Özkan | Ebru Özçakı |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 📅 **Meetings** |   |   |   |   |   |   |   |   |   |   |
+| Meeting 1  |  A | A  | A  | A  | A  | A  | R  | A  | A  | A  |
+| Meeting 2  |  N| R  | A  | A  | A  | A  | N | A  | A  | N |
+| Meeting 3  |  A | A  | A  | A  | R  | A  | A  | A  | A  | A  |
+| Meeting 4  |  A | A  | A  | N | A  | A  | N | R  | A  |  N|
+| Meeting 5  |  R | A  | A  | A  | A  | A  | A  | N | N |  N|
+| Meeting 6  |  A | A  | N | A  | A  | R  | A  | A  | A  | N |
+| 📋 **Researches And Docs** |   |   |   |   |   |   |   |   |   |   |
+| Studying Git as a version management system  |  A | A  | A  | A  | A  | A  | A  | A  | A  | A  |
+| Documenting the research about Git  | N | N | N | N | A + I  | N | N | N | N | R   |
+| Documenting our favourite repositories  |  A | A  | A  | A  | A + I  | A  | A  | A  | A  | N |
+| Searching and documenting Domain Analysis  |  A | A  | A  | A  | I   | A  | A  | A  | A  | N |
+| Creating Meeting Notes Template  |  N| N | R  | N | N  | N | A  | N | N | N |
+| Creating Personal Wiki & Efforts Page Template  |  N| A  | R  | I  | N  | N | N | N | N | N |
+| Organising README Page  |  R  |  N| N | A | N | R   | N | N | N | N |
+| Creating a Personal Wiki & Efforts Page |  A | A  | A  | A + I  | A  | A  | A  | A  | A  | A  |
+| Organising Wiki Sidebar |  A | R  | A  | A  | A  | A  | A  | A  | A  | A  |
+| Organising Labels |  A | R  | A  | A  | A  | A  | A  | A  | A  | A  |
+| Creating a Banner For the Homepage  |  R | N | N | N | N  | N | N | N | N | N |
+| ❓ **Requirements** |   |   |   |   |   |   |   |   |   |   |
+| Creating Elicitation Questions | I  | N  | N | N | R  | N | N  | N | N | N |
+| Asking Customer the Elicitation Questions and documenting With Answers | I  | N  | N | N | R  | N | N  | N | N | N |
+| Performing an analysis of the selected domain by examining related software systems | I  |  R  | N | N | N | N | N  | N | N | N |
+| Creating User Requirements And Documenting Them  | I  | N | N | N | N | R  | N  | N | R  | N |
+| Creating System Requirements And Documenting Them  | I  | N | N | N | N | N| R   | R  | N | N |
+| Creating Non-functional Requirements And Documenting Them  | I  | N | N | R  | N | N|  N|  N| N | N |
+| Creating Glossary and Defining Some Keywords as Example  | I  | N | N | N | R   | N| N | N| N | N |
+| 💻 **Milestone 1** |   |   |   |   |   |   |   |   |   |   |
+| Creating Executive Summary Part | R  | R   | N | N | N | I  | R   | N | N | N |
+| Creating Project Plan | N | N  | N | R  |  N| I  | N  | N | R  | N |
+| Creating a Template Table for Work Done By Each Member Page | N | N  | N | N | R  | I  | N  | N | N | N |
+| Filling the Table for Work Done By Each Member Page | A  | A  | A  | A  | A  | A + I | A  | A  | A  | A  |    ??
+| Creating Evaluation of Tools and Processes Part | N | R   | N | N | N | N+ I | N  | A  | N | N |
+| Creating Mock-ups For the Project | R + I  | I  | R  | N | I  |  N| N  | N | N | N |
+| Creating Responsibility Assignment Matrix  | N | N | I  | N | R  | N | N  | N | N | N |
+
 
 ## Future Plans:
 

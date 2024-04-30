@@ -28,6 +28,7 @@
 ## 💻 Project
 * [Class Diagrams](./Class-Diagrams)
 * [Sequence Diagrams](./Sequence-Diagrams)
+* [Use Case Diagrams](./Diagram)
 * [Requirements](./Requirements)
 * [Elicitation Questions](./Elicitation-Questions)
 * [Project Plan](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-1-Project-Plan)

@@ -98,6 +98,17 @@ To mitigate these risks, we will maintain open communication within the team, re
 | Creating Evaluation of Tools and Processes Part | N | R   | N | N | N | N+ I | N  | A  | N | N |
 | Creating Mock-ups For the Project | R + I  | I  | R  | N | I  |  N| N  | N | N | N |
 | Creating Responsibility Assignment Matrix  | N | N | I  | N | R  | N | N  | N | N | N |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Draw Class Diagrams			|I	|R	|A	|I	|R	|A	|I	|R	|R	|N	|
+| Draw use case diagrams		|R	|I	|I	|R	|A	|I	|I	|A	|I	|N	|
+|Draw sequence diagrams			|A	|I	|R	|I	|A	|R	|R	|I	|I	|N	|
+| Tracker of the week of diagrams	|I	|A	|I	|A	|I	|A	|I	|I	|R	|N	|
+| Create User Class Diagrams		|I	|A	|I	|I	|R	|I	|A	|I	|I	|N	|
+|Create Post Class Diagrams		|I	|R	|I	|A	|I	|I	|I	|A	|I	|N	|
+|Create Profile And Feed Class Diagrams	|I	|I	|A	|I	|A	|I	|I	|I	|R	|N	|
+|Create Search Engine Class Diagrams	|A	|I	|I	|I	|A	|I	|I	|R	|I	|N	|
+|Requirements Review and Update		|R	|I	|A	|A	|I	|I	|A	|I	|I	|N	|
+
 
 
 ## Future Plans:

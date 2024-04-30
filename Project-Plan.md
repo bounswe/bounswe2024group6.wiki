@@ -140,7 +140,7 @@ To mitigate these risks, we will maintain open communication within the team, re
 |Review the backend part		|R	|R	|I	|R	|A	|R	|I	|I	|R	|N	|
 |Re-editing sequence diagrams		|A	|I	|A	|I	|I	|R	|I	|I	|I	|N	|
 |Update Scenarios and Mockups		|I	|I	|R	|A	|I	|A	|I	|A	|I	|N	|
-|Setup Frontend React App			|A	|I	|R	|I	|A	|I	|I	|I	|A	|N	|
+|Setup Frontend React App		|A	|I	|R	|I	|A	|I	|I	|I	|A	|N	|
 |Dockerize Front-Backend and DBServices	|I	|I	|R	|A	|I	|I	|A	|I	|I	|N	|
 |Enforce PRReviews Before Merging		|A	|I	|I	|A	|I	|I	|R	|I	|A	|N	|
 |Implement Router				|I	|I	|R	|I	|A	|I	|A	|I	|I	|N	|
@@ -153,8 +153,16 @@ To mitigate these risks, we will maintain open communication within the team, re
 |Writing README				|I	|A	|I	|I	|R	|I	|R	|A	|I	|N	|
 |Code serializers.py, views.py and, urls.py in the main application to get the system working 	|R	|A	|I	|A	|I	|A	|I	|I	|R	|N	|
 |configuring settings.py and validating via test.rest	|R	|I	|I	|A	|I	|A	|I	|I	|R	|N	|
-
-
+|Research on React & Vite	|I	|I	|R	|I	|R	|I	|I	|I	|I	|N	|
+|Designing Home Page Navbar		|I	|I	|R	|I	|A	|I	|I	|I	|I	|N	|
+|Designing Browse Page And Search Bar	|I	|I	|A	|I	|R	|I	|I	|I	|I	|N	|
+|Designing Home Page UI			|I	|I	|R	|I	|A	|I	|I	|I	|I	|N	|
+|Creating Register-Login Forms		|I	|I	|A	|I	|R	|I	|I	|I	|I	|N	|
+|Implementing UseAuth Function		|I	|I	|R	|I	|A	|I	|I	|I	|I	|N	|
+|Fixing Cors Errors				|I	|I	|R	|I	|A	|I	|I	|I	|I	|N	|
+|Project Deployment				|A	|A	|R	|A	|R	|A	|R	|A	|A	|N	|
+|[Presenting Project Demo ](https://github.com/bounswe/bounswe2024group6/issues/133)			|R	|A	|R	|A	|R	|A	|R	|A	|A	|N	|
+|Docker Compose Fix				|I	|I	|R	|I	|A	|I	|I	|I	|I	|N	|
 
 ## Future Plans:
 

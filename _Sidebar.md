@@ -35,6 +35,7 @@
 * [Work Done By Each Member](./Work-Done-By-Each-Member)
 * [Scenarios-Mockups](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios-And-Mockup)
 * [Responsibility Assignment Matrix](./Responsibility-Assignment-Matrix)
+* [Responsibility Assignment Matrix Old Version](./Responsibility-Assignment-Matrix-Old-Version)
 * [Related Software Analysis](https://github.com/bounswe/bounswe2024group6/wiki/Related-Software-Analysis)
 
 ## 🔬 Research

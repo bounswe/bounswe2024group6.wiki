@@ -41,8 +41,21 @@ Our project team consists of 10 members, all of whom are 3rd or 4th-year compute
 # Tasks
 
 ## Milestone 1
+
+### Milestone 1 Plan 
 ![issues](https://github.com/bounswe/bounswe2024group6/blob/projectplan-patch-1/Milestone1_plan.png)
+
+### Milestone 1 Chart
 ![issues](https://github.com/bounswe/bounswe2024group6/blob/projectplan-patch-1/Milestone1_chart.png)
+
+## Milestone 2
+
+### Milestone 2 Plan 
+![issues](https://github.com/bounswe/bounswe2024group6/blob/projectplan-patch-1/Milestone2_3_plan.png)
+
+### Milestone 2 Chart
+![issues](https://github.com/bounswe/bounswe2024group6/blob/projectplan-patch-1/Milestone2_3_charts.png)
+
 
 
 ## Risks:
@@ -55,8 +68,6 @@ We need to consider potential risks to our project, including technical issues, 
 * Lack of communication or coordination within the team
 To mitigate these risks, we will maintain open communication within the team, regularly monitor progress, and have contingency plans in place for potential setbacks.
 
-# Dependencies
-![aaaaaaaa](https://github.com/bounswe/bounswe2024group6/assets/98773887/3564ac16-de7d-4a8d-afeb-665da8df1206)
 
 # Responsibility Assignment Matrix
 

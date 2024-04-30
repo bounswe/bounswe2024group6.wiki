@@ -98,7 +98,7 @@ To mitigate these risks, we will maintain open communication within the team, re
 | Creating Evaluation of Tools and Processes Part | N | R   | N | N | N | N+ I | N  | A  | N | N |
 | Creating Mock-ups For the Project | R + I  | I  | R  | N | I  |  N| N  | N | N | N |
 | Creating Responsibility Assignment Matrix  | N | N | I  | N | R  | N | N  | N | N | N |
-|---|---|---|---|---|---|---|---|---|---|---|
+|FROM|NOW|ON|---|MILE|STONE|2|---|---|---|---|
 | Draw Class Diagrams			|I	|R	|A	|I	|R	|A	|I	|R	|R	|N	|
 | Draw use case diagrams		|R	|I	|I	|R	|A	|I	|I	|A	|I	|N	|
 |Draw sequence diagrams			|A	|I	|R	|I	|A	|R	|R	|I	|I	|N	|

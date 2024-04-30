@@ -284,14 +284,132 @@ sequenceDiagram
   end
 ```
 ## Bookmark
+```mermaid
+sequenceDiagram
+  actor User
+  participant PostService
+  participant Database
+  User->>PostService: bookmarkPost(userID, postHeader, postBody, postImage)
+  PostService->>Database: bookmarkPost(userID, postHeader, postBody, postImage)
+  activate PostService
+  activate Database
+  alt SUCCESS
+    Database-->>PostService: bookmarkPost[{postID}]
+    PostService-->>User: <200, bookmarkPost[{postID}]>
+
+  else POST ERROR
+    deactivate Database
+    Database-->>PostService: DB ERROR
+    PostService-->>User: <500, Server Error>
+    deactivate PostService
+
+
+  else USER UNAUTHORIZED
+    PostService-->>User: <401, Unauthorized>
+  end
+```
 
 ## Share
+```mermaid
+sequenceDiagram
+  actor User
+  participant PostService
+  participant Database
+  User->>PostService: sharePost(userID, postHeader, postBody, postImage)
+  PostService->>Database: sharePost(userID, postHeader, postBody, postImage)
+  activate PostService
+  activate Database
+  alt SUCCESS
+    Database-->>PostService: sharePost[{postID}]
+    PostService-->>User: <200, sharePost[{postID}]>
+
+  else POST ERROR
+    deactivate Database
+    Database-->>PostService: DB ERROR
+    PostService-->>User: <500, Server Error>
+    deactivate PostService
+
+
+  else USER UNAUTHORIZED
+    PostService-->>User: <401, Unauthorized>
+  end
+```
+
 
 ## Report
+```mermaid
+sequenceDiagram
+  actor User
+  participant PostService
+  participant Database
+  User->>PostService: reportPost(userID, postHeader, postBody, postImage)
+  PostService->>Database: reportPost(userID, postHeader, postBody, postImage)
+  activate PostService
+  activate Database
+  alt SUCCESS
+    Database-->>PostService: reportPost[{postID}]
+    PostService-->>User: <200, reportPost[{postID}]>
+
+  else POST ERROR
+    deactivate Database
+    Database-->>PostService: DB ERROR
+    PostService-->>User: <500, Server Error>
+    deactivate PostService
+
+
+  else USER UNAUTHORIZED
+    PostService-->>User: <401, Unauthorized>
+  end
+```
 
 # Profile
 
 ## View Profile
+```mermaid
+sequenceDiagram
+  actor User
+  participant AccountService
+  participant Database
+  User->>AccountServer: viewAccount(username, email, password)
+  activate AccountServer
+  activate Database
+   alt SUCCESS
+    Database-->>AccountService: postList[{postHeader,author,postBody,metadata}]
+    AccountService-->>User: <200, postList[{postHeader,author,postBody,metadata}]>
+
+  else USER UNAUTHORIZED
+    deactivate Database
+    AccountService-->>User: <401, Unauthorized>
+    deactivate FeedService
+  end
+
+
+  else USER UNAUTHORIZED
+    PostService-->>User: <401, Unauthorized>
+  end
+```
 
 ## Update Profile
+```mermaid
+sequenceDiagram
+  actor User
+  participant AccountService
+  participant Database
+  User->>AccountServer: updateAccount(username, email, password)
+  activate AccountServer
+  activate Database
+   alt SUCCESS
+    Database-->>AccountService: postList[{postHeader,author,postBody,metadata}]
+    AccountService-->>User: <200, postList[{postHeader,author,postBody,metadata}]>
 
+  else USER UNAUTHORIZED
+    deactivate Database
+    AccountService-->>User: <401, Unauthorized>
+    deactivate FeedService
+  end
+
+
+  else USER UNAUTHORIZED
+    PostService-->>User: <401, Unauthorized>
+  end
+```

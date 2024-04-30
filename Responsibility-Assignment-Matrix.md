@@ -78,3 +78,5 @@
 |Project Plan Update				|R	|I	|I	|R	|I	|A	|I	|I	|I	|N	|
 |Configuring and Dockerizing Database	|I	|I	|R	|R	|I	|I	|I	|I	|I	|N	|
 |Writing README				|I	|A	|I	|I	|R	|I	|R	|A	|I	|N	|
+|Code serializers.py, views.py and, urls.py in the main application to get the system working 	|R	|A	|I	|A	|I	|A	|I	|I	|R	|N	|
+|configuring settings.py and validating via test.rest	|R	|I	|I	|A	|I	|A	|I	|I	|R	|N	|

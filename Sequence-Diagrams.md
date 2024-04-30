@@ -232,6 +232,30 @@ sequenceDiagram
 ```
 ## Comment
 
+```mermaid
+sequenceDiagram
+  actor User
+  participant PostService
+  participant Database
+  User->>PostService: commentPost(userID, postHeader, postBody, postImage)
+  PostService->>Database: commentPost(userID, postHeader, postBody, postImage)
+  activate PostService
+  activate Database
+  alt SUCCESS
+    Database-->>PostService: commentPost[{postID}]
+    PostService-->>User: <200, commentPost[{postID}]>
+
+  else POST ERROR
+    deactivate Database
+    Database-->>PostService: DB ERROR
+    PostService-->>User: <500, Server Error>
+    deactivate PostService
+
+
+  else USER UNAUTHORIZED
+    PostService-->>User: <401, Unauthorized>
+  end
+```
 
 
 ## Like

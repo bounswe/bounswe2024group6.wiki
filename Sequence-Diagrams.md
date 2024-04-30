@@ -370,18 +370,19 @@ sequenceDiagram
   actor User
   participant AccountService
   participant Database
-  User->>AccountServer: viewAccount(username, email, password)
-  activate AccountServer
+  User->>AccountService: viewUser(userID)
+  AccountService->>Database: viewUser(userID)
+  activate AccountService
   activate Database
-   alt SUCCESS
-    Database-->>AccountService: postList[{postHeader,author,postBody,metadata}]
-    AccountService-->>User: <200, postList[{postHeader,author,postBody,metadata}]>
+  alt SUCCESS
+    Database-->>AccountService: viewUser[{userID}]
+    AccountService-->>User: <200, viewUser[{userID}]>
 
-  else USER UNAUTHORIZED
+  else POST ERROR
     deactivate Database
-    AccountService-->>User: <401, Unauthorized>
-    deactivate FeedService
-  end
+    Database-->>AccountService: DB ERROR
+    AccountService-->>User: <500, Server Error>
+    deactivate AccountService
 
 
   else USER UNAUTHORIZED
@@ -395,21 +396,22 @@ sequenceDiagram
   actor User
   participant AccountService
   participant Database
-  User->>AccountServer: updateAccount(username, email, password)
-  activate AccountServer
+  User->>AccountService: changeUser(userID, postHeader, postBody, postImage)
+  AccountService->>Database: changeUser(userID, postHeader, postBody, postImage)
+  activate AccountService
   activate Database
-   alt SUCCESS
-    Database-->>AccountService: postList[{postHeader,author,postBody,metadata}]
-    AccountService-->>User: <200, postList[{postHeader,author,postBody,metadata}]>
+  alt SUCCESS
+    Database-->>AccountService: changeUser[{postID}]
+    AccountService-->>User: <200, changeUser[{postID}]>
 
-  else USER UNAUTHORIZED
+  else POST ERROR
     deactivate Database
-    AccountService-->>User: <401, Unauthorized>
-    deactivate FeedService
-  end
+    Database-->>AccountService: DB ERROR
+    AccountService-->>User: <500, Server Error>
+    deactivate AccountService
 
 
   else USER UNAUTHORIZED
-    PostService-->>User: <401, Unauthorized>
+    AccountService-->>User: <401, Unauthorized>
   end
 ```

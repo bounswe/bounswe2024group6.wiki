@@ -121,6 +121,18 @@ To mitigate these risks, we will maintain open communication within the team, re
 |Small configuration backend code	|I	|A	|I	|I	|I	|R	|I	|I	|A	|N	|
 |Review the backend part		|R	|R	|I	|R	|A	|R	|I	|I	|R	|N	|
 |Re-editing sequence diagrams		|A	|I	|A	|I	|I	|R	|I	|I	|I	|N	|
+|Update Scenarios and Mockups		|I	|I	|R	|A	|I	|A	|I	|A	|I	|N	|
+|Setup Frontend React App			|A	|I	|R	|I	|A	|I	|I	|I	|A	|N	|
+|Dockerize Front-Backend and DBServices	|I	|I	|R	|A	|I	|I	|A	|I	|I	|N	|
+|Enforce PRReviews Before Merging		|A	|I	|I	|A	|I	|I	|R	|I	|A	|N	|
+|Implement Router				|I	|I	|R	|I	|A	|I	|A	|I	|I	|N	|
+|[Updating Responsibility Assignment Matrix 	|R	|I	|A	|I	|I	|I	|A	|I	|I	|N	|
+|Update Tasks Table in Project Plan		|I	|I	|I	|R	|I	|A	|I	|A	|	|N	|
+|Research on Django rest framework		|R	|I	|I	|I	|A	|I	|I	|I	|R	|N	|
+|[Start the backend repo-code the skeleton] 	|R	|I	|I	|A	|I	|I	|I	|I	|R	|N	|
+|Project Plan Update				|R	|I	|I	|R	|I	|A	|I	|I	|I	|N	|
+|Configuring and Dockerizing Database	|I	|I	|R	|R	|I	|I	|I	|I	|I	|N	|
+|Writing README				|I	|A	|I	|I	|R	|I	|R	|A	|I	|N	|
 
 
 

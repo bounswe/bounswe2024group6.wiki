@@ -49,3 +49,38 @@ I'm a 3rd grade student in Boğaziçi University. I am very passionate about my 
 5. Created a table for everyone to add their contributions to the first milestone and filled it for myself.
 6. Created Responsibility Assignment Matrix and filled it for everyone.
 7. Joined a review meeting for mock-ups.
+
+### Week 6 :  March 19 - March 25
+1. Joined lectures.
+
+### Week 7 :  March 26 - April 1
+1. Joined the weekly meeting.
+2. Studied UML diagrams.
+3. Reviewed last milestone with team members.
+
+### Week 8 :  April 2 - April 8
+1. Joined the weekly meeting.
+2. Talked about project design and distributed UML diagram designs with the team.
+3. Studied class diagrams in more detail.
+
+### Week 9 :  April 9 - April 15
+1. Joined lectures.
+
+### Week 10 :  April 16 - April 22
+1. Joined the weekly meeting.
+2. Discussed about development planning with the team.
+3. Hosted another meeting to distribute class diagram tasks. 
+4. Organised wiki page.
+5. Created user and messaging class diagrams. 
+
+### Week 11 :  April 23 - April 29
+1. Joined the weekly meeting.
+2. Talked about Git Workflow, PR Structure, Docker structure with the team.
+3. Set up local development environment.
+4. Selected UI component libraries for web and mobile.
+5. Talked about implementation plan with the team.
+6. Added finalised version of class diagrams to Github.
+
+
+### Week 12 :  April 30 - May 6
+1. Joined the weekly meeting.

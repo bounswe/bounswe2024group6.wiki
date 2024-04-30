@@ -108,6 +108,19 @@ To mitigate these risks, we will maintain open communication within the team, re
 |Create Profile And Feed Class Diagrams	|I	|I	|A	|I	|A	|I	|I	|I	|R	|N	|
 |Create Search Engine Class Diagrams	|A	|I	|I	|I	|A	|I	|I	|R	|I	|N	|
 |Requirements Review and Update		|R	|I	|A	|A	|I	|I	|A	|I	|I	|N	|
+|Preparing Issue Template		|A	|I	|I	|R	|I	|A	|I	|I	|I	|N	|
+|Make Comprehensive Wikidata Research	|I	|A	|I	|I	|I	|I	|R	|I	|I	|N	|
+|Organizing Wikipage			|I	|I	|A	|I	|R	|I	|A	|I	|A	|N	|
+|Research-Choose a UI Component Lib|A	|I	|I	|A	|R	|	|I	|I	|I	|N	|
+|Implement Shadcn UI			|I	|I	|I	|I	|R	|A	|I	|I	|I	|N	|
+|Resarch and Practice SPARQL		|I	|R	|A	|R	|I	|A	|	|I	|I	|N	|
+|Implement Searching Functionality	|A	|R	|A	|R	|I	|I	|A	|I	|I	|N	|
+|asynchronize WikiData API Calls	|I	|R	|I	|I	|A	|I	|I	|A	|I	|N	|
+|Login and Signup views			|R	|I	|I	|A	|I	|A	|I	|I	|R	|N	|
+|Update Sequence Diagram		|I	|I	|A	|I	|I	|R	|A	|I	|I	|N	|
+|Small configuration backend code	|I	|A	|I	|I	|I	|R	|I	|I	|A	|N	|
+|Review the backend part		|R	|R	|I	|R	|A	|R	|I	|I	|R	|N	|
+|Re-editing sequence diagrams		|A	|I	|A	|I	|I	|R	|I	|I	|I	|N	|
 
 
 

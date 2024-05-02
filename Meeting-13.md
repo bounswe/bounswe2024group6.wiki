@@ -2,7 +2,7 @@
 
 | 📅 Date | 🕐 Time | ⏲️ Duration | 📍 Context | 👤 Host |
 |---|---|---|---|---|
-| 02.05.2024 | 22.00| Duration | Context | Aras Taşçı |
+| 02.05.2024 | 22.00| 30 mins | Discord | Aras Taşçı |
 
 ## 👤 Attendees
 | ❔ | 👤 Member             |

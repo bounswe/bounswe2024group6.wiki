@@ -17,7 +17,7 @@ We dockerized our backend and frontend applications together with a MySQL databa
 
 ### Mobile
 
-## Challenges Encontered
+## Challenges Encountered
 
 ### Backend 
 

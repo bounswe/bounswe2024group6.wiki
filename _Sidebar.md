@@ -24,6 +24,7 @@
 * [Meeting 9](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-9)
 * [Meeting 10 - Class Diagrams](./Meeting-Notes-%2310-‐-Class-Diagram)
 * [Meeting 11](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-11)
+* [Meeting 12](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-12)
 
 ## 💻 Project
 * [Class Diagrams](./Class-Diagrams)

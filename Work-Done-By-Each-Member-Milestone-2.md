@@ -35,8 +35,8 @@ I didn't have any prior experience working in a group on a software engineering 
 > |Start Backend Repo and Code Skeleton | [Issue](https://github.com/bounswe/bounswe2024group6/issues/110) | |  
 > |Coding serializers, views, urls | [Issue](https://github.com/bounswe/bounswe2024group6/issues/120) | |  
 > |Configuring settings.py and validating via test.rest | [Issue](https://github.com/bounswe/bounswe2024group6/issues/121) | |  
-> |Milestone Report 2 - Backend | [Issue](https://github.com/bounswe/bounswe2024group6/issues/144) | |  
-> |Fill work done for milestone report 2 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/147) | |  
+> |Milestone Report 2 - Backend | [Issue](https://github.com/bounswe/bounswe2024group6/issues/144) |[Report](https://hackmd.io/XSUxeOxbRsG2LKmuStoooQ?edit) |  
+> |Fill work done for milestone report 2 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/147) | [Work Done](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member-Milestone-2)|  
 > | Design and Implement a database model|  [Issue](https://github.com/bounswe/bounswe2024group6/issues/142)| |  
 
 ### Challenges

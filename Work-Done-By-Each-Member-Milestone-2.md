@@ -125,7 +125,7 @@ It was very hard to dockerizing the project . Yunus Emre wroted the docker files
 ## Anıl Köse
 > | Task Details | Issue Link | Wiki Link | 
 > | ------------- | ------------- | ------------- | 
-> | Joined all meetings, PSs, lectures.| - | [Wiki Meeting #8-12 & Frontend & Devops](https://github.com/bounswe/bounswe2024group6/wiki/) |
+> | Joined all meetings, PSs, lectures.| - | [Wiki Meeting #8-12 & Mobile & Devops](https://github.com/bounswe/bounswe2024group6/wiki/) |
 > | Took part in sequence diagram and reviewed them all.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/73), [Issue](https://github.com/bounswe/bounswe2024group6/issues/69)|[Wiki](https://github.com/bounswe/bounswe2024group6/wiki/Class-Diagrams)|
 > | Studied React Native and investigated example projects on it.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/122)|-|
 > | Selected UI component libraries for web and mobile and implemented it for our mobile app.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/87)|-|
@@ -137,7 +137,7 @@ It was very hard to dockerizing the project . Yunus Emre wroted the docker files
 > | Presented demo session in class. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/133)|-|
 > | Took part in project deployment and droplet selection. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/131)|-|
 > |Talked about Git Workflow, PR Structure, Docker structure with the team.|-|[Meeting 11](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-11) |
-> |Added missing meeting notes to Github wiki from my past notes.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/132)| [Meeting Frontend #* & Meeting Deployment](https://github.com/bounswe/bounswe2024group6/wiki/)|
+> |Added missing meeting notes to Github wiki from my past notes.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/132)| [Meeting Mobile #* & Meeting Deployment](https://github.com/bounswe/bounswe2024group6/wiki/)|
 > |Updated the mobile app part of the Readme file.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/118)|[Page](https://github.com/bounswe/bounswe2024group6/blob/main/README.md)|
 > |Wrote milestone report for the mobile app. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/146), [Issue](https://github.com/bounswe/bounswe2024group6/issues/147)|[Page](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-2-Report)|
 

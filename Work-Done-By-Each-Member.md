@@ -48,6 +48,14 @@
 > |Studying previous years' repositories regularly to have a better grasp  |  |  | continious |
 > |Compiled my work done since the beginning of the semester and ut them into this table | [Issue](https://github.com/bounswe/bounswe2024group6/issues/60) | [Work Done Page](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member/) | 1 hour |
 > | Draw Use Case Diagrams | [Issue](https://github.com/bounswe/bounswe2024group6/issues/70) | [Use Case Diagram](https://github.com/bounswe/bounswe2024group6/wiki/Use-Case-Diagram)|  |
+> |Requirements Review and Update |  | |  |
+> |Prepare RAM for milestone 2|  | |  |
+> |Login and Sign-up Views |  | |  |
+> |Project Plan Update |  | |  |
+> |Review the Backend Part |  | |  |
+> |Demo Session Presentation |  | |  |
+> | |  | |  |
+> | |  | |  |
 > | |  | |  |
 > | |  | |  |
 

@@ -10,7 +10,7 @@
 | 🟢 | Anıl Köse            |
 | ⚫️ | Aras Taşçı           |
 | ⚫️ | Battal Hazar         |
-| ⚫️ | Oktay Özel           |
+| 🟢 | Oktay Özel           |
 | ⚫️ | Ebru Özçakı          |
 | ⚫️ | Eymen Esad Çeliktürk |
 | 🟢 | Elif Nur Deniz       |

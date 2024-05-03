@@ -47,6 +47,9 @@
 > | Designed a banner and updated our wiki and homepage according to latest updates. Put the banner to the home page. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/42) |  [Banner](https://github.com/bounswe/bounswe2024group6)| 30 mins |
 > |Studying previous years' repositories regularly to have a better grasp  |  |  | continious |
 > |Compiled my work done since the beginning of the semester and ut them into this table | [Issue](https://github.com/bounswe/bounswe2024group6/issues/60) | [Work Done Page](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member/) | 1 hour |
+> | Draw Use Case Diagrams | [Issue](https://github.com/bounswe/bounswe2024group6/issues/70) | [Use Case Diagram](https://github.com/bounswe/bounswe2024group6/wiki/Use-Case-Diagram)|  |
+> | |  | |  |
+> | |  | |  |
 
 ### Battal Hazar
 > | Task Details | Issue Link | Wiki Link | Duration |

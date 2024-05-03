@@ -2,7 +2,7 @@
 
 | 📅 Date | 🕐 Time | ⏲️ Duration | 📍 Context | 👤 Host |
 |---|---|---|---|---|
-| April 25, 2024 |  | 1 hour | Face to Face | Both |
+| April 25, 2024 | 18.00 | 1 hour | Face to Face | Both |
 
 ## 👤 Attendees
 | ❔ | 👤 Member             |

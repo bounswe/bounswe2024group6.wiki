@@ -23,9 +23,9 @@
 * [Meeting 8](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-8)
 * [Meeting 9](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-9)
 * [Meeting 10 - Class Diagrams](./Meeting-Notes-%2310-‐-Class-Diagram)
-* [Meeting Frontend 1](./Meeting-Frontend-%231)
+* [Meeting - Frontend 1](./Meeting-Frontend-%231)
 * [Meeting 11](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-11)
-* [Meeting Frontend 1](./Meeting-Frontend-%232)
+* [Meeting - Frontend 2](./Meeting-Frontend-%232)
 * [Meeting 12](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-12)
 
 ## 💻 Project

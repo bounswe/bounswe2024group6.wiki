@@ -9,3 +9,9 @@
 > | ------------- | ------------- | ------------- | 
 
 ### Challenges
+
+## Halil Özkan
+> | Task Details | Issue Link | Wiki Link | 
+> | ------------- | ------------- | ------------- | 
+
+### Challenges

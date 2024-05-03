@@ -93,7 +93,7 @@ I had no idea when I first started to the backend part. I also had very little k
 > | Researched and practiced SPARQL and WikiData API to create queries, and wrote the WD queries. |[#93](https://github.com/bounswe/bounswe2024group6/issues/93)| - |
 > | Implemented searching functionality by writing a 'search' endpoint, making WikiData API calls and pulled out the image of the item from WikiMedia.  |[#94](https://github.com/bounswe/bounswe2024group6/issues/94)| - |
 > | Improved the time of the search functionality by nearly 300% by converting the query calls to WikiData asynchronously. |[#105](https://github.com/bounswe/bounswe2024group6/issues/105)| - |
-> | Reviewed the Backend code from top to bottom.|[#105](https://github.com/bounswe/bounswe2024group6/issues/105)| - |
+> | Reviewed the Backend code from top to bottom.|[#117](https://github.com/bounswe/bounswe2024group6/issues/117)| - |
 > | Studied Postman and used it to test the functionality of endpoints.|[#129](https://github.com/bounswe/bounswe2024group6/issues/129)| - |
 > | Refactored the code to make synchronous WikiData API calls after we faced a problem related to DigitalOcean in deployment.  |[#148](https://github.com/bounswe/bounswe2024group6/issues/148)| - |
 > | Wrote the Backend subsections under the Challenges Encountered header and the Git Workflow subsection under the Lessons Learned header.   |[#144](https://github.com/bounswe/bounswe2024group6/issues/144)| - |

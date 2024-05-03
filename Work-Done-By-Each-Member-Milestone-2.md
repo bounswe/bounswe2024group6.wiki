@@ -68,6 +68,7 @@ I had difficulty adapting to the Python language when using Django after using s
 > | Draw Use Case Diagrams | [Issue](https://github.com/bounswe/bounswe2024group6/issues/70) | [Use Case Diagram](https://github.com/bounswe/bounswe2024group6/wiki/Use-Case-Diagram)|  
 > | Updated and Made the Project Plan Table according to determined dates and distribution of work|  [Issue](https://github.com/bounswe/bounswe2024group6/issues/104)| |  
 > | Took Part in Dockerizing Database researched about docker tried to solve the CORS error many hours before Yunus Emre solved it .| [Issue](https://github.com/bounswe/bounswe2024group6/issues/113)| |
+> |Research on Django Rest APIs and models. Learned what Django is and watched a CRM  tutorial about Django | [Issue](https://github.com/bounswe/bounswe2024group6/issues/109) | |  
 > |Studied Postman and Tested Endpoint Functionalities| [Issue](https://github.com/bounswe/bounswe2024group6/issues/129) ||
 > |Researched and practiced SPARQL and WikiData API to create queries| [Issue](https://github.com/bounswe/bounswe2024group6/issues/93) ||
 > |Implemented Searching Functionality in Django application | [Issue](https://github.com/bounswe/bounswe2024group6/issues/94) ||

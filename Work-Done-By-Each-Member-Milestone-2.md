@@ -146,3 +146,17 @@ It was very hard to dockerizing the project . Yunus Emre wroted the docker files
 ### Challenges
 
 I did not run into many challenges. Completing the whole mobile app on my own was challenging. Setting up the mobile application is usually the most challenging part of developing a mobile app.
+
+## Eymen Esad Çeliktürk
+> | Task Details | Issue Link | Wiki Link | 
+> | ------------- | ------------- | ------------- | 
+> | Joined all meetings.| - | [Wiki Meeting & Backend](https://github.com/bounswe/bounswe2024group6/wiki/) |
+> | Took part in sequence diagrams and reviewed them .|[Issue](https://github.com/bounswe/bounswe2024group6/issues/119), [Issue](https://github.com/bounswe/bounswe2024group6/issues/115)|[Wiki](https://github.com/bounswe/bounswe2024group6/wiki/Sequence-Diagrams)|
+> | Studied Django and MYSQL and investigated example projects on it.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/152)|-|
+> | Join demo session in class. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/133)|-|
+> | Took part in backend project. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/116)-[Issue](https://github.com/bounswe/bounswe2024group6/issues/117)|
+> |Talked about Git Workflow, PR Structure, Docker structure with the team.|-|[Meeting 11](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-11) |
+> |Wrote milestone report with team members.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/146), [Issue](https://github.com/bounswe/bounswe2024group6/issues/147)|[Page](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-2-Report)|
+
+### Challenges
+I had difficulty due to the limited time given. Setting up and configuration of the project is the challenges I faced.

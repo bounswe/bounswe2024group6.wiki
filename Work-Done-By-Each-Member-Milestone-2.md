@@ -18,6 +18,8 @@
 
 ### Challenges
 
+I didn't have any prior experience working in a group on a software engineering project. So this was a really major challange for me we did the same parts with my partners a couple of times. Than we overcame this problem by exact seperation of tasks among us. Also I had to learn all the things from scratch which can be quite challenging pshychologically also, since you can never now when you will be able to code it properly and there is a strict deadline set in front of you.
+
 
 ### Oktay Özel
 > | Task Details | Issue Link | Wiki Link | 

@@ -18,6 +18,30 @@
 
 ### Challenges
 
+
+### Oktay Özel
+> | Task Details | Issue Link | Wiki Link | Duration |
+> | ------------- | ------------- | ------------- | ------------- |
+> | Draw Use Case Diagrams | [Issue](https://github.com/bounswe/bounswe2024group6/issues/70) | [Use Case Diagram](https://github.com/bounswe/bounswe2024group6/wiki/Use-Case-Diagram)|  |
+> |Requirements Review and Update | [Issue](https://github.com/bounswe/bounswe2024group6/issues/77) | |  |
+> |Prepare RAM for milestone 2| [Issue](https://github.com/bounswe/bounswe2024group6/issues/108) | |  |
+> |Login and Sign-up Views |[Issue](https://github.com/bounswe/bounswe2024group6/issues/111)  | |  |
+> |Project Plan Update |  [Issue](https://github.com/bounswe/bounswe2024group6/issues/112)| |  |
+> |Review the Backend Part | [Issue](https://github.com/bounswe/bounswe2024group6/issues/117) | |  |
+> |Demo Session Presentation | [Issue](https://github.com/bounswe/bounswe2024group6/issues/133) | |  |
+> |Research on Django Rest | [Issue](https://github.com/bounswe/bounswe2024group6/issues/109) | |  |
+> |Start Backend Repo and Code Skeleton | [Issue](https://github.com/bounswe/bounswe2024group6/issues/110) | |  |
+> |Coding serializers, views, urls | [Issue](https://github.com/bounswe/bounswe2024group6/issues/120) | |  |
+> |Configuring settings.py and validating via test.rest | [Issue](https://github.com/bounswe/bounswe2024group6/issues/121) | |  |
+> |Milestone Report 2 - Backend | [Issue](https://github.com/bounswe/bounswe2024group6/issues/144) | |  |
+> |Fill work done for milestone report 2 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/147) | |  |
+> | Design and Implement a database model|  [Issue](https://github.com/bounswe/bounswe2024group6/issues/142)| |  |
+> | |  | |  |
+
+
+
+
+
 ## Aras Taşçı
 > | Task Details | Issue Link | Wiki Link | 
 > | ------------- | ------------- | ------------- | 

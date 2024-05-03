@@ -56,10 +56,12 @@
 ### Challenges
 I had difficulty adapting to the Python language when using Django after using strongly-typed languages for my own endeavors for a very long time. I also had little to no knowledge about backend development. I reviewed my Python knowledge and watched a couple of crash courses for the Django framework. And after looking at some example Django code, I gained the necessary knowledge to proceed.
 
-### Challenges
+
 
 ## Halil Özkan
 > | Task Details | Issue Link | Wiki Link | 
 > | ------------- | ------------- | ------------- | 
+
+
 
 ### Challenges

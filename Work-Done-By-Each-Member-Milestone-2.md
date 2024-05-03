@@ -20,6 +20,19 @@
 
 I didn't have any prior experience working in a group on a software engineering project. So this was a really major challange for me we did the same parts with my partners a couple of times. Than we overcame this problem by exact seperation of tasks among us. Also I had to learn all the things from scratch which can be quite challenging pshychologically also, since you can never now when you will be able to code it properly and there is a strict deadline set in front of you.
 
+## Battal Hazar
+> | Task Details | Issue Link | Wiki Link | 
+> | ------------- | ------------- | ------------- | 
+> | Joined all meetings.| - | [Wiki Meeting #8-12 & Mobile](https://github.com/bounswe/bounswe2024group6/wiki/) |
+> | Took part in class diagrams and reviewed them .|[Issue](https://github.com/bounswe/bounswe2024group6/issues/76), [Issue](https://github.com/bounswe/bounswe2024group6/issues/69)|[Wiki](https://github.com/bounswe/bounswe2024group6/wiki/Class-Diagrams)|
+> | Studied React Native app and investigated example projects on it.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/138)|-|
+> | Join demo session in class. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/133)|-|
+> | Took part in mobile project. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/140)|-|
+> |Talked about Git Workflow, PR Structure, Docker structure with the team.|-|[Meeting 11](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-11) |
+> |Wrote milestone report with team members.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/146), [Issue](https://github.com/bounswe/bounswe2024group6/issues/147)|[Page](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-2-Report)|
+
+### Challenges
+Since I only had a one-year computer engineering education, doing a software engeriing project in a group was a challenge for me in every aspect. I had difficulty both keeping up with the team and doing useful work due to my insufficient knowledge.
 
 ### Oktay Özel
 > | Task Details | Issue Link | Wiki Link | 
@@ -80,17 +93,3 @@ I had difficulty adapting to the Python language when using Django after using s
 
 ### Challenges
 It was very hard to dockerizing the project . Yunus Emre wroted the docker files and the docker_compose.yml file but they didn't worked . I learned docker from the start and its concepts . It was challening to learn how to write them and which rules they have. Then , I tried to fix the error for a long time . Because I was unexperieneced I didn't realized the error was because of CORS. Apart from that I had challenges when I tried to study SPARQL language . In start I tried to learn it from scratch. But then we realized they had a system that is generating the SPARQL queries for specific demands which made our job easy. Another challenge was to make compatible with my code and my friend's  code . Creating PRs and choosing the right version of the code was another challenge.
-
-## Battal Hazar
-> | Task Details | Issue Link | Wiki Link | 
-> | ------------- | ------------- | ------------- | 
-> | Joined all meetings.| - | [Wiki Meeting #8-12 & Mobile](https://github.com/bounswe/bounswe2024group6/wiki/) |
-> | Took part in class diagrams and reviewed them .|[Issue](https://github.com/bounswe/bounswe2024group6/issues/76), [Issue](https://github.com/bounswe/bounswe2024group6/issues/69)|[Wiki](https://github.com/bounswe/bounswe2024group6/wiki/Class-Diagrams)|
-> | Studied React Native app and investigated example projects on it.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/138)|-|
-> | Join demo session in class. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/133)|-|
-> | Took part in mobile project. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/140)|-|
-> |Talked about Git Workflow, PR Structure, Docker structure with the team.|-|[Meeting 11](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-11) |
-> |Wrote milestone report with team members.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/146), [Issue](https://github.com/bounswe/bounswe2024group6/issues/147)|[Page](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-2-Report)|
-
-### Challenges
-Since I only had a one-year computer engineering education, doing a software engeriing project in a group was a challenge for me in every aspect. I had difficulty both keeping up with the team and doing useful work due to my insufficient knowledge.

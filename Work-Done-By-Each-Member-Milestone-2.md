@@ -38,9 +38,10 @@ I didn't have any prior experience working in a group on a software engineering 
 > |Milestone Report 2 - Backend | [Issue](https://github.com/bounswe/bounswe2024group6/issues/144) | |  
 > |Fill work done for milestone report 2 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/147) | |  
 > | Design and Implement a database model|  [Issue](https://github.com/bounswe/bounswe2024group6/issues/142)| |  
-> | |  | |  
 
+### Challenges
 
+I had no idea when I first started to the backend part. I also had very little knowledge about how to develop a software in a group from the lectures. For this reason, I had to learn everything from scratch. I have wathed tutorials on different topics about our project however all those tutorials were applying various methods so I had a confusion when we switch to our project. I couldn't now which one to apply by myself most of the times. Having less experience was by far the most important challange for me but I am planning to overcome this by time. Another minor issue was coordinating with my peers but by having regular meetings we will overcome that issue also.
 
 
 

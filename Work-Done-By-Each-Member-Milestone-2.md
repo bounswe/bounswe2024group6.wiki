@@ -78,11 +78,13 @@ I had difficulty adapting to the Python language when using Django after using s
 ## Battal Hazar
 > | Task Details | Issue Link | Wiki Link | 
 > | ------------- | ------------- | ------------- | 
-> | Joined all meetings,| - | [Wiki Meeting #8-12 & Mobile](https://github.com/bounswe/bounswe2024group6/wiki/) |
+> | Joined all meetings.| - | [Wiki Meeting #8-12 & Mobile](https://github.com/bounswe/bounswe2024group6/wiki/) |
 > | Took part in class diagrams and reviewed them .|[Issue](https://github.com/bounswe/bounswe2024group6/issues/76), [Issue](https://github.com/bounswe/bounswe2024group6/issues/69)|[Wiki](https://github.com/bounswe/bounswe2024group6/wiki/Class-Diagrams)|
 > | Studied React Native app and investigated example projects on it.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/138)|-|
 > | Join demo session in class. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/133)|-|
 > | Took part in mobile project. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/140)|-|
 > |Talked about Git Workflow, PR Structure, Docker structure with the team.|-|[Meeting 11](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-11) |
-> |Wrote milestone report with team members. parts.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/146), [Issue](https://github.com/bounswe/bounswe2024group6/issues/147)|[Page](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-2-Report)|
+> |Wrote milestone report with team members.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/146), [Issue](https://github.com/bounswe/bounswe2024group6/issues/147)|[Page](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-2-Report)|
 
+### Challenges
+Since I only had a one-year computer engineering education, doing a software engeriing project in a group was a challenge for me in every aspect. I had difficulty both keeping up with the team and doing useful work due to my insufficient knowledge.

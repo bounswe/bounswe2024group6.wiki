@@ -2,7 +2,7 @@
 
 | 📅 Date | 🕐 Time | ⏲️ Duration | 📍 Context | 👤 Host |
 |---|---|---|---|---|
-| April 26th, 2024 | 20.00 | 30 mins | Discord | Oktay Özel |
+| April 26th, 2024 | 20.00 | 30 mins | Discord | Kaan Yolcu |
 
 ## 👤 Attendees
 | ❔ | 👤 Member             |

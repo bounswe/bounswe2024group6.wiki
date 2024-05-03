@@ -18,6 +18,7 @@
 * We looked into project structure in detail and Yunus Emre talked about important points of React projects.
 * We chose to use Router for page navigation.
 * Elif Nur will find a component library that has the requirements talked in the meeting.
+* Elif Nur will implement Tailwind and the component library.
 * We both will study React in more detail.
 
 ## 🚀 Action Items:

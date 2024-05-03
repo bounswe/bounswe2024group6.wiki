@@ -121,3 +121,28 @@ I had difficulty adapting to the Python language when using Django after using s
 
 ### Challenges
 It was very hard to dockerizing the project . Yunus Emre wroted the docker files and the docker_compose.yml file but they didn't worked . I learned docker from the start and its concepts . It was challening to learn how to write them and which rules they have. Then , I tried to fix the error for a long time . Because I was unexperieneced I didn't realized the error was because of CORS. Apart from that I had challenges when I tried to study SPARQL language . In start I tried to learn it from scratch. But then we realized they had a system that is generating the SPARQL queries for specific demands which made our job easy. Another challenge was to make compatible with my code and my friend's  code . Creating PRs and choosing the right version of the code was another challenge.
+
+## Anıl Köse
+> | Task Details | Issue Link | Wiki Link | 
+> | ------------- | ------------- | ------------- | 
+> | Joined all meetings, PSs, lectures.| - | [Wiki Meeting #8-12 & Frontend & Devops](https://github.com/bounswe/bounswe2024group6/wiki/) |
+> | Took part in sequence diagram and reviewed them all.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/73), [Issue](https://github.com/bounswe/bounswe2024group6/issues/69)|[Wiki](https://github.com/bounswe/bounswe2024group6/wiki/Class-Diagrams)|
+> | Studied React Native and investigated example projects on it.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/122)|-|
+> | Selected UI component libraries for web and mobile and implemented it for our mobile app.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/87)|-|
+> | Designed browse page and search bar. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/124)|[Page](https://github.com/bounswe/bounswe2024group6/blob/main/frontend/src/pages/Browse.tsx)|
+> |Set up the mobile app.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/138)|-|
+> |Added login page and functionality for mobile app.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/139)|[Page](https://github.com/bounswe/bounswe2024group6/blob/main/mobile/searchitect/app/auth/login.tsx)|
+> |Added sign up page and functionality for mobile app.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/140)|[Page](https://github.com/bounswe/bounswe2024group6/blob/main/mobile/searchitect/app/auth/register.tsx)|
+> | Added functionalities to browse page and search bar.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/141)|[Page](https://github.com/bounswe/bounswe2024group6/blob/main/mobile/searchitect/app/landing.tsx)|
+> | Presented demo session in class. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/133)|-|
+> | Took part in project deployment and droplet selection. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/131)|-|
+> |Talked about Git Workflow, PR Structure, Docker structure with the team.|-|[Meeting 11](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-11) |
+> |Added missing meeting notes to Github wiki from my past notes.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/132)| [Meeting Frontend #* & Meeting Deployment](https://github.com/bounswe/bounswe2024group6/wiki/)|
+> |Updated the mobile app part of the Readme file.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/118)|[Page](https://github.com/bounswe/bounswe2024group6/blob/main/README.md)|
+> |Wrote milestone report for the mobile app. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/146), [Issue](https://github.com/bounswe/bounswe2024group6/issues/147)|[Page](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-2-Report)|
+
+
+
+### Challenges
+
+I did not run into many challenges. Completing the whole mobile app on my own was challenging. Setting up the mobile application is usually the most challenging part of developing a mobile app.

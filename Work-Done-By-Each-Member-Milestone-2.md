@@ -72,3 +72,16 @@ I had difficulty adapting to the Python language when using Django after using s
 > |Implemented Searching Functionality| [Issue](https://github.com/bounswe/bounswe2024group6/issues/94) ||
 > |Prepared Issue Template | [Issue](https://github.com/bounswe/bounswe2024group6/issues/78) ||
 > |Added missing meeting notes to Github wiki from my past notes.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/132)| [Meeting Backend #* & Meeting Deployment](https://github.com/bounswe/bounswe2024group6/wiki/)|
+
+
+## Battal Hazar
+> | Task Details | Issue Link | Wiki Link | 
+> | ------------- | ------------- | ------------- | 
+> | Joined all meetings,| - | [Wiki Meeting #8-12 & Mobile](https://github.com/bounswe/bounswe2024group6/wiki/) |
+> | Took part in class diagrams and reviewed them .|[Issue](https://github.com/bounswe/bounswe2024group6/issues/76), [Issue](https://github.com/bounswe/bounswe2024group6/issues/69)|[Wiki](https://github.com/bounswe/bounswe2024group6/wiki/Class-Diagrams)|
+> | Studied React Native app and investigated example projects on it.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/138)|-|
+> | Join demo session in class. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/133)|-|
+> | Took part in mobile project. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/140)|-|
+> |Talked about Git Workflow, PR Structure, Docker structure with the team.|-|[Meeting 11](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-11) |
+> |Wrote milestone report with team members. parts.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/146), [Issue](https://github.com/bounswe/bounswe2024group6/issues/147)|[Page](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-2-Report)|
+

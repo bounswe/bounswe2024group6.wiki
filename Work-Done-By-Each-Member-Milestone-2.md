@@ -126,7 +126,7 @@ It was very hard to dockerizing the project . Yunus Emre wroted the docker files
 > | Task Details | Issue Link | Wiki Link | 
 > | ------------- | ------------- | ------------- | 
 > | Joined all meetings, PSs, lectures.| - | [Wiki Meeting #8-12 & Mobile & Devops](https://github.com/bounswe/bounswe2024group6/wiki/) |
-> | Took part in sequence diagram and reviewed them all.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/73), [Issue](https://github.com/bounswe/bounswe2024group6/issues/69)|[Wiki](https://github.com/bounswe/bounswe2024group6/wiki/Class-Diagrams)|
+> | Took part in sequence diagram and reviewed them all.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/71) |[Wiki](https://github.com/bounswe/bounswe2024group6/wiki/Sequence-Diagrams)|
 > | Studied React Native and investigated example projects on it.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/122)|-|
 > | Selected UI component libraries for web and mobile and implemented it for our mobile app.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/87)|-|
 > | Designed browse page and search bar. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/124)|[Page](https://github.com/bounswe/bounswe2024group6/blob/main/frontend/src/pages/Browse.tsx)|

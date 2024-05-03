@@ -162,3 +162,23 @@ I did not run into many challenges. Completing the whole mobile app on my own wa
 > |Milestone Report 2 - Backend | [Issue](https://github.com/bounswe/bounswe2024group6/issues/144) |[Report](https://hackmd.io/XSUxeOxbRsG2LKmuStoooQ?edit) |  
 
 I had difficulty due to the limited time given. Setting up and configuration of the project is the challenges I faced.
+
+### Halil Özkan
+> | Task Details | Issue Link | Wiki Link | 
+> | ------------- | ------------- | ------------- | 
+> |Draw Class Diagrams | [Issue](https://github.com/bounswe/bounswe2024group6/issues/69) | |  
+> |Tracker of week | [Issue](https://github.com/bounswe/bounswe2024group6/issues/72) | |  
+> |Create profile and feed for class diagrams| [Issue](https://github.com/bounswe/bounswe2024group6/issues/75) | |  
+> |Login and Sign-up Views |[Issue](https://github.com/bounswe/bounswe2024group6/issues/111)  | |  
+> |Review the Backend Part | [Issue](https://github.com/bounswe/bounswe2024group6/issues/117) | |   
+> |Research on Django Rest | [Issue](https://github.com/bounswe/bounswe2024group6/issues/109) | |  
+> |Start Backend Repo and Code Skeleton | [Issue](https://github.com/bounswe/bounswe2024group6/issues/110) | |  
+> |Coding serializers, views, urls | [Issue](https://github.com/bounswe/bounswe2024group6/issues/120) | |  
+> |Configuring settings.py and validating via test.rest | [Issue](https://github.com/bounswe/bounswe2024group6/issues/121) | |  
+> |Milestone Report 2 - Backend | [Issue](https://github.com/bounswe/bounswe2024group6/issues/144) |[Report](https://hackmd.io/XSUxeOxbRsG2LKmuStoooQ?edit) |  
+> |Fill work done for milestone report 2 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/147) | [Work Done](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member-Milestone-2)|  
+> | Design and Implement a database model|  [Issue](https://github.com/bounswe/bounswe2024group6/issues/142)| |  
+
+### Challenges
+
+Trying to understand and code with a language that you don't have any experience was hard, it took lots of works and I studied really much. It took the most of my time. Also, dockerization and using a cloud database were new challenges to me, because I mostly worked on developing product side in my internships and I was just coding on my local. It was hard to setup a project because I encountered lots of errors caused by my lack of experience in software engineering

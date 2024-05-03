@@ -78,6 +78,8 @@ I had difficulty adapting to the Python language when using Django after using s
 > |Reviewed the Backend Part made the code cleaner and more responsive | [Issue](https://github.com/bounswe/bounswe2024group6/issues/117)||
 > |Added missing meeting notes to Github wiki from my past notes.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/132)| [Meeting Backend #* & Meeting Deployment](https://github.com/bounswe/bounswe2024group6/wiki/)|
 
+### Challenges
+It was very hard to dockerizing the project . Yunus Emre wroted the docker files and the docker_compose.yml file but they didn't worked . I learned docker from the start and the concepts . It was hard to learning how to write which rules they have. Then , I tried to fix error for a long time . Because I was unexperieneced I didn't realized the error was because of CORS. Apart from that I had challenges when I tried to study SPARQL language . In start I tried to learn it from scratch. But then we realized they had a system that is generating the SPARQL queries for specific demands which made our job easy. Another challenges was to make compatible my code and my friends code . Creating prs and choosing the right version of the code was another challenge.
 
 ## Battal Hazar
 > | Task Details | Issue Link | Wiki Link | 

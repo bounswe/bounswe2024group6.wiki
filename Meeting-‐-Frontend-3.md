@@ -2,7 +2,7 @@
 
 | 📅 Date | 🕐 Time | ⏲️ Duration | 📍 Context | 👤 Host |
 |---|---|---|---|---|
-| April 30th, 2024 | 15.00 | 40 mins | BM Lounge | Elif Nur Deniz |
+| April 30th, 2024 | 15.00 | 2 hours | BM Lounge | Elif Nur Deniz |
 
 ## 👤 Attendees
 | ❔ | 👤 Member             |
@@ -20,6 +20,7 @@
 * Yunus Emre will implement Authentication function.
 * Elif Nur will add forms to Register-Login and Browse pages. 
 * Yunus Emre will fix Cors errors.
+* We started coding during the meeting.
 
 ## 🚀 Action Items:
 | 🚀 Action             | 👤 Assigned to              | ❗️ Deadline              | Issue              |

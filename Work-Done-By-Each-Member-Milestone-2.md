@@ -60,10 +60,9 @@ I had difficulty adapting to the Python language when using Django after using s
 
 
 
-## Halil Özkan
+
+## Kaan Yolcu
 > | Task Details | Issue Link | Wiki Link | 
 > | ------------- | ------------- | ------------- | 
-
-
-
-### Challenges
+> | Draw Use Case Diagrams | [Issue](https://github.com/bounswe/bounswe2024group6/issues/70) | [Use Case Diagram](https://github.com/bounswe/bounswe2024group6/wiki/Use-Case-Diagram)|  
+> |Project Plan Update |  [Issue](https://github.com/bounswe/bounswe2024group6/issues/112)| |  

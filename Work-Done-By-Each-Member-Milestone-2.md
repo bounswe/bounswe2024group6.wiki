@@ -157,6 +157,8 @@ I did not run into many challenges. Completing the whole mobile app on my own wa
 > | Took part in backend project. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/116)-[Issue](https://github.com/bounswe/bounswe2024group6/issues/117)|
 > |Talked about Git Workflow, PR Structure, Docker structure with the team.|-|[Meeting 11](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-11) |
 > |Wrote milestone report with team members.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/146), [Issue](https://github.com/bounswe/bounswe2024group6/issues/147)|[Page](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-2-Report)|
-
+> | Design and Implement a database model|  [Issue](https://github.com/bounswe/bounswe2024group6/issues/142)| |  
 ### Challenges
+> |Milestone Report 2 - Backend | [Issue](https://github.com/bounswe/bounswe2024group6/issues/144) |[Report](https://hackmd.io/XSUxeOxbRsG2LKmuStoooQ?edit) |  
+
 I had difficulty due to the limited time given. Setting up and configuration of the project is the challenges I faced.

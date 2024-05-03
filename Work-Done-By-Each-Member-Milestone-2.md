@@ -25,10 +25,10 @@ I didn't have any prior experience working in a group on a software engineering 
 > | Task Details | Issue Link | Wiki Link | 
 > | ------------- | ------------- | ------------- | 
 > | Draw Use Case Diagrams | [Issue](https://github.com/bounswe/bounswe2024group6/issues/70) | [Use Case Diagram](https://github.com/bounswe/bounswe2024group6/wiki/Use-Case-Diagram)|  
-> |Requirements Review and Update | [Issue](https://github.com/bounswe/bounswe2024group6/issues/77) | |  
-> |Prepare RAM for milestone 2| [Issue](https://github.com/bounswe/bounswe2024group6/issues/108) | |  
+> |Requirements Review and Update | [Issue](https://github.com/bounswe/bounswe2024group6/issues/77) | [Requirements](https://github.com/bounswe/bounswe2024group6/wiki/Requirements)|  
+> |Prepare RAM for milestone 2| [Issue](https://github.com/bounswe/bounswe2024group6/issues/108) |[RAM can be reached here](https://github.com/bounswe/bounswe2024group6/wiki/Project-Plan) |  
 > |Login and Sign-up Views |[Issue](https://github.com/bounswe/bounswe2024group6/issues/111)  | |  
-> |Project Plan Update |  [Issue](https://github.com/bounswe/bounswe2024group6/issues/112)| |  
+> |Project Plan Update |  [Issue](https://github.com/bounswe/bounswe2024group6/issues/112)| [Project Plan](https://github.com/bounswe/bounswe2024group6/wiki/Project-Plan)|  
 > |Review the Backend Part | [Issue](https://github.com/bounswe/bounswe2024group6/issues/117) | |  
 > |Demo Session Presentation | [Issue](https://github.com/bounswe/bounswe2024group6/issues/133) | |  
 > |Research on Django Rest | [Issue](https://github.com/bounswe/bounswe2024group6/issues/109) | |  

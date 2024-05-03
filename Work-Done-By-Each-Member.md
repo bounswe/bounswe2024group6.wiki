@@ -60,7 +60,7 @@
 > |Configuring settings.py and validating via test.rest | [Issue](https://github.com/bounswe/bounswe2024group6/issues/121) | |  |
 > |Milestone Report 2 - Backend | [Issue](https://github.com/bounswe/bounswe2024group6/issues/144) | |  |
 > |Fill work done for milestone report 2 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/147) | |  |
-> | |  | |  |
+> | Design and Implement a database model|  [Issue](https://github.com/bounswe/bounswe2024group6/issues/142)| |  |
 > | |  | |  |
 
 

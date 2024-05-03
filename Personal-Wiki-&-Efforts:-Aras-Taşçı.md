@@ -85,3 +85,11 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 |-------------------------------------|-------------------------------------------|----------|
 | Researched and practiced SPARQL and the WikiData API  |      [#93](https://github.com/bounswe/bounswe2024group6/issues/93)          |    1.5 hours     |
 | Implemented searching functionality for the backend with Kaan  |      [#94](https://github.com/bounswe/bounswe2024group6/issues/94)          |    4 hours       |
+### Week 12: April 30 - May 6
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Improved the time of the search functionality by nearly 300% by converting the query calls to WikiData asynchronously.|      [#105](https://github.com/bounswe/bounswe2024group6/issues/105)          |   2 hours     |
+| Reviewed the backend code |      [#117](https://github.com/bounswe/bounswe2024group6/issues/117)          |    1.5 hours       |
+| Studied Postman and used it to test the functionality of endpoints.|[#129](https://github.com/bounswe/bounswe2024group6/issues/129)| 1 hour |
+| Refactored the code to make synchronous WikiData API calls after we faced a problem related to DigitalOcean in deployment.  |[#148](https://github.com/bounswe/bounswe2024group6/issues/148)| 2 hours |
+| Wrote the Backend subsections under the Challenges Encountered header and the Git Workflow subsection under the Lessons Learned header.   |[#144](https://github.com/bounswe/bounswe2024group6/issues/144)| 1 hour |

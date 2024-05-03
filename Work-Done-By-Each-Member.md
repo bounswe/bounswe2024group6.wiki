@@ -54,10 +54,15 @@
 > |Project Plan Update |  [Issue](https://github.com/bounswe/bounswe2024group6/issues/112)| |  |
 > |Review the Backend Part | [Issue](https://github.com/bounswe/bounswe2024group6/issues/117) | |  |
 > |Demo Session Presentation | [Issue](https://github.com/bounswe/bounswe2024group6/issues/133) | |  |
+> |Research on Django Rest | [Issue](https://github.com/bounswe/bounswe2024group6/issues/109) | |  |
+> |Start Backend Repo and Code Skeleton | [Issue](https://github.com/bounswe/bounswe2024group6/issues/110) | |  |
+> |Coding serializers, views, urls | [Issue](https://github.com/bounswe/bounswe2024group6/issues/120) | |  |
+> |Configuring settings.py and validating via test.rest | [Issue](https://github.com/bounswe/bounswe2024group6/issues/121) | |  |
+> |Milestone Report 2 - Backend | [Issue](https://github.com/bounswe/bounswe2024group6/issues/144) | |  |
+> |Fill work done for milestone report 2 | [Issue](https://github.com/bounswe/bounswe2024group6/issues/147) | |  |
 > | |  | |  |
 > | |  | |  |
-> | |  | |  |
-> | |  | |  |
+
 
 ### Battal Hazar
 > | Task Details | Issue Link | Wiki Link | Duration |

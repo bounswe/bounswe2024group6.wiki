@@ -72,7 +72,7 @@ I had difficulty adapting to the Python language when using Django after using s
 > |Researched and practiced SPARQL and WikiData API to create queries| [Issue](https://github.com/bounswe/bounswe2024group6/issues/93) ||
 > |Implemented Searching Functionality in Django application | [Issue](https://github.com/bounswe/bounswe2024group6/issues/94) ||
 > |Prepared Issue Template | [Issue](https://github.com/bounswe/bounswe2024group6/issues/78) | [Issue Template](https://github.com/bounswe/bounswe2024group6/tree/main/.github/ISSUE_TEMPLATE)|
-> |Reviewed the Backend Part| [Issue](https://github.com/bounswe/bounswe2024group6/issues/117)||
+> |Reviewed the Backend Part made the code cleaner and more responsive | [Issue](https://github.com/bounswe/bounswe2024group6/issues/117)||
 > |Added missing meeting notes to Github wiki from my past notes.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/132)| [Meeting Backend #* & Meeting Deployment](https://github.com/bounswe/bounswe2024group6/wiki/)|
 
 

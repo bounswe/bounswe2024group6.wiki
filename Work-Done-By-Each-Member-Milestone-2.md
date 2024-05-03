@@ -27,7 +27,7 @@ I didn't have any prior experience working in a group on a software engineering 
 > | Took part in class diagrams and reviewed them .|[Issue](https://github.com/bounswe/bounswe2024group6/issues/76), [Issue](https://github.com/bounswe/bounswe2024group6/issues/69)|[Wiki](https://github.com/bounswe/bounswe2024group6/wiki/Class-Diagrams)|
 > | Studied React Native app and investigated example projects on it.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/138)|-|
 > | Join demo session in class. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/133)|-|
-> | Took part in mobile project. |[Issue](https://github.com/bounswe/bounswe2024group6/issues/140)|-|
+> | Took part in mobile project. |[Issue](https://githu)-|
 > |Talked about Git Workflow, PR Structure, Docker structure with the team.|-|[Meeting 11](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-11) |
 > |Wrote milestone report with team members.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/146), [Issue](https://github.com/bounswe/bounswe2024group6/issues/147)|[Page](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-2-Report)|
 

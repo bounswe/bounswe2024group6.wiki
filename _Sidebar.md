@@ -26,6 +26,7 @@
 * [Meeting - Frontend 1](./Meeting-Frontend-%231)
 * [Meeting - Backend 1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-Backend-1)
 * [Meeting 11](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-11)
+* [Meeting - Backend 2 Wikidata](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-%E2%80%90-Backend-2-Wikidata)
 * [Meeting - Frontend 2](./Meeting-Frontend-%232)
 * [Meeting - Deployment](./Meeting-‐-Deployment)
 * [Meeting - Frontend 3](./Meeting-‐-Frontend-%233)

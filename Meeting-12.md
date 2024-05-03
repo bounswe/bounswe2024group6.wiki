@@ -35,8 +35,7 @@
 ## 🚀 Action Items:
 | 🚀 Action             | 👤 Assigned to              | ❗️ Deadline              | Issue              |
 |--------------------|------------------------|------------------------|------------------------|
-| Milestone Report 2 - Create HackMD Link #143
-|  Aras Tasci      | 03.05.2024 | [143](https://github.com/bounswe/bounswe2024group6/issues/143)|
+| Milestone Report 2 - Create HackMD Link #143 |  Aras Tasci      | 03.05.2024 | [143](https://github.com/bounswe/bounswe2024group6/issues/143)|
 | Milestone Report 2 - Backend  |  Backend Team      | 03.05.2024 | [144](https://github.com/bounswe/bounswe2024group6/issues/144)|
 | Milestone Report 2 - Frontend |  Frontend Team| 03.05.2024| [145](https://github.com/bounswe/bounswe2024group6/issues/145)|
 | Milestone Report 2 - Mobile |  Team| 03.05.2024| [145](https://github.com/bounswe/bounswe2024group6/issues/145)|

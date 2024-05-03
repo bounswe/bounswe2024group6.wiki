@@ -31,6 +31,9 @@
 * [Meeting - Deployment](./Meeting-‐-Deployment)
 * [Meeting - Frontend 3](./Meeting-‐-Frontend-%233)
 * [Meeting 12](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-12)
+* [Meeting - Backend 3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting%E2%80%90backend-3-research)
+* [Meeting - Backend 4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting%E2%80%90backend-4-implementation)
+
 
 ## 💻 Project
 * [Class Diagrams](./Class-Diagrams)

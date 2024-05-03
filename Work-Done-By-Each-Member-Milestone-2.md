@@ -69,8 +69,8 @@ I had difficulty adapting to the Python language when using Django after using s
 > | Updated and Made the Project Plan Table |  [Issue](https://github.com/bounswe/bounswe2024group6/issues/104)| |  
 > | Took Part in Dockerizing Database | [Issue](https://github.com/bounswe/bounswe2024group6/issues/113)| |
 > |Studied Postman and Tested Endpoint Functionalities| [Issue](https://github.com/bounswe/bounswe2024group6/issues/129) ||
-> |Resarched and Practiced SPARQL Language and Wikidata | [Issue](https://github.com/bounswe/bounswe2024group6/issues/93) ||
-> |Implemented Searching Functionality| [Issue](https://github.com/bounswe/bounswe2024group6/issues/94) ||
+> |Researched and practiced SPARQL and WikiData API to create queries| [Issue](https://github.com/bounswe/bounswe2024group6/issues/93) ||
+> |Implemented Searching Functionality in Django application | [Issue](https://github.com/bounswe/bounswe2024group6/issues/94) ||
 > |Prepared Issue Template | [Issue](https://github.com/bounswe/bounswe2024group6/issues/78) | [Issue Template](https://github.com/bounswe/bounswe2024group6/tree/main/.github/ISSUE_TEMPLATE)|
 > |Reviewed the Backend Part| [Issue](https://github.com/bounswe/bounswe2024group6/issues/117)||
 > |Added missing meeting notes to Github wiki from my past notes.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/132)| [Meeting Backend #* & Meeting Deployment](https://github.com/bounswe/bounswe2024group6/wiki/)|

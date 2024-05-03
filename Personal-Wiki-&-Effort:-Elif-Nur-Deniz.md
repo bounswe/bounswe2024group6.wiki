@@ -77,10 +77,18 @@ I'm a 3rd grade student in Boğaziçi University. I am very passionate about my 
 1. Joined the weekly meeting.
 2. Talked about Git Workflow, PR Structure, Docker structure with the team.
 3. Set up local development environment.
-4. Selected UI component libraries for web and mobile.
+4. Selected UI component libraries for web and mobile and implemented it with Tailwind CSS.
 5. Talked about implementation plan with the team.
 6. Added finalised version of class diagrams to Github.
-
+7. Studied React.
+8. Designed browse page and search bar.
+9. Helped deploying the project.
 
 ### Week 12 :  April 30 - May 6
 1. Joined the weekly meeting.
+2. Presented demo session in class.
+3. Added functionalities to register and login pages.
+4. Added missing meeting notes to Github wiki from my past notes.
+5. Updated Readme file and added current project status.
+6. Wrote milestone report with team members.
+7. Wrote down my contributions in work done page.

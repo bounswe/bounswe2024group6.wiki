@@ -34,6 +34,34 @@ I didn't have any prior experience working in a group on a software engineering 
 ### Challenges
 Since I only had a one-year computer engineering education, doing a software engeriing project in a group was a challenge for me in every aspect. I had difficulty both keeping up with the team and doing useful work due to my insufficient knowledge.
 
+## Yunus Emre Özdemir
+> | Task Details | Issue Link | Wiki Link | 
+> | ------------- | ------------- | ------------- | 
+> | Drew Auth and Wikidata related sequence diagrams. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/71) | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group6/wiki/Sequence-Diagrams) |
+> | Studied React and looked at example applications. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/122) | - |
+> | Set up Frontend React App with Vite. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/82) | [PR](https://github.com/bounswe/bounswe2024group6/pull/90) |
+> | Dockerized frontend, backend and database services. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/84) | [PR](https://github.com/bounswe/bounswe2024group6/pull/90) |
+> | Configured MySQL database. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/113) | [Docker Compose](https://github.com/bounswe/bounswe2024group6/blob/main/docker-compose.yml) |
+> | Did a research on different routing solutions and implemented react-router. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/88) | [PR](https://github.com/bounswe/bounswe2024group6/pull/92) |
+> | Created an initial file structure for frontend. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/88) | [PR](https://github.com/bounswe/bounswe2024group6/pull/92) |
+> | Implemented Navbar. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/123) | [PR](https://github.com/bounswe/bounswe2024group6/pull/95) |
+> | Designed Home Page UI. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/125) | [PR](https://github.com/bounswe/bounswe2024group6/pull/95) |
+> | Implemented useAuth hook and client side authentication functionality. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/127) | [PR](https://github.com/bounswe/bounswe2024group6/pull/101) |
+> | Fixed CORS errors. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/130) | [PR](https://github.com/bounswe/bounswe2024group6/pull/100) |
+> | Deployed the project on Digitalocean. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/131) | - |
+> | Fixed errors encountered on Digitalocean. | - | [PR](https://github.com/bounswe/bounswe2024group6/pull/102) |
+> | Presented our application demo with other team members. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/133) | - |
+> | Fixed errors related to Docker compose. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/134) | [PR](https://github.com/bounswe/bounswe2024group6/pull/91) |
+> | Implemented Browser page display. |  | [PR](https://github.com/bounswe/bounswe2024group6/pull/135) |
+> | Hosted meeting #11 |  | [Meeting #11](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-11) |
+> | Actively participated in General, Frontend and Deployment Meetings. | | [Meeting #11-12, Frontend, Deployment](https://github.com/bounswe/bounswe2024group6/wiki/) |
+
+
+### Challenges
+
+Technical Challenges: I only had some experience with Next.js before starting this project. So implementing and using react-router and deciding on a file structure was a challenge for me since Next.js has its own router and kind of opinionated file structure. I solved this by looking at example applications on GitHub and searching about best practices for each decision. Another challenge was to set up authentication related functionalities in the frontend as I had only used third party solutions before. However, I had already researched about common authentication practices for sequence diagrams. Therefore, I was able to easily set up the authentication hook and its usage by looking at some examples. I also encountered some unexpected errors and solved them along the way such as CORS errors when making requests to django, Docker compose related errors and address related errors on Digitalocean. Detailed information about these errors and their corresponding fixes can be found in my work done table with their related Issues and PRs.
+Other Challenges: We could started working on Milestone 2 a little late and therefore were in a rush most of the time. We are planning to start early for the final milestone. We were used to having meetings together with all members, but quickly realized that molecular meetings about important tasks with members responsible for the tasks was way easier to organize and way more efficient. We also had a little mismatch in the order of functionalities we implemented with backend team. We will be making more detailed plans together and increase communication between teams from now on.
+
 ### Oktay Özel
 > | Task Details | Issue Link | Wiki Link | 
 > | ------------- | ------------- | ------------- | 

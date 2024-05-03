@@ -68,3 +68,5 @@ I had difficulty adapting to the Python language when using Django after using s
 > | Updated and Made the Project Plan Table |  [Issue](https://github.com/bounswe/bounswe2024group6/issues/104)| |  
 > | Took Part in Dockerizing Database | [Issue](https://github.com/bounswe/bounswe2024group6/issues/113)| |
 > |Studied Postman and Tested Endpoint Functionalities| [Issue](https://github.com/bounswe/bounswe2024group6/issues/129) ||
+> |Resarched and Practiced SPARQL Language and Wikidata | [Issue](https://github.com/bounswe/bounswe2024group6/issues/93) ||
+> |Implemented Searching Functionality| [Issue](https://github.com/bounswe/bounswe2024group6/issues/94) ||

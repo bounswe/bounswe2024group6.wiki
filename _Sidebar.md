@@ -50,6 +50,8 @@
 * [Related Software Analysis](https://github.com/bounswe/bounswe2024group6/wiki/Related-Software-Analysis)
 * [Workdone Each Member Milestone 2](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member-Milestone-2)
 * [Milestone 2 Report](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-2-Report)
+* [Work Done By Each Member Milestone 3](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member-Milestone-3)
+
 
 ## 🔬 Research
 * [Git as a Version Management System](./Git-as-a-Version-Management-System)

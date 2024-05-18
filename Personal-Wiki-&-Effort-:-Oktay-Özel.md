@@ -53,9 +53,10 @@ mail address : mail.oktayozel@gmail.com
 5. Joined to the weekly meeting.
 
 
-
-
-
+Further works can be found in following links:
+[Work Done By Each Member Milestone 3](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member-Milestone%E2%80%903)
+[Workdone Each Member Milestone 2](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member-Milestone-2)
+[Work Done By Each Member](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member)
 
  
 

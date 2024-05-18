@@ -7,8 +7,6 @@
 ## Oktay Özel
 > | Task Details | Issue Link | Wiki Link | 
 > | ------------- | ------------- | ------------- | 
-> | Task Details | Issue Link | Wiki Link | 
-> | ------------- | ------------- | ------------- | 
 > |test user_profile	 | [Issue](  https://github.com/bounswe/bounswe2024group6/issues/219  )	||			
 > |test get posts by id	 |[Issue]( https://github.com/bounswe/bounswe2024group6/issues/218   )||						
 > |unit tests for login and signup|[Issue](https://github.com/bounswe/bounswe2024group6/issues/217  )	||					
@@ -22,7 +20,9 @@
 > |User homepage and logging  | 	[Issue]( https://github.com/bounswe/bounswe2024group6/issues/209  )	||							
 > |Create signup and signup functionalities | [Issue](https://github.com/bounswe/bounswe2024group6/issues/208    )	||						
 > |Create a new backend base | [Issue](  https://github.com/bounswe/bounswe2024group6/issues/207  )	||								
-> |like, views, models and database [Issue](   https://github.com/bounswe/bounswe2024group6/issues/206 )	||
+> |like, views, models and database  | [Issue](   https://github.com/bounswe/bounswe2024group6/issues/206 )	||
 > |connections, endpoints and testing | 	[Issue](  https://github.com/bounswe/bounswe2024group6/issues/205  )	||		
 > |add like models | 	[Issue](   https://github.com/bounswe/bounswe2024group6/issues/204 )	||
+> | Technical Support to Frontend Team | ------------- | ------------- | 
+> | Meetings | ------------- | ------------- | 
 

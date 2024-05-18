@@ -25,7 +25,7 @@
 > |add like models | 	[Issue](   https://github.com/bounswe/bounswe2024group6/issues/204 )	||
 > | Technical Support to Frontend Team | ------------- | ------------- | 
 > | Meetings | ------------- | [1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-13)
-[2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-14)
-[3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-15)
-[4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-16)| 
+[2],(https://github.com/bounswe/bounswe2024group6/wiki/Meeting-14)
+[3],(https://github.com/bounswe/bounswe2024group6/wiki/Meeting-15)
+[4],(https://github.com/bounswe/bounswe2024group6/wiki/Meeting-16)| 
 

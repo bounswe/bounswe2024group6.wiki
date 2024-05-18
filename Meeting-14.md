@@ -2,7 +2,7 @@
 
 | 📅 Date | 🕐 Time | ⏲️ Duration | 📍 Context | 👤 Host |
 |---|---|---|---|---|
-| 15.05.2024 | 11.00 | 13 hours | Development | No Host |
+| 14.05.2024 | 19.00| 2 hours | Preparing for Development | No Host |
 
 ## 👤 Attendees
 | ❔ | 👤 Member             |

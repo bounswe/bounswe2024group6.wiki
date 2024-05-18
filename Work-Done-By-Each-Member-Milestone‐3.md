@@ -7,3 +7,22 @@
 ## Oktay Özel
 > | Task Details | Issue Link | Wiki Link | 
 > | ------------- | ------------- | ------------- | 
+> | Task Details | Issue Link | Wiki Link | 
+> | ------------- | ------------- | ------------- | 
+> |test user_profile	 | [Issue](  https://github.com/bounswe/bounswe2024group6/issues/219  )	||			
+> |test get posts by id	 |[Issue]( https://github.com/bounswe/bounswe2024group6/issues/218   )||						
+> |unit tests for login and signup|[Issue](https://github.com/bounswe/bounswe2024group6/issues/217  )	||					
+> |Add "name" column to necessary field upon the request of frontend		 | [Issue](  https://github.com/bounswe/bounswe2024group6/issues/216 )	||
+> |Update post retrieval function		 | 	[Issue]( https://github.com/bounswe/bounswe2024group6/issues/215   )		||		
+> |Add get post by ids andUpdate serializers and urls accordingly	 | 	[Issue]( https://github.com/bounswe/bounswe2024group6/issues/214   )||
+> |Update user serializer. Update user profile. Update CustomUser model | [Issue]( https://github.com/bounswe/bounswe2024group6/issues/213   )	||
+> |bookmark, views, models and database connections, endpoints and testing | [Issue]( https://github.com/bounswe/bounswe2024group6/issues/212 )	||	
+> |comment, views, models and database connections, endpoints and testing | [Issue](  https://github.com/bounswe/bounswe2024group6/issues/211)	||	
+> |add serializers for likes and userprofile. add userprofile view and models 	 | [Issue]( https://github.com/bounswe/bounswe2024group6/issues/210   )	||	
+> |User homepage and logging  | 	[Issue]( https://github.com/bounswe/bounswe2024group6/issues/209  )	||							
+> |Create signup and signup functionalities | [Issue](https://github.com/bounswe/bounswe2024group6/issues/208    )	||						
+> |Create a new backend base | [Issue](  https://github.com/bounswe/bounswe2024group6/issues/207  )	||								
+> |like, views, models and database [Issue](   https://github.com/bounswe/bounswe2024group6/issues/206 )	||
+> |connections, endpoints and testing | 	[Issue](  https://github.com/bounswe/bounswe2024group6/issues/205  )	||		
+> |add like models | 	[Issue](   https://github.com/bounswe/bounswe2024group6/issues/204 )	||
+

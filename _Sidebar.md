@@ -35,6 +35,8 @@
 * [Meeting - Backend 4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting%E2%80%90backend-4-implementation)
 * [Meeting - Frontend 4](./Meeting-‐-Frontend-%234)
 * [Meeting 13](./Meeting-13)
+* [Meeting 14](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-14)
+* [Meeting 15](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-15)
 
 
 ## 💻 Project

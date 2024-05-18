@@ -23,7 +23,7 @@
 > |like, views, models and database  | [Issue](   https://github.com/bounswe/bounswe2024group6/issues/206 )	||
 > |connections, endpoints and testing | 	[Issue](  https://github.com/bounswe/bounswe2024group6/issues/205  )	||		
 > |add like models | 	[Issue](   https://github.com/bounswe/bounswe2024group6/issues/204 )	||
-> | Technical Support to Frontend Team | ------------- | ------------- | 
+> | Technical Support to Frontend Team during their implementation | ------------- | ------------- | 
 > | Meetings | ------------- |[1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-13)  , [2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-14),[3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-15) , [4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-13)| 
 
 

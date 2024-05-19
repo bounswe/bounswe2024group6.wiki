@@ -26,4 +26,18 @@
 > | Technical Support to Frontend Team during their implementation | ------------- | ------------- | 
 > | Meetings | ------------- |[1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-13)  , [2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-14),[3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-15) , [4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-13)| 
 
+## Kaan Yolcu
+> | Task Details | Issue Link | Wiki Link | 
+> | ------------- | ------------- | ------------- | 
+> |bookmark views model and test | [Issue](  https://github.com/bounswe/bounswe2024group6/issues/227  )	||			
+> |test like endpoints |[Issue]( https://github.com/bounswe/bounswe2024group6/issues/222  )||						
+> |test bookmark endpoints |[Issue](https://github.com/bounswe/bounswe2024group6/issues/221  )	||					
+> |test comment endpoints	 | [Issue](  https://github.com/bounswe/bounswe2024group6/issues/220 )	||
+> |implement bookmark endpoints		 | 	[Issue]( https://github.com/bounswe/bounswe2024group6/issues/212   )		||		
+> |implement comment endpoints | 	[Issue]( https://github.com/bounswe/bounswe2024group6/issues/211   )||
+> |implement feed ednpoints | [Issue]( https://github.com/bounswe/bounswe2024group6/issues/201   )	||
+> |implement like endpoints | [Issue]( https://github.com/bounswe/bounswe2024group6/issues/210   )	||	
+> |modify signup and register endpoints | 	[Issue]( https://github.com/bounswe/bounswe2024group6/issues/200  )	||							
+> |implement post endpoints | [Issue](https://github.com/bounswe/bounswe2024group6/issues/199    )	||						
+> |Create a new backend base | [Issue](  https://github.com/bounswe/bounswe2024group6/issues/207  )	||								
 

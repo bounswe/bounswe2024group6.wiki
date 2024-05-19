@@ -39,5 +39,6 @@
 > |implement like endpoints | [Issue]( https://github.com/bounswe/bounswe2024group6/issues/210   )	||	
 > |modify signup and register endpoints | 	[Issue]( https://github.com/bounswe/bounswe2024group6/issues/200  )	||							
 > |implement post endpoints | [Issue](https://github.com/bounswe/bounswe2024group6/issues/199    )	||						
-> |Create a new backend base | [Issue](  https://github.com/bounswe/bounswe2024group6/issues/207  )	||								
+> |Create a new backend base | [Issue](  https://github.com/bounswe/bounswe2024group6/issues/207  )	||
+> |Convert tag model to searchresult model | [Issue](https://github.com/bounswe/bounswe2024group6/issues/235)	||									
 

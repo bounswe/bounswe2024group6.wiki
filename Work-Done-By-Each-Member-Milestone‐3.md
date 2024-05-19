@@ -2,8 +2,17 @@
 > | Task Details | Issue Link | Wiki Link | 
 > | ------------- | ------------- | ------------- | 
 > | Joined all meetings, PSs, lectures.| - | [Wiki Meeting #13 & Frontend #4](https://github.com/bounswe/bounswe2024group6/wiki/) |
-> | Took part in class diagrams and reviewed them all.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/73), [Issue](https://github.com/bounswe/bounswe2024group6/issues/69)|[Wiki](https://github.com/bounswe/bounswe2024group6/wiki/Class-Diagrams)|
-> | Studied React and investigated example projects on it.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/122)|-|
+> | Creating Release Tag.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/244)|-|
+> | Testing browse and result pages|[Issue](https://github.com/bounswe/bounswe2024group6/issues/245)|-|
+> | Fix Image Url Error For Posts.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/242)|-|
+> |Create Post Responses|[Issue](https://github.com/bounswe/bounswe2024group6/issues/241)|-|
+> |Link Wiki Pages to Each Other|[Issue](https://github.com/bounswe/bounswe2024group6/issues/240)|-|
+> |Redesign Wiki Pages With Real Data|[Issue](https://github.com/bounswe/bounswe2024group6/issues/239)|-|
+> |Create a UI for Posts|[Issue](https://github.com/bounswe/bounswe2024group6/issues/233)|-|
+> |Initial Design Of Wiki Pages With Mock Data|[Issue](https://github.com/bounswe/bounswe2024group6/issues/232)|-|
+> |Create Mock Data For Wiki Result Pages|[Issue](https://github.com/bounswe/bounswe2024group6/issues/231)|-|
+> |Took part in deployment|-|-|
+
 ## Oktay Özel
 > | Task Details | Issue Link | Wiki Link | 
 > | ------------- | ------------- | ------------- | 

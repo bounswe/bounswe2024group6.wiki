@@ -37,3 +37,23 @@ eymenesad123@gmail.com
 * Searched for previous years' milestones to understand the assignment better.
 * Created issues that where determined in the meeting 
 * Did a final review of the milestone report
+### Week 12 :  April 30 - May 6
+1. Joined the weekly meeting.
+2. Presented demo session in class.
+3. Added functionalities to register and login pages.
+4. Added missing meeting notes to Github wiki from my past notes.
+5. Updated Readme file and added current project status.
+6. Wrote milestone report with team members.
+7. Wrote down my contributions in work done page.
+
+### Week 13 :  May 7 - May 13
+1. Joined a milestone review meeting with backend team.
+2. Joined another meeting with backend team and distributed tasks. Also, discussed the next steps.
+
+
+### Week 14 :  May 14 - May 20
+1. Joined a meeting with the team. Presented my mock data. Talked about task prioritisation.
+2. Filled wiki pages with mock data and created a temporary design.
+3. Reorganised wiki pages with real data. 
+4. Tested the application for many searches. Reported bugs to backend side and reviewed the bugs myself too.
+5. Hosted meeting with backend team

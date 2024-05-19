@@ -62,4 +62,5 @@ Task                                | Issue Link                                
 
 
 ## Workdone's milestones
+* Milestone 2 [link](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member-Milestone-2)
 * Milestone 3 [link](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member-Milestone%E2%80%903)

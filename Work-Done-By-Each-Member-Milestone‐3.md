@@ -40,5 +40,7 @@
 > |modify signup and register endpoints | 	[Issue]( https://github.com/bounswe/bounswe2024group6/issues/200  )	||							
 > |implement post endpoints | [Issue](https://github.com/bounswe/bounswe2024group6/issues/199    )	||						
 > |Create a new backend base | [Issue](  https://github.com/bounswe/bounswe2024group6/issues/207  )	||
-> |Convert tag model to searchresult model | [Issue](https://github.com/bounswe/bounswe2024group6/issues/235)	||									
+> |Convert tag model to searchresult model | [Issue](https://github.com/bounswe/bounswe2024group6/issues/235)	||		
+> | Technical Support to Frontend Team during their implementation | ------------- | ------------- | 
+> | Meetings | ------------- |[1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-13)  , [2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-14),[3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-15) , [4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-13)| 							
 

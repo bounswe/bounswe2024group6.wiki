@@ -44,7 +44,7 @@
 > | Technical Support to Frontend Team during their implementation | ------------- | ------------- | 
 > | Meetings | ------------- |[1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-13)  , [2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-14),[3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-15) , [4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-13)| 							
 
-## Kaan Yolcu
+## Eymen Çeliktürk
 > | Task Details | Issue Link | Wiki Link | 
 > | ------------- | ------------- | ------------- | 
 > |Uniqueness problem at apps.py | [Issue]( https://github.com/bounswe/bounswe2024group6/issues/228  )	||			

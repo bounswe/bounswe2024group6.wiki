@@ -105,5 +105,5 @@ I'm a 3rd grade student in Boğaziçi University. I am very passionate about my 
 4. Reorganised wiki pages with real data. 
 5. Tested the application for many searches. Reported bugs to backend side and reviewed the bugs myself too.
 6. Created post component UI. Created mock data for it and made the initial and final design with my teammate's reviews. After that filled it with real data and fixed bugs.
-7. Dynamically linked result pages to each other so that you can visit the architect page from its building page.
+7. Dynamically linked result pages to each other so that you can visit the architect page from its building page etc.
 8. Created response messages for post creation.

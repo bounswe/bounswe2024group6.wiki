@@ -66,3 +66,18 @@
 > | Technical Support to Backend And Frontend Team during their implementation | ------------- | ------------- | 
 > | Meetings | ------------- |[1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-13)  , [2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-14),[3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-15) , [4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-13)| 							
 
+## Aras Taşçı
+> | Task Details | Issue Link | Wiki Link | 
+> | ------------- | ------------- | ------------- | 
+> | Implemented building endpoint. | [#154]( https://github.com/bounswe/bounswe2024group6/issues/154  )	||		
+> | Implemented architect endpoint. | [#154]( https://github.com/bounswe/bounswe2024group6/issues/154  )	||			
+> | Implemented architectural style endpoint. | [#154]( https://github.com/bounswe/bounswe2024group6/issues/154  )	||			
+> | Sped up building endpoint response time.  |[#174]( https://github.com/bounswe/bounswe2024group6/issues/174  )||	
+> | Sped up search query response time by 200%.  |[#176]( https://github.com/bounswe/bounswe2024group6/issues/176  )||		
+> | Sped up the searching functionality by storing possible search results in the database  |[#247]( https://github.com/bounswe/bounswe2024group6/issues/247  )||		
+
+
+
+
+
+

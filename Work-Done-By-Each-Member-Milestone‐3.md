@@ -76,7 +76,32 @@
 > | Sped up search query response time by 200%.  |[#176]( https://github.com/bounswe/bounswe2024group6/issues/176  )||		
 > | Sped up the searching functionality by storing possible search results in the database  |[#247]( https://github.com/bounswe/bounswe2024group6/issues/247  )||		
 
-
+## Yunus Emre Özdemir
+> | Task Details | Issue Link | PR Link | 
+> | ------------- | ------------- | ------------- | 
+> | Did research and decided on a react map package. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/246) | [PR](https://github.com/bounswe/bounswe2024group6/pull/156) |
+> | Implemented an initial map component for wiki pages. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/246) | [PR](https://github.com/bounswe/bounswe2024group6/pull/156) |
+> | Fixed CORS errors (new backend) | [Issue](https://github.com/bounswe/bounswe2024group6/issues/248) | [PR](https://github.com/bounswe/bounswe2024group6/pull/158) |
+> | Set up MySQL connection (new backend) | [Issue](https://github.com/bounswe/bounswe2024group6/issues/248) | [PR](https://github.com/bounswe/bounswe2024group6/pull/158) |
+> | Created backend Dockerfile and requirements.txt (new backend) | [Issue](https://github.com/bounswe/bounswe2024group6/issues/248) | [PR](https://github.com/bounswe/bounswe2024group6/pull/158) |
+> | Did research on dynamic routing. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/250) | [PR](https://github.com/bounswe/bounswe2024group6/pull/159) |
+> | Implemented dynamic routing on wiki pages. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/250) | [PR](https://github.com/bounswe/bounswe2024group6/pull/172) |
+> | Connected Browser page with Wiki pages with navigation and entity ids. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/250) | [PR](https://github.com/bounswe/bounswe2024group6/pull/173) |
+> | Created new useAuth hook actions for profile display. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/252) | [PR](https://github.com/bounswe/bounswe2024group6/pull/159) |
+> | Created profile page UI. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/252) | [PR](https://github.com/bounswe/bounswe2024group6/pull/159) |
+> | Added dynamic routing to profile pages. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/252) | [PR](https://github.com/bounswe/bounswe2024group6/pull/159) |
+> | Connected profile page UI with user profile APIs. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/252) | [PR](https://github.com/bounswe/bounswe2024group6/pull/184) |
+> | Implemented Edit Profile Modal. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/252) | [PR](https://github.com/bounswe/bounswe2024group6/pull/169) |
+> | Implemented Edit Profile functionality. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/252) | [PR](https://github.com/bounswe/bounswe2024group6/pull/184) |
+> | Implemented Follow/Unfollow functionalities. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/252) | [PR](https://github.com/bounswe/bounswe2024group6/pull/184) |
+> | Implemented post creation button and modal for wiki pages. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/253) | [PR](https://github.com/bounswe/bounswe2024group6/pull/188) |
+> | Connected the post creation modal with the respective API. | [Issue](https://github.com/bounswe/bounswe2024group6/issues/253) | [PR](https://github.com/bounswe/bounswe2024group6/pull/190) |
+> | Created basic_user_info route. |  | [PR](https://github.com/bounswe/bounswe2024group6/pull/193) |
+> | Created entity_from_searchresult route. |  | [PR](https://github.com/bounswe/bounswe2024group6/pull/193) |
+> | Created individual post display page. |  | [PR](https://github.com/bounswe/bounswe2024group6/pull/196) |
+> | Added post sharing functionality. |  | [PR](https://github.com/bounswe/bounswe2024group6/pull/196) |
+> | Made several fixes on Dockerfiles. |  | [PR](https://github.com/bounswe/bounswe2024group6/pull/156) |
+> | Deployed the application on digitalocean. |  | [PR](https://github.com/bounswe/bounswe2024group6/pull/197) |
 
 
 

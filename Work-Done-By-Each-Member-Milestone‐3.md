@@ -51,7 +51,9 @@
 > |Missing tests and rearranging already written tests |[Issue]( https://github.com/bounswe/bounswe2024group6/issues/229  )||						
 > |Review PR's  |[Issue](https://github.com/bounswe/bounswe2024group6/issues/230 )	||					
 > |Test Cases	 | [Issue](  https://github.com/bounswe/bounswe2024group6/issues/234 )	||						
-> |Refixed apps.py, multiple unique Id Problem | [Issue](  https://github.com/bounswe/bounswe2024group6/issues/207  )	||		
+> |Refixed apps.py, multiple unique Id Problem | [Issue](  https://github.com/bounswe/bounswe2024group6/issues/207  )	||
+> | Joined all meetings, PSs, lectures.| - | [Wiki Meeting #13 & Frontend #4](https://github.com/bounswe/bounswe2024group6/wiki/) |
+> | Took part in sequence diagrams and reviewed them all.|[Issue](https://github.com/bounswe/bounswe2024group6/issues/119), [Issue]|
 > | Technical Support to Backend And Frontend Team during their implementation | ------------- | ------------- | 
 > | Meetings | ------------- |[1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-13)  , [2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-14),[3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-15) , [4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-13)| 							
 

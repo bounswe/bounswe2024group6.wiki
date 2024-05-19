@@ -93,3 +93,11 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 | Studied Postman and used it to test the functionality of endpoints.|[#129](https://github.com/bounswe/bounswe2024group6/issues/129)| 1 hour |
 | Refactored the code to make synchronous WikiData API calls after we faced a problem related to DigitalOcean in deployment.  |[#148](https://github.com/bounswe/bounswe2024group6/issues/148)| 2 hours |
 | Wrote the Backend subsections under the Challenges Encountered header and the Git Workflow subsection under the Lessons Learned header.   |[#144](https://github.com/bounswe/bounswe2024group6/issues/144)| 1 hour |
+
+### Week 14: May 14 - May 20
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Implemented building/style/architect page endpoints. | [#154](https://github.com/bounswe/bounswe2024group6/issues/154)| 5 hours|
+|Sped up building page endpoint response time.| [#174](https://github.com/bounswe/bounswe2024group6/issues/174)| 2 hours|
+|Sped up the search query by 200%| [#176](https://github.com/bounswe/bounswe2024group6/issues/176)| 2 hours |
+|Sped up the searching functionality by storing possible search results in the database|[#247](https://github.com/bounswe/bounswe2024group6/issues/247)| 5 hours|

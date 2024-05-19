@@ -44,3 +44,14 @@
 > | Technical Support to Frontend Team during their implementation | ------------- | ------------- | 
 > | Meetings | ------------- |[1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-13)  , [2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-14),[3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-15) , [4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-13)| 							
 
+## Kaan Yolcu
+> | Task Details | Issue Link | Wiki Link | 
+> | ------------- | ------------- | ------------- | 
+> |Uniqueness problem at apps.py | [Issue]( https://github.com/bounswe/bounswe2024group6/issues/228  )	||			
+> |Missing tests and rearranging already written tests |[Issue]( https://github.com/bounswe/bounswe2024group6/issues/229  )||						
+> |Review PR's  |[Issue](https://github.com/bounswe/bounswe2024group6/issues/230 )	||					
+> |Test Cases	 | [Issue](  https://github.com/bounswe/bounswe2024group6/issues/234 )	||						
+> |Refixed apps.py, multiple unique Id Problem | [Issue](  https://github.com/bounswe/bounswe2024group6/issues/207  )	||		
+> | Technical Support to Backend And Frontend Team during their implementation | ------------- | ------------- | 
+> | Meetings | ------------- |[1](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-13)  , [2](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-14),[3](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-15) , [4](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-13)| 							
+

@@ -56,6 +56,7 @@
 * [Milestone 2 Report](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-2-Report)
 * [Work Done By Each Member Milestone 3](./Work-Done-By-Each-Member-Milestone‐3)
 * [RAM 3](https://github.com/bounswe/bounswe2024group6/wiki/RAM-Milestone-3)
+* [Milestone Report 3](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-Report-3)
 
 
 ## 🔬 Research

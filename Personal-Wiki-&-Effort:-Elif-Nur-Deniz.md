@@ -92,3 +92,18 @@ I'm a 3rd grade student in Boğaziçi University. I am very passionate about my 
 5. Updated Readme file and added current project status.
 6. Wrote milestone report with team members.
 7. Wrote down my contributions in work done page.
+
+### Week 13 :  May 7 - May 13
+1. Joined a milestone review meeting with frontend team.
+2. Joined another meeting with frontend team and distributed tasks. Also, discussed the next steps.
+3. Created mock data for wiki Building page using wikidata.
+
+### Week 14 :  May 14 - May 20
+1. Continued to create mock data for other wiki result pages. Investigated the results on wiki data.
+2. Joined a meeting with the team. Presented my mock data. Talked about task prioritisation.
+3. Filled wiki pages with mock data and created a temporary design.
+4. Reorganised wiki pages with real data. 
+5. Tested the application for many searches. Reported bugs to backend side and reviewed the bugs myself too.
+6. Created post component UI. Created mock data for it and made the initial and final design with my teammate's reviews. After that filled it with real data and fixed bugs.
+7. Dynamically linked result pages to each other so that you can visit the architect page from its building page.
+8. Created response messages for post creation.

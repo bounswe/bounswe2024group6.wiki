@@ -103,6 +103,12 @@
 > | Made several fixes on Dockerfiles. |  | [PR](https://github.com/bounswe/bounswe2024group6/pull/156) |
 > | Deployed the application on digitalocean. |  | [PR](https://github.com/bounswe/bounswe2024group6/pull/197) |
 
-
-
-
+## Anıl Köse
+> | Task Details | Issue Link | Wiki Link | 
+> | ------------- | ------------- | ------------- | 
+> | [Mobile]: Feed Page | [#254]( https://github.com/bounswe/bounswe2024group6/issues/254  )	||		
+> | [Mobile-Server Communication]: Search Algorithm | [#251]( https://github.com/bounswe/bounswe2024group6/issues/251  )	||			
+> | [Research]: Change the In-App Navigation Logic | [#249]( https://github.com/bounswe/bounswe2024group6/issues/249  )	||			
+> | [Architect Wiki]: Add Wiki Detail Page for Architects  |[#238]( https://github.com/bounswe/bounswe2024group6/issues/238  )||	
+> | [Style Wiki]: Add Wiki Detail Page for Styles  |[#237]( https://github.com/bounswe/bounswe2024group6/issues/237  )||		
+> | [Building Wiki]: Add Wiki Detail Page for Buildings |[#236]( https://github.com/bounswe/bounswe2024group6/issues/236  )||	

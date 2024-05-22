@@ -74,3 +74,9 @@
 | Add post sharing functionality. |I	|A	|R	|I	|I	|I	|I	|I	|N	|N	|
 | Make several fixes on Dockerfiles. |I	|I	|R	|A	|I	|I	|I	|I	|N	|N	|
 | Deploy the application on digitalocean. |I	|A	|R	|A	|I	|I	|I	|I	|N	|N	|
+| Implement the feed page for mobile app. |I	|I	|I	|I	|I	|I	|I	|A	|N	|N	|
+| Implement the style wiki page for mobile app. |I	|I	|I	|I	|I	|I	|I	|A	|N	|N	|
+| Implement the building wiki page for mobile app. |I	|I	|I	|I	|I	|I	|I	|A	|N	|N	|
+| Implement the architect wiki page for mobile app. |I	|I	|I	|I	|I	|I	|I	|A	|N	|N	|
+| Change the in-app navigation logic. |I	|I	|I	|I	|I	|I	|I	|A	|N	|N	|
+| Implement the search logic and connect it to backend. |I	|I	|I	|I	|I	|I	|I	|A	|N	|N	|

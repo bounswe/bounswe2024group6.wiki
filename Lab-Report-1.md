@@ -64,4 +64,5 @@ All files and folders under the project are removed to the archive except the is
 * Framework constraints will be announced.
 * A web standard shoul be selected.
 * There should be levels for quizzes.
-	
+
+**8- We have selected a new banner page for our project and added to main page. 

@@ -16,7 +16,7 @@
 * [Ahmet Oğuz Engin](./Personal-Wiki-&-Efforts:-Ahmet-Oğuz-Engin)
 
 ## Lab Reports 
-
+* [Lab Report 1](https://github.com/bounswe/bounswe2024group6/wiki/Lab-Report-1)
 ## 📅 451 Meetings
 
 ## 💻 451 Project

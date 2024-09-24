@@ -4,14 +4,14 @@
 
 
 ### Attendees:
-Oktay Özel
-Aras Taşçı
-Yunus Emre Özdemir
-Halil Özkan
-Kaan Yolcu
-Yağız Güldal
-Ahmet Oğuz Engin
-Elif Nur Deniz
+* Oktay Özel
+* Aras Taşçı
+* Yunus Emre Özdemir
+* Halil Özkan
+* Kaan Yolcu
+* Yağız Güldal
+* Ahmet Oğuz Engin
+* Elif Nur Deniz
 
 
 ### GitHub Project Updates:

@@ -1,13 +1,13 @@
 ## Welcome to the bounswe2024group6 wiki!
 
 ## 👥 About Us
-We are junior/senior Computer Engineering students at Boğaziçi University. We are taking the CmpE 352: Fundamentals of Software Engineering course together. We will document our coursework in this repository.
+We are senior Computer Engineering students studying at Boğaziçi University. We are taking the course CmpE 451: Project Management in Software Engineering together. We will document our coursework in this repository.
 
 See our [💬 Communication Plan](https://github.com/bounswe/bounswe2024group6/wiki/Communication-Plan)
 
 ## 🛠️ About Our Project
 
-We are working on a semantic information browser for architecture domain. We have completed requirements page of the project, which is available on the right bar under Requirements section. Stay tuned for further developments!!!
+We are currently organizing our wiki page and getting prepared for our upcoming project which aims to create an English learning platform for Turkish speakers. With new members joining us, we are stronger than ever - stay tuned for updates!
 
 
 ## 👤 Team Members
@@ -25,21 +25,10 @@ We are working on a semantic information browser for architecture domain. We hav
 | Ebru Özçakı        |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Ebru-Özçakı)                        |
 
 ## 📅 Meetings
-| Date       | Notes |
-|------------|-------|
-| 18.02.2024 | [Notes](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-1) |
-| 25.02.2024 | [Notes](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-2) |
-| 04.03.2024 | [Notes](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-3) |
-| 11.03.2024 | [Notes](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-4) |
-| 13.03.2024 | [Notes](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-5)|
-| 16.03.2024 | [Notes](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-6)|
+🔜 
 
 ## 🔬 Research
-| Research                     |
-|------------------------------|
-| [💾 Git as a Version Management System](https://github.com/bounswe/bounswe2024group6/wiki/Git-as-a-Version-Management-System) |
-| [⭐️ Our Favourite Repositories](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Favourite-Repositories) |
-| [🔍 Domain Analysis](https://github.com/bounswe/bounswe2024group6/wiki/Domain-Analysis)            |
+🔜 
 
 ## 📋 Templates
 | Template |

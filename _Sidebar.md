@@ -11,7 +11,7 @@
 * ~~[Battal Hazar](./Personal-Wiki-&-Effort--Battal-Hazar)~~
 * [Halil Özkan](./Personal-Wiki-&-Effort:-Halil-Özkan) 
 * ~~[Ebru Özçakı](./Personal-Wiki-&-Effort:-Ebru-Özçakı)~~
-* Ali Tarık Şahin
+* [Ali Tarık Şahin](./Personal-Wiki-&-Efforts:-Ali-Tarık-Şahin)
 * [Ahmet Oğuz Engin](./Personal-Wiki-&-Efforts:-Ahmet-Oğuz-Engin)
 * [Yağız Güldal](./Personal-Wiki-&-Efforts:-Yağız-Güldal)
 ## Lab Reports 

@@ -50,10 +50,12 @@ All files and folders under the project are moved to the archive except the issu
 
 **6- Meeting notes are documented.**
 
+**7- We have selected a new banner page for our project and added to main page.**
 
-**7- We have selected a new banner page for our project and added to main page. **
 **8-We have introduced ourselves to the new team members.**
+
 **9- We have collaborated on the lab report together.**
+
 **10- We’ve discussed the project details with Furkan Akkurt. Clarified answers are as follows:**
 * There will be quizzes that are prepared by us and the other users will be able to create quizzes.
 * The questions will be multiple choice, but it's up for discussion.
@@ -67,4 +69,4 @@ All files and folders under the project are moved to the archive except the issu
 * Senses could be found from Lexvo.
 * Framework constraints will be announced.
 * A web standard should be selected.
-* There should be different difficulty levels for quizzes.**
+* There should be different difficulty levels for quizzes.

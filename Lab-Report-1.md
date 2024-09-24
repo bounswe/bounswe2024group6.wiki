@@ -16,7 +16,7 @@
 
 ### GitHub Project Updates:
 
-All files and folders under the project are moved to the archive except the issue template. Issue template might be useful in further project developments. 
+All files and folders under the project are moved to the archive except the issue template. Since the issue template might be useful in further project developments, it was kept in the repo. 
 
 
 ### Wiki Page Updates
@@ -40,7 +40,7 @@ All files and folders under the project are moved to the archive except the issu
 * RAM 3
 * Milestone Report 3 
 
-**2- Meeting notes are moved under the Old Meeting Notes collapsable link for convenience.**
+**2- Meeting notes are moved to under the Old Meeting Notes collapsible link for convenience.**
 
 **3- Removed personal pages of previous team members.(Battal Hazar, Eymen Esad Çeliktürk, Ebru Özçakı).**
 
@@ -50,7 +50,7 @@ All files and folders under the project are moved to the archive except the issu
 
 **6- Meeting notes are documented.**
 
-**7- We have selected a new banner page for our project and added to main page.**
+**7- We have selected a new banner page for our project and added it to the main page.**
 
 **8-We have introduced ourselves to the new team members.**
 
@@ -64,7 +64,7 @@ All files and folders under the project are moved to the archive except the issu
 * Hardness of the quizzes might be adjusted using Lexvo, SparQL, and WordNet.
 * Quizzes and forum will be separate.
 * There will be links to Lexvo from quiz questions.
-* There might be resources other than lexvo.
+* There might be resources other than Lexvo.
 * Search functionality should be semantic and suggest similar pages.
 * Senses could be found from Lexvo.
 * Framework constraints will be announced.

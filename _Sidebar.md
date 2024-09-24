@@ -11,7 +11,6 @@
 * ~~[Battal Hazar](./Personal-Wiki-&-Effort--Battal-Hazar)~~
 * [Halil Özkan](./Personal-Wiki-&-Effort:-Halil-Özkan) 
 * ~~[Ebru Özçakı](./Personal-Wiki-&-Effort:-Ebru-Özçakı)~~
-* [Yağız Güldal](./Personal-Wiki-&-Efforts:-Yağız Güldal)
 * Ali Tarık Şahin
 * [Ahmet Oğuz Engin](./Personal-Wiki-&-Efforts:-Ahmet-Oğuz-Engin)
 

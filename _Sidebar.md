@@ -13,7 +13,7 @@
 * ~~[Ebru Özçakı](./Personal-Wiki-&-Effort:-Ebru-Özçakı)~~
 * Ali Tarık Şahin
 * [Ahmet Oğuz Engin](./Personal-Wiki-&-Efforts:-Ahmet-Oğuz-Engin)
-
+* [Yağız Güldal](./Personal-Wiki-&-Efforts:-Yağız-Güldal)
 ## Lab Reports 
 * [Lab Report 1](https://github.com/bounswe/bounswe2024group6/wiki/Lab-Report-1)
 ## 📅 451 Meetings

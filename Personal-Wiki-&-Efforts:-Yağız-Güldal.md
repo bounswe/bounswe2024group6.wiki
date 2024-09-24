@@ -23,5 +23,5 @@ Hi 👋 I am Yağız Güldal, a senior year Computer Engineering Student studyin
 
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
-| Attended the first meeting.        |                        |   60 mins       |
+| Attended the first meeting.        |                        |   120 mins       |
 | Meeting Notes            |                        |    60 mins      |

@@ -24,4 +24,4 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 |-------------------------------------|-------------------------------------------|----------|
 | Attended the first meeting.        |                        |   50 mins       |
 | Created my and Yağız Güldal's personal Wiki & effort pages.              | [#261](https://github.com/bounswe/bounswe2024group6/issues/261)                        |    40 mins      |
-| Contributed to the lab report.              |                         |    10 mins      |
+| Created an empty wiki page for Ali Tarık Şahin.              |      [#261](https://github.com/bounswe/bounswe2024group6/issues/261)                    |    20 mins      |

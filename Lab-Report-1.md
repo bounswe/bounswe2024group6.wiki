@@ -16,7 +16,7 @@
 
 ### GitHub Project Updates:
 
-All files and folders under the project are removed to the archive except the issue template. Issue template might be useful in the further project developments. 
+All files and folders under the project are moved to the archive except the issue template. Issue template might be useful in further project developments. 
 
 
 ### Wiki Page Updates
@@ -53,18 +53,18 @@ All files and folders under the project are removed to the archive except the is
 
 **7- We have selected a new banner page for our project and added to main page. **
 **8-We have introduced ourselves to the new team members.**
-**9- We have contemplated the lab report together.**
+**9- We have collaborated on the lab report together.**
 **10- We’ve discussed the project details with Furkan Akkurt. Clarified answers are as follows:**
 * There will be quizzes that are prepared by us and the other users will be able to create quizzes.
-* multiple choice ilk seçenek ama bize kalmış
-* Third type of questions will ask the diction
+* The questions will be multiple choice, but it's up for discussion.
+* Third type of questions will use Linked Data.
 * There will be user profiles in which people can bookmark quizzes and follow other users.
-* Hardness of the levels might be adjusted using lexvo, sparql, and wordnet.
-* Quizzes and forum will be seperate.
-* There will be links to lexvo from quiz questions.
-* There might be other resources than lexvo.
+* Hardness of the quizzes might be adjusted using Lexvo, SparQL, and WordNet.
+* Quizzes and forum will be separate.
+* There will be links to Lexvo from quiz questions.
+* There might be resources other than lexvo.
 * Search functionality should be semantic and suggest similar pages.
-* Senses could be found from lexvo.
+* Senses could be found from Lexvo.
 * Framework constraints will be announced.
-* A web standard shoul be selected.
-* There should be levels for quizzes.**
+* A web standard should be selected.
+* There should be different difficulty levels for quizzes.**

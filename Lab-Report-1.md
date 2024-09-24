@@ -41,7 +41,9 @@ RAM 3
 Milestone Report 3 
 
 **2- Meeting notes are moved under the Old Meeting Notes collapsable link for convenience.**
+
 **3- Removed personal pages of previous team members.(Battal Hazar, Eymen Esad Çeliktürk, Ebru Özçakı).**
+
 **4- Added new members personal pages under Team Members tab.(Yağız Güldal, Ahmet Oğuz Engin)**
 
 **5- We have decided to select a standard for the project.**
@@ -52,14 +54,14 @@ Milestone Report 3
 * There will be quizzes that are prepared by us and the other users will be able to create quizzes.
 * multiple choice ilk seçenek ama bize kalmış
 * Third type of questions will ask the diction
-* user profil olacak, takip etme, diğer userların quizlerini görebilme
-* quizlerin zorluğu lexvodan, sparql ve wordnet ayarlanabilir
-* quizler ve forum ayrı olabilir
-* quizi de lexvoya linkleyebiliriz
-* lexvo bi örnek başka source bulabiliriz linked data olmalı
-* searchlerde benzer kelimeleri ve soruları da önermeli
-* 3.quizdeki senseleri lexvodan doldurabiliriz
-* framework constraintler açıklanacak
-* bir tane web standartı seçilecek
-* quizler için konu ve level bazlı search?
+* There will be user profiles in which people can bookmark quizzes and follow other users.
+* Hardness of the levels might be adjusted using lexvo, sparql, and wordnet.
+* Quizzes and forum will be seperate.
+* There will be links to lexvo from quiz questions.
+* There might be other resources than lexvo.
+* Search functionality should be semantic and suggest similar pages.
+* Senses could be found from lexvo.
+* Framework constraints will be announced.
+* A web standard shoul be selected.
+* There should be levels for quizzes.
 	

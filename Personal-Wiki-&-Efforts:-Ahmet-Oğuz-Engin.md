@@ -18,7 +18,7 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 
 ## My Weekly Personal Effort Journal
 
-### Week 1: February 13 - February 19
+### Week 1: Sep 24
 
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|

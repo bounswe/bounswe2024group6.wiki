@@ -19,7 +19,7 @@ Hi 👋 I am Yağız Güldal, a senior year Computer Engineering Student studyin
 
 ## My Weekly Personal Effort Journal
 
-### Week 1: February 13 - February 19
+### Week 1: Sep 24
 
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|

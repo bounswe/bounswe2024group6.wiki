@@ -22,5 +22,6 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
-| Attended the first meeting.        |                        |   120 mins       |
+| Attended the first meeting.        |                        |   60 mins       |
 | Created my personal Wiki & effort page.              | [#261](https://github.com/bounswe/bounswe2024group6/issues/261)                        |    30 mins      |
+| Contributed to the lab report.              |                         |    30 mins      |

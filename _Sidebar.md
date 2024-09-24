@@ -26,6 +26,7 @@
 ## 📋 Templates
 * [Personal Wiki & Effort](./Personal-Wiki-&-Effort-Template)
 * [Meeting Notes](.//Meeting-Notes-Template)
+* [Lab Report Template](.//Lab-Report-Template)
 * [Issue Template](https://github.com/bounswe/bounswe2024group6/blob/main/.github/ISSUE_TEMPLATE/custom_issue_template.md)
 
 ## 📁 352 Archive

@@ -36,9 +36,9 @@
 > - Linked Data can also be used in the search system.
 > - Quizzes can be of different difficulty levels.
 > - A W3C standard MUST be implemented.
-# The old repo was moved to archive/, the old wiki pages were moved to the archive tab.
-# Roles were assigned to project members. Halil Özkan, Elif Nur Deniz and Yunus Emre Özdemir will be working on the frontend. Ahmet Oğuz Engin and Yağız Güldal will be working on mobile app development. Aras Taşçı, Kaan Yolcu and Oktay Özel will be working on the backend of the application. We had two team members missing: Anıl Köse, who will be joining the mobile team and Ali Tarık Şahin, who will be working with the frontend team. 
-# The team got to know the newcomers by talking about their past work experience and areas of interest.
+* The old repo was moved to archive/, the old wiki pages were moved to the archive tab.
+* Roles were assigned to project members. Halil Özkan, Elif Nur Deniz and Yunus Emre Özdemir will be working on the frontend. Ahmet Oğuz Engin and Yağız Güldal will be working on mobile app development. Aras Taşçı, Kaan Yolcu and Oktay Özel will be working on the backend of the application. We had two team members missing: Anıl Köse, who will be joining the mobile team and Ali Tarık Şahin, who will be working with the frontend team. 
+* The team got to know the newcomers by talking about their past work experience and areas of interest.
 
 
 ## 🚀 Action Items:

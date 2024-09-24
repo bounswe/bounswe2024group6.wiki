@@ -2,6 +2,6 @@
 
 **Where:** Discord
 
-**Purpose:** Distribution of the tasks (Wednesday) / Evaluating what we have done, giving feedback (Monday)
+**Purpose:** Distribution of the tasks (Tuesday) / Evaluating what we have done, giving feedback (Sunday)
 
-**When:** Every Wednesday 9-9.30 P.M. / Every Monday 9-11 P.M. 
+**When:** Every Sunday 14.00 - 15.00 P.M.

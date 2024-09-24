@@ -46,17 +46,15 @@ All files and folders under the project are moved to the archive except the issu
 
 **4- Added new members personal pages under Team Members tab.(Yağız Güldal, Ahmet Oğuz Engin)**
 
-**5- We have decided to select a standard for the project.**
+**5- Meeting notes are documented.**
 
-**6- Meeting notes are documented.**
+**6- We have selected a new banner page for our project and added it to the main page.**
 
-**7- We have selected a new banner page for our project and added it to the main page.**
+**7-We have introduced ourselves to the new team members.**
 
-**8-We have introduced ourselves to the new team members.**
+**8- We have collaborated on the lab report together.**
 
-**9- We have collaborated on the lab report together.**
-
-**10- We’ve discussed the project details with Furkan Akkurt. Clarified answers are as follows:**
+**9- We’ve discussed the project details with Furkan Akkurt. Clarified answers are as follows:**
 * There will be quizzes that are prepared by us and the other users will be able to create quizzes.
 * The questions will be multiple choice, but it's up for discussion.
 * Third type of questions will use Linked Data.

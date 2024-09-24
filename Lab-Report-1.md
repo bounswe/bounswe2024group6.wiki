@@ -50,7 +50,11 @@ All files and folders under the project are removed to the archive except the is
 
 **6- Meeting notes are documented.**
 
-**7- We’ve discussed the project details with Furkan Akkurt. Clarified answers are as follows:**
+
+**7- We have selected a new banner page for our project and added to main page. **
+**8-We have introduced ourselves to the new team members.**
+**9- We have contemplated the lab report together.**
+**10- We’ve discussed the project details with Furkan Akkurt. Clarified answers are as follows:**
 * There will be quizzes that are prepared by us and the other users will be able to create quizzes.
 * multiple choice ilk seçenek ama bize kalmış
 * Third type of questions will ask the diction
@@ -64,7 +68,3 @@ All files and folders under the project are removed to the archive except the is
 * Framework constraints will be announced.
 * A web standard shoul be selected.
 * There should be levels for quizzes.**
-
-**8- We have selected a new banner page for our project and added to main page. **
-**9-We have introduced ourselves to the new team members.**
-**10- We have contemplated the lab report together.**

@@ -2,7 +2,7 @@
 
 
 ## About
-Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student studying @Bogazici University. My recent areas of interest are finance.
+Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student studying @ Bogazici University. My recent areas of interest are finance.
 ## Skills
 - Python
 - C/C++

@@ -49,4 +49,17 @@ Milestone Report 3
 **6- Meeting notes are documented.**
 
 **7- We’ve discussed the project details with Furkan Akkurt. Clarified answers are as follows:**
+* There will be quizzes that are prepared by us and the other users will be able to create quizzes.
+* multiple choice ilk seçenek ama bize kalmış
+* Third type of questions will ask the diction
+* user profil olacak, takip etme, diğer userların quizlerini görebilme
+* quizlerin zorluğu lexvodan, sparql ve wordnet ayarlanabilir
+* quizler ve forum ayrı olabilir
+* quizi de lexvoya linkleyebiliriz
+* lexvo bi örnek başka source bulabiliriz linked data olmalı
+* searchlerde benzer kelimeleri ve soruları da önermeli
+* 3.quizdeki senseleri lexvodan doldurabiliriz
+* framework constraintler açıklanacak
+* bir tane web standartı seçilecek
+* quizler için konu ve level bazlı search?
 	

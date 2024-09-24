@@ -13,7 +13,7 @@
 * ~~[Ebru Özçakı](./Personal-Wiki-&-Effort:-Ebru-Özçakı)~~
 * Yağız Güldal
 * Ali Tarık Şahin
-* [Ahmet Oğuz Engin](./Personal-Wiki-&-Effort:-Ahmet-Oğuz-Engin)
+* [Ahmet Oğuz Engin]
 
 ## Lab Reports 
 

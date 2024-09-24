@@ -40,13 +40,13 @@ Milestone 3
 RAM 3
 Milestone Report 3 
 
-2- Meeting notes are moved under the Old Meeting Notes collapsable link for convenience.
-3- Removed personal pages of previous team members.(Battal Hazar, Eymen Esad Çeliktürk, Ebru Özçakı).
-4- Added new members personal pages under Team Members tab.(Yağız Güldal, Ahmet Oğuz Engin)
+**2- Meeting notes are moved under the Old Meeting Notes collapsable link for convenience.**
+**3- Removed personal pages of previous team members.(Battal Hazar, Eymen Esad Çeliktürk, Ebru Özçakı).**
+**4- Added new members personal pages under Team Members tab.(Yağız Güldal, Ahmet Oğuz Engin)**
 
-5- We have decided to select a standard for the project.
+**5- We have decided to select a standard for the project.**
 
-6- Meeting notes are documented.
+**6- Meeting notes are documented.**
 
-7- We’ve discussed the project details with Furkan Akkurt. Clarified answers are as follows:
+**7- We’ve discussed the project details with Furkan Akkurt. Clarified answers are as follows:**
 	

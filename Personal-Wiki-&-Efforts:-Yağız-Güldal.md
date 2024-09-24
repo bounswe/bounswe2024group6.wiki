@@ -2,7 +2,7 @@
 
 
 ## About
-Hi 👋 I am Yağız Güldal, a senior year Computer Engineering Student studying @ Bogazici University. My recent areas of interest are finance.
+Hi 👋 I am Yağız Güldal, a senior year Computer Engineering Student studying @ Bogazici University. My recent area of interest is finance.
 ## Skills
 - Python
 - C/C++

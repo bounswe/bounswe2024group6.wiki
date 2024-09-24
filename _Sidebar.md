@@ -6,13 +6,30 @@
 * [Yunus Emre Özdemir](./Personal-Wiki-&-Effort:-Yunus-Emre-Özdemir) 
 * [Kaan Yolcu](./Personal-Wiki-&-Effort:-Kaan-Yolcu)
 * [Elif Nur Deniz](./Personal-Wiki-&-Effort:-Elif-Nur-Deniz)
-* [Eymen Çeliktürk](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Efforts:-Eymen-Çeliktürk)
+* ~~[Eymen Çeliktürk](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Efforts:-Eymen-Çeliktürk)~~
 * [Anıl Köse](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-%26-Effort%3A-An%C4%B1l-K%C3%B6se)
-* [Battal Hazar](./Personal-Wiki-&-Effort--Battal-Hazar) 
+* ~~[Battal Hazar](./Personal-Wiki-&-Effort--Battal-Hazar)~~
 * [Halil Özkan](./Personal-Wiki-&-Effort:-Halil-Özkan) 
-* [Ebru Özçakı](./Personal-Wiki-&-Effort:-Ebru-Özçakı)
+* ~~[Ebru Özçakı](./Personal-Wiki-&-Effort:-Ebru-Özçakı)~~
+* Yağız Güldal
+* Ali Tarık Şahin
+* Ahmet Oğuz Engin
 
-## 📅 Meetings
+## 📅 451 Meetings
+
+## 💻 451 Project
+
+## 🔬 451 Research
+
+## 📋 Templates
+* [Personal Wiki & Effort](./Personal-Wiki-&-Effort-Template)
+* [Meeting Notes](.//Meeting-Notes-Template)
+* [Issue Template](https://github.com/bounswe/bounswe2024group6/blob/main/.github/ISSUE_TEMPLATE/custom_issue_template.md)
+
+## 📁 352 Archive
+<details>
+<summary>📅 Meetings</summary>
+
 * [Meeting 1](./Meeting-1)
 * [Meeting 2](./Meeting-2)
 * [Meeting 3](./Meeting-3)
@@ -39,8 +56,11 @@
 * [Meeting 15](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-15)
 * [Meeting 16](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-16)
 
+</details>
 
-## 💻 Project
+<details>
+<summary>💻 Project</summary>
+
 * [Class Diagrams](./Class-Diagrams)
 * [Sequence Diagrams](./Sequence-Diagrams)
 * [Use Case Diagrams](https://github.com/bounswe/bounswe2024group6/wiki/Use-Case-Diagram)
@@ -48,6 +68,7 @@
 * [Elicitation Questions](./Elicitation-Questions)
 * [Project Plan](https://github.com/bounswe/bounswe2024group6/wiki/Project-Plan)
 * [Work Done By Each Member](./Work-Done-By-Each-Member)
+* [Milestone Report 1](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-1-Report)
 * [Scenarios-Mockups](https://github.com/bounswe/bounswe2024group6/wiki/Scenarios-And-Mockup)
 * [Responsibility Assignment Matrix](./Responsibility-Assignment-Matrix)
 * [Responsibility Assignment Matrix Old Version](./Responsibility-Assignment-Matrix-Old-Version)
@@ -58,17 +79,15 @@
 * [RAM 3](https://github.com/bounswe/bounswe2024group6/wiki/RAM-Milestone-3)
 * [Milestone Report 3](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-Report-3)
 
+</details>
 
-## 🔬 Research
+<details>
+<summary>🔬 Research</summary>
+
 * [Git as a Version Management System](./Git-as-a-Version-Management-System)
 * [Our Favourite Repos](./Personal-Favourite-Repositories)
 * [Domain Analysis](./Domain-Analysis)
 
+</details>
 
-## 📋 Templates
-* [Personal Wiki & Effort](./Personal-Wiki-&-Effort-Template)
-* [Meeting Notes](.//Meeting-Notes-Template)
-* [Issue Template](https://github.com/bounswe/bounswe2024group6/blob/main/.github/ISSUE_TEMPLATE/custom_issue_template.md)
 
-## Milestone Reports
-* [Milestone Report 1](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-1-Report)

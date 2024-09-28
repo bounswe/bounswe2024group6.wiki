@@ -44,7 +44,7 @@
 ## 🚀 Action Items:
 | 🚀 Action             | 👤 Assigned to              | ❗️ Deadline              | Issue              |
 |--------------------|------------------------|------------------------|------------------------|
-| Write a lab report  | Oktay Özel      | September 24th 2024 | Issue Link |
-| Archiving the CMPE 352 repo and wiki |  Elif Nur Deniz      | September 24th 2024 | Issue Link |
-| Create Personal Wiki Page | Yağız Güldal & Ahmet Oğuz Engin      | September 24th 2024 | Separate |
+| Write a lab report  | Oktay Özel      | September 24th 2024 | [Issue #265](https://github.com/bounswe/bounswe2024group6/issues/265) |
+| Archiving the CMPE 352 repo and wiki |  Elif Nur Deniz      | September 24th 2024 | [Issue #259 ](https://github.com/bounswe/bounswe2024group6/issues/259)|
+| Create Personal Wiki Page | Yağız Güldal & Ahmet Oğuz Engin      | September 24th 2024 | [Issue #261](https://github.com/bounswe/bounswe2024group6/issues/261) |
 

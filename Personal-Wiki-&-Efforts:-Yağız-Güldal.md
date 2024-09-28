@@ -25,3 +25,4 @@ Hi 👋 I am Yağız Güldal, a senior year Computer Engineering Student studyin
 |-------------------------------------|-------------------------------------------|----------|
 | Attended the first meeting.        |                        |   120 mins       |
 | Meeting Notes            |                        |    60 mins      |
+| Created a lab report template | [Issue #266](https://github.com/bounswe/bounswe2024group6/issues/266) | 60 mins|

@@ -17,7 +17,7 @@
 ## Lab Reports 
 * [Lab Report 1](https://github.com/bounswe/bounswe2024group6/wiki/Lab-Report-1)
 ## 📅 451 Meetings
-* [Meeting Note 1 ](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Meeting-1)
+* [Meeting Note 1 ](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Lab-1-Meeting)
 
 ## 💻 451 Project
 

@@ -22,6 +22,7 @@
 ## 💻 451 Project
 
 ## 🔬 451 Research
+* [Linked Data, Lexvo and WordNet](https://github.com/bounswe/bounswe2024group6/wiki/Brief-Research-on-Linked-Data,-Lexvo-and-WordNet)
 
 ## 📋 Templates
 * [Personal Wiki & Effort](./Personal-Wiki-&-Effort-Template)

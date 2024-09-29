@@ -41,6 +41,7 @@
 <details>
 <summary>1.1.2 Account Requirements</summary>
 <br>
+
 * Accounts shall have a publicly available, unique nickname.
 * Accounts should have a publicly available avatar.
 * Accounts shall have a list of created quizzes and submitted posts on the forum.
@@ -50,6 +51,7 @@
 <details>
 <summary>1.1.3 Registered User Requirements</summary>
 <br>
+
 * Registered users shall be able to view, solve and create quizzes. 
 * Registered users shall be able to view and comment on existing posts, submit new posts on the forum. 
 * Registered users shall be able to edit their account information.
@@ -59,7 +61,8 @@
 <details>
 <summary>1.1.4 Guest User Requirements</summary>
 <br>
-* Guest users shall be able to display the existing quizzes but shall not be able to create new quizzes, or solve the existing ones.  
+
+* Guest users shall be able to display the existing quizzes but shall not be able to create new quizzes, or solve the existing ones.
 * Guest users shall be able to view existing posts on the forum but shall not be able to submit new posts on the forum and comment on the existing posts. 
 
 </details>

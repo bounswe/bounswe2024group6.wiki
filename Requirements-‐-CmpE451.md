@@ -36,7 +36,7 @@
 * Registered user shall safely logout from the application or website. 
 * It should be possible to register or login to the web or application using other login\registration options which requires services like Google Sign-In.
 
-<details>
+</details>
 
 <details>
 <summary>1.1.2 Account Requirements</summary>
@@ -45,7 +45,7 @@
 * Accounts should have a publicly available avatar.
 * Accounts shall have a list of created quizzes and submitted posts on the forum.
 
-<details>
+</details>
 
 <details>
 <summary>1.1.3 Registered User Requirements</summary>

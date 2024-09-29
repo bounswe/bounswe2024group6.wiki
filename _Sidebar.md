@@ -21,7 +21,7 @@
 * [Weekly Meeting 1](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Weekly-Meeting-1)
 
 ## 💻 451 Project
-* [Requirements(Tentative)]()
+* [Requirements(Draft)](https://github.com/bounswe/bounswe2024group6/wiki/Requirements-%E2%80%90-CmpE451)
 ## 🔬 451 Research
 * [Linked Data, Lexvo and WordNet](https://github.com/bounswe/bounswe2024group6/wiki/Brief-Research-on-Linked-Data,-Lexvo-and-WordNet)
 

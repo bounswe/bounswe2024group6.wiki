@@ -37,11 +37,15 @@
 * It should be possible to register or login to the web or application using other login\registration options which requires services like Google Sign-In.
 
 <details>
+
+<details>
 <summary>1.1.2 Account Requirements</summary>
 <br>
 * Accounts shall have a publicly available, unique nickname.
 * Accounts should have a publicly available avatar.
 * Accounts shall have a list of created quizzes and submitted posts on the forum.
+
+<details>
 
 <details>
 <summary>1.1.3 Registered User Requirements</summary>
@@ -52,6 +56,7 @@
 
 </details>
 
+<details>
 <summary>1.1.4 Guest User Requirements</summary>
 <br>
 * Guest users shall be able to display the existing quizzes but shall not be able to create new quizzes, or solve the existing ones.  

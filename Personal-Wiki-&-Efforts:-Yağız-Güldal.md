@@ -13,7 +13,7 @@ Hi 👋 I am Yağız Güldal, a senior year Computer Engineering Student studyin
 - Computer Games
 
 ## Contact 
-- [Mail](yagiz.guldal@std.bogazici.edu.tr)
+- Mail: yagiz.guldal@std.bogazici.edu.tr
 - [LinkedIn](https://www.linkedin.com/in/yağız-güldal/)
 - [GitHub](https://github.com/YavizGuldalf)
 

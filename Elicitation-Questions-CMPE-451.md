@@ -26,10 +26,19 @@
 
 > Answer: 
 
+**8.** Will the platform eventually support multiple languages, and if so, how should this be implemented?
+
+> Answer: 
+
+**9.** Should forum posts be structured in categories (e.g., language learning, grammar, vocabulary), and how will these categories be managed?
+
+> Answer: 
+
+**10.** How are user levels (beginner, intermediate, advanced) determined? 
+
+> Answer: 
 
 
+**11.** Are registered users allowed to delete or edit their own quizzes and forum posts after submission, or should this require admin approval?
 
-
-
-
-
+> Answer: 

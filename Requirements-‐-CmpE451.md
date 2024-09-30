@@ -101,3 +101,56 @@
 * There should be rating part at the end of the quiz.
 * Posts should have the functionality to be liked and disliked.
 </details>
+
+
+
+## 2. Non-functional Requirements
+
+<details>
+<summary>2.1 Availability and Reliability Requirements</summary>
+<br>
+
+* The project should be available in English.
+* The system should be designed to restore functionality within one or two hours following any unexpected system disruptions
+* Should set up backups to protect against data loss and quickly fix any problems if data gets corrupted or lost.
+* The platform must be capable of accommodating a minimum of 100 simultaneous user actions.
+</details>
+
+<details>
+<summary>2.2 Compatibility</summary>
+<br>
+
+* Compatibility with popular web browsers like Google Chrome, Safari is ensured for the project. 
+* The users shall be able to enter the system from a smartphone, tablet.
+* It should be compatible with different popular Operating Systems.
+* Testing must be regularly conducted to ensure that updates to browsers or operating systems do not affect the system's usability or accessibility
+</details>
+
+<details>
+<summary>2.3 Performance</summary>
+<br>
+
+* The system shall respond to requests within 3 seconds.
+* The system is capable of handling up to 5000 requests per second
+* The platform must maintain a minimum uptime of 99%.
+</details>
+
+<details>
+<summary>2.4 Security</summary>
+<br>
+
+* Passwords maintained in the system's database will be secured through encryption.
+* Personal information of users must be concealed from other members
+* Should be used strong passwords for user accounts, combining letters, numbers, and symbols
+* The system will utilize the HTTPS protocol.
+* Unique and valid emails should be used.
+</details>
+
+<details>
+<summary>2.5 Database</summary>
+<br>
+
+* The system will store user information, user histories, and user preferences in the database.
+* The information within the database should support updates.
+* The database structure will prioritize efficiency
+* The database should be designed to support scalability, allowing for easy expansion as the number of users and the volume of data grows

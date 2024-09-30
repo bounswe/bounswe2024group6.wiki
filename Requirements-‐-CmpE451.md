@@ -67,7 +67,29 @@
 
 </details>
 
+<details>
+<summary>1.1.5 Admin Requirements</summary>
+<br>
 
+* Admins should be able to review and approve quizzes before they are published.
+* Admins shall be able to remove quizzes containing inappropriate or misleading content.
+* Admins shall be able to remove posts and comments containing inappropriate or misleading content on the forum.
+* Admins should be able to ban accounts that intentionally create quizzes with misleading questions or inappropriate content.
+* Admins should be able to ban accounts that intentionally submit posts containing misleading information or inappropriate content on the forum.
+
+</details>
+
+<details>
+<summary>1.1.6 User Interaction Requirements</summary>
+<br>
+
+* Guest shall be able to view the contents in read-only mode. 
+* Registered users shall be able to actively interact with the contents.
+* Admins should have regulatory power over forum content and quizzes to prevent inappropriate and misleading contents.
+* Registered users shall have ability to update their account information. 
+* ???
+
+</details>
 
 
 ### 1.2 System Requirements

@@ -171,3 +171,14 @@
 * The system will utilize the HTTPS protocol.
 * Unique and valid emails should be used.
 </details>
+
+
+<details>
+<summary>2.4 Compatibility</summary>
+<br>
+
+* Compatibility with popular web browsers like Google Chrome, Safari is ensured for the project. 
+* The users shall be able to enter the system from a smartphone, tablet.
+* It should be compatible with different popular Operating Systems.
+* Testing must be regularly conducted to ensure that updates to browsers or operating systems do not affect the system's usability or accessibility
+</details>

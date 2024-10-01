@@ -50,21 +50,6 @@ In this section, explain the difficulties faced while completing the lab tasks, 
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum id finibus nisi, non porttitor eros. Ut et ex finibus, feugiat lorem at, aliquet arcu. Integer elementum ligula ante, vitae viverra neque egestas quis. Sed sit amet imperdiet lacus. Sed semper posuere sapien eget luctus. Donec id orci mattis elit dapibus interdum imperdiet vitae augue. Praesent in ligula lorem. Integer eros risus, interdum id volutpat at, tristique vitae massa. Suspendisse sed urna turpis. Duis ullamcorper facilisis dapibus. Morbi interdum elit accumsan massa imperdiet, quis finibus velit luctus. Praesent purus orci, mattis ac accumsan ut, scelerisque pretium nisl. Quisque lobortis erat vel dolor sodales ullamcorper. Aliquam convallis bibendum felis, ac interdum neque molestie et. Integer nec malesuada libero.
 
-## 🔄 Reflections
-In this section, each team member writes about his/her experience during the lab session and the work they've done afterwards. This section is about the personal experience of each team member; the things they did well, the things they did poorly, and things they'll pay more attention to next time.
-
-| Member | 🔄 Personal Reflection           |
-|---|:----------------------|
-| Elif Nur Deniz       | Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec imperdiet mi a massa gravida, a euismod nisi bibendum. In et neque odio. Sed vitae mauris tellus. Pellentesque maximus arcu eu nisi convallis, at pharetra sem viverra. |
-| Ahmet Oğuz Engin     | Cras convallis tincidunt lorem ac dapibus. Donec sollicitudin nunc id leo tempor ornare. Phasellus blandit egestas mauris, varius luctus nisi efficitur eget. Etiam feugiat venenatis ipsum in accumsan. | 
-| Yağız Güldal         | Donec id tortor facilisis enim ultricies interdum non in nisi. Nunc ut condimentum enim, molestie facilisis nisl. Vivamus porttitor vitae mi in fermentum. |
-| Anıl Köse            | Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Nulla interdum lacinia ipsum quis euismod. |
-| Yunus Emre Özdemir   | Pellentesque fermentum, mi et scelerisque consequat, erat turpis facilisis massa, in auctor leo odio et felis. Donec at ex turpis. Aliquam at volutpat velit. |
-| Oktay Özel           | Cras malesuada ligula eu urna sodales, in facilisis ante fringilla. Nulla facilisi. Donec id auctor tortor. Praesent sagittis magna vitae dolor faucibus, a egestas turpis tincidunt. |
-| Halil Özkan          | Nullam dictum nisl in massa porta, eget porta metus gravida. Proin lacinia tempus tristique. |
-| Ali Tarık Şahin      | Quisque volutpat leo nulla, eget mattis quam semper sed. Curabitur vel volutpat felis. Suspendisse erat velit, sagittis eu arcu non, imperdiet semper est. |
-| Aras Taşçı           | Nullam pretium commodo justo blandit pellentesque. Maecenas vel dignissim erat. In hac habitasse platea dictumst. |
-| Kaan Yolcu           | Donec elementum enim quis consequat convallis. Maecenas a orci at diam eleifend fringilla. Cras quis porttitor nisi. Fusce posuere quis lorem quis lobortis. |
 
 
 

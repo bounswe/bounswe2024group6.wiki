@@ -26,7 +26,7 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 | Created my and Yağız Güldal's personal Wiki & effort pages.              | [#261](https://github.com/bounswe/bounswe2024group6/issues/261)                        |    40 mins      |
 | Created an empty wiki page for Ali Tarık Şahin.              |      [#261](https://github.com/bounswe/bounswe2024group6/issues/261)                    |    10 mins      |
 | Requirements page was created and some parts were appended to the functional requirements. | [#269](https://github.com/bounswe/bounswe2024group6/issues/269) | 180 mins |
-| Created a Glossary part for requirements | [#268](https://github.com/bounswe/bounswe2024group6/issues/268) | 120 mins |
+| Created a Glossary section for requirements | [#268](https://github.com/bounswe/bounswe2024group6/issues/268) | 120 mins |
 
 ### Week 2: Oct 2
 

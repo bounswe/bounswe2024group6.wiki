@@ -67,3 +67,11 @@ Task                                | Issue Link                                
 * Milestone 3 [link](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member-Milestone%E2%80%903)
 
 <details>
+
+## KAAN YOLCU's Weekly Personal Effort Journal at 451
+### Week 1: Sep 24
+
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Attended the first meeting.        |                        |   120 mins       |
+

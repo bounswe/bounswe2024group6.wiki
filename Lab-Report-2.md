@@ -26,7 +26,7 @@
 * To discuss on the project details.
 * To discuss on W3C standard and select one.
 * To discuss on the requirements.
-* To review and close completed issues.
+* To review and close the completed issues.
 
 ## 💬 Discussion Summary
 

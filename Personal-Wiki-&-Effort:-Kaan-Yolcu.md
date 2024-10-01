@@ -19,7 +19,9 @@
 * Email: kaan.yolcu@std.bogazici.edu.tr | kaanyolcu22@gmail.com
 * Linkedin: [Kaan Yolcu](https://www.linkedin.com/in/kaan-yolcu/)
 
+
 ## KAAN YOLCU's Weekly Personal Effort Journal
+<details>
 
 Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
@@ -60,8 +62,9 @@ Task                                | Issue Link                                
 | Documented Non-Functional Requirements | [#46](https://github.com/bounswe/bounswe2024group6/issues/46)            |    80 mins      |
 | Created Project Plan from ProjectLibre | [#55](https://github.com/bounswe/bounswe2024group6/issues/55)            |    120 mins      |
 
-
 ## Workdone's milestones
 * Milestone 1 [link](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member)
 * Milestone 2 [link](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member-Milestone-2)
 * Milestone 3 [link](https://github.com/bounswe/bounswe2024group6/wiki/Work-Done-By-Each-Member-Milestone%E2%80%903)
+
+<details>

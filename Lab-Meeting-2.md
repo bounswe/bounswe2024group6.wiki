@@ -19,11 +19,13 @@
 | 🟢 | Kaan Yolcu           |
 
 ## 💬 Topics:
-* Update requirements according to 
-* Clean and reorganize the wiki
-* Onboarding of the newcomers
+* Update requirements according to new decisions
 * Brainstorming about the project
 * Assignment of responsibilities
+* Decide on programming languages and frameworks
+* Elicitation questions and answers
+* Mock-Up blueprints
+
 
 Outcomes:
 * Completed issues will be reviewed and closed.

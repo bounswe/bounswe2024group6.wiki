@@ -103,3 +103,13 @@ Outcomes:
 
 22- Posts should be deletable. 
 
+
+
+## 🚀 Action Items:
+| 🚀 Action             | 👤 Assigned to              | ❗️ Deadline              | Issue              |
+|--------------------|------------------------|------------------------|------------------------|
+| Write a lab report  |  Ahmet Oguz Engin | October 1th 2024 | [Issue #274](https://github.com/bounswe/bounswe2024group6/issues/274) |
+|Research Elasticsearch and Find Possible Usages |  Aras Taşcı,  Kaan Yolcu      | October 5th 2024 | [Issue #277 ](https://github.com/bounswe/bounswe2024group6/issues/277)|
+| Filling Elicitation Questions Answers 
+ |  Elif Nur Deniz      | 5th October 2024 | [Issue #278](https://github.com/bounswe/bounswe2024group6/issues/278) |
+

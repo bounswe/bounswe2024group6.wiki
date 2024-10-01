@@ -32,6 +32,6 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
-| Participated in the discussions regarding to mobile and semantic search.        |                        |   60 mins       |
+| Participated in the discussions regarding to semantic search and mobile. |                        |   60 mins       |
 | Took the notes about meeting and created the lab report.       | [#274](https://github.com/bounswe/bounswe2024group6/issues/274)  |   120 mins     |
 

@@ -5,9 +5,9 @@
 * Registered User: A person who creates an account, whether or not they actively interact with quizzes, forums, or other features of the platform.
 * Admin: A super registered user with special permissions to manage and oversee forums, quizzes, and users when needed. They have more control than regular users.
 * Login: Users can access the application or website by entering their username and password.
-* Authentication???: The steps of establishing identity and verifying permission to access the platform.
+* Authentication: The steps of establishing identity and verifying permission to access the platform.
 * User Level: A classification that indicates a user's proficiency level in a language, helping to tailor learning experiences to their skills (e.g., beginner, intermediate, advanced).
-* Profile Page: A page that displays a user's quizzes, favorite quizzes, forum interactions, and personal stats.
+* Profile Page: A page that displays a user's quizzes, favourite quizzes, forum interactions, and personal stats.
 * Quiz: A tool for learning a language that can be provided by the app or created by users using provided quiz creation tools. It has one or more questions on a topic.
 * Question: A prompt in a quiz that asks for an answer. It can be a multiple-choice question or require a written response which helps users test their knowledge in language learning.
 * Forum: A platform where users can share posts and comment on others about language learning.
@@ -29,12 +29,12 @@
 <br>
 
 * Users shall provide their unique username, secure password and e-mail adresses for registration.
-* Users shall provide another e-mail adress for recovery. ????
-* Users shall verify their e-mail adress.
+* Users should provide another e-mail adress for recovery.
+* Users should verify their e-mail adress.
 * Users shall be able to log in to the application or website by inputting their username and password.
 * Users shall be able to reset their password using their e-mail as a recovery option or current password.
 * Registered user shall safely logout from the application or website. 
-* It should be possible to register or login to the web or application using other login\registration options which requires services like Google Sign-In.
+* Users should be able to register or login to the web or application using other login\registration options which requires services like Google Sign-In.
 
 </details>
 
@@ -83,11 +83,16 @@
 <summary>1.1.6 User Interaction Requirements</summary>
 <br>
 
-* Guest shall be able to view the contents in read-only mode. 
-* Registered users shall be able to actively interact with the contents.
+* Registered users shall be able to follow each other.
+* Registered users shall be able to unfollow other users.
+* Registered users shall have an profile page where their contents are displayed.
+* Registered users shall be able to actively interact with the contents (comment, solve quizzes etc.).
+* Registered users should be able to delete their own posts.
+* Registered users should be able to delete the comment to the posts.
+* Registered users should be able to like or dislike the posts.
+* Guests shall be able to view the contents in read-only mode. 
 * Admins should have regulatory power over forum content and quizzes to prevent inappropriate and misleading contents.
 * Registered users shall have ability to update their account information. 
-* ???
 
 </details>
 
@@ -100,6 +105,7 @@
 
 * Quizzes and words should be able to be searched using keywords or specific queries.
 * Results should be sorted based on relevance.
+* Relevant words and quizzes shall be displayed when searching for a word.
 </details>
 
 <details>
@@ -124,7 +130,15 @@
 * Posts should have the functionality to be liked and disliked.
 </details>
 
+<details>
+<summary>1.2.3 Quiz Requirements </summary>
+<br>
 
+* A quiz shall be categorized based on its difficulty.
+* There should be example quizzes that belongs to application itself.
+* Words in quizzes should be linked to their Lexvo equivalent.
+* Quizzes should contain multiple choice questions or require a written response.
+</details>
 
 ## 2. Non-functional Requirements
 

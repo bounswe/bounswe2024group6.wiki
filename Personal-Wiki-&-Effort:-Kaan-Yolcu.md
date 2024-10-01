@@ -2,7 +2,7 @@
 
 
 ## About
-3rd-grade Computer Engineering Student at Bogazici University.
+4rd-grade Computer Engineering Student at Bogazici University.
 
 ## Skills
 * Having programming skills in Python, C, C++, and Java

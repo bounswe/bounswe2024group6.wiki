@@ -19,11 +19,14 @@ We are currently organizing our wiki page and getting prepared for our upcoming 
 | Kaan Yolcu         |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Kaan-Yolcu)|                      
 | Elif Nur Deniz     |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Elif-Nur-Deniz)|
 | Anıl Köse          |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-An%C4%B1l-K%C3%B6se)|
-| Battal Hazar       |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort--Battal-Hazar)|                        
-| Halil Özkan        |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Halil-Özkan)|
+| Yağız Güldal       |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Efforts:-Yağız-Güldal)|                        
+| Ahmet Oğuz Engin   |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Efforts:-Ahmet-Oğuz-Engin)|
+| Ali Tarık Şahin  |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Efforts:-Ali-Tarık-Şahin)|
+| Halil Özkan | [Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Halil-Özkan) |
 
 ## 📅 Meetings
-🔜 
+* [Lab Meeting 1](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Lab-1-Meeting)
+* [Weekly Meeting 1](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Weekly-Meeting-1)
 
 ## 🔬 Research
 * [Linked Data, Lexvo and WordNet](https://github.com/bounswe/bounswe2024group6/wiki/Brief-Research-on-Linked-Data,-Lexvo-and-WordNet)
@@ -34,3 +37,5 @@ We are currently organizing our wiki page and getting prepared for our upcoming 
 |---|
 | [👤 Personal Wiki & Effort Template](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort-Template) |
 | [📅 Meeting Notes Template](https://github.com/bounswe/bounswe2024group6/wiki/Meeting-Notes-Template) |
+| [🔬 Lab Report Template](.//Lab-Report-Template) |
+| [❗Issue Template](https://github.com/bounswe/bounswe2024group6/blob/main/.github/ISSUE_TEMPLATE/custom_issue_template.md) |

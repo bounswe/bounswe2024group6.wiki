@@ -15,6 +15,6 @@ This specification details a model for representing potential and completed acti
 Web Content Accessibility Guidelines (WCAG) 2.2 covers a wide range of recommendations for making Web content more accessible. Following these guidelines will make content more accessible to a wider range of people with disabilities, including accommodations for blindness and low vision, deafness and hearing loss, limited movement, speech disabilities, photosensitivity, and combinations of these, and some accommodation for learning disabilities and cognitive limitations; but will not address every user need for people with these disabilities. These guidelines address accessibility of web content on desktops, laptops, tablets, and mobile devices. Following these guidelines will also often make Web content more usable to users in general.
 
 ## References
-[https://www.w3.org/TR/annotation-model/](https://www.w3.org/TR/annotation-model/)
-[https://www.w3.org/TR/activitystreams-core/](https://www.w3.org/TR/activitystreams-core/)
-[https://www.w3.org/TR/WCAG22/](https://www.w3.org/TR/WCAG22/)
+* [https://www.w3.org/TR/annotation-model/](https://www.w3.org/TR/annotation-model/)
+* [https://www.w3.org/TR/activitystreams-core/](https://www.w3.org/TR/activitystreams-core/)
+* [https://www.w3.org/TR/WCAG22/](https://www.w3.org/TR/WCAG22/)

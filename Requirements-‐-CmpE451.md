@@ -146,7 +146,7 @@
 <summary>2.1 Availability and Reliability Requirements</summary>
 <br>
 
-* The project should be available in English.
+* The project should be available in English and Turkish (to cater to beginner level learners as well).
 * Should set up backups to protect against data loss and quickly fix any problems if data gets corrupted or lost.
 * The platform must be capable of accommodating a minimum of 100 simultaneous user actions.
 </details>
@@ -157,7 +157,7 @@
 <br>
 
 * The system shall respond to requests within 3 seconds.
-* The system is capable of handling up to 5000 requests per second
+* The system should be capable of handling up to 100 requests per second
 * The platform must maintain a minimum uptime of 99%.
 </details>
 
@@ -165,11 +165,11 @@
 <summary>2.3 Security</summary>
 <br>
 
-* Passwords maintained in the system's database will be secured through encryption.
-* Personal information of users must be concealed from other members
-* Should be used strong passwords for user accounts, combining letters, numbers, and symbols
-* The system will utilize the HTTPS protocol.
-* Unique and valid emails should be used.
+* Passwords maintained in the system's database will be secured through encryption
+* Private personal information of users (their email(s) and password) shall be concealed from other members
+* The system should allow only strong passwords for user accounts, combining letters, numbers, and symbols
+* The system will utilize the HTTPS protocol
+* Unique and valid emails should be used. The system will ensure email validity by sending verification emails.
 </details>
 
 
@@ -178,6 +178,6 @@
 <br>
 
 * Compatibility with popular web browsers like Google Chrome, Safari is ensured for the project. 
-* The users shall be able to enter the system from a smartphone, tablet.
+* The users shall be able to enter the system from a smartphone or tablet, both through the Android app and through a web browser.
 * It should be compatible with different popular Operating Systems.
 </details>

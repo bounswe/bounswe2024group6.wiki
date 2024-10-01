@@ -22,7 +22,7 @@
 
 ## 🎯 Lab Objectives
 
-* To ask [elicitation questions](https://github.com/bounswe/bounswe2024group6/wiki/Elicitation-Questions-CMPE-451/25bfacfc0901ee08a9063cdc3afd4070d6ba3160) to the TA.
+* To ask [elicitation questions](https://github.com/bounswe/bounswe2024group6/wiki/Elicitation-Questions-CMPE-451/6292c76c202a019193071175e3a6a4cf54af5219) to the TA.
 * To discuss on the project details.
 * To discuss on W3C standard and select one.
 * To discuss on the requirements.

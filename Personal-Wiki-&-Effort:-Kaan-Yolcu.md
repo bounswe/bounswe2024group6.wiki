@@ -22,8 +22,6 @@
 
 ## KAAN YOLCU's Weekly Personal Effort Journal at 352
 <details>
-
-<summary>Weekly Personal Effort Journal<summary>
 Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 | Participated the first meeting.   |                        |   90 mins       |

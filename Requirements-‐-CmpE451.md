@@ -180,5 +180,4 @@
 * Compatibility with popular web browsers like Google Chrome, Safari is ensured for the project. 
 * The users shall be able to enter the system from a smartphone, tablet.
 * It should be compatible with different popular Operating Systems.
-* Testing must be regularly conducted to ensure that updates to browsers or operating systems do not affect the system's usability or accessibility
 </details>

@@ -20,7 +20,7 @@
 * Linkedin: [Kaan Yolcu](https://www.linkedin.com/in/kaan-yolcu/)
 
 
-## KAAN YOLCU's Weekly Personal Effort Journal
+## KAAN YOLCU's Weekly Personal Effort Journal at 352
 <details>
 
 <summary>Weekly Personal Effort Journal<summary>

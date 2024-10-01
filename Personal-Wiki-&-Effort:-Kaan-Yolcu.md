@@ -20,6 +20,13 @@
 * Linkedin: [Kaan Yolcu](https://www.linkedin.com/in/kaan-yolcu/)
 
 
+## KAAN YOLCU's Weekly Personal Effort Journal at 451
+### Week 1: Sep 24
+
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Attended the first meeting.        |                        |   120 mins       |
+
 ## KAAN YOLCU's Weekly Personal Effort Journal at 352
 <details>
 Task                                | Issue Link                                | Duration |
@@ -68,10 +75,4 @@ Task                                | Issue Link                                
 
 <details>
 
-## KAAN YOLCU's Weekly Personal Effort Journal at 451
-### Week 1: Sep 24
-
-| Task                                | Issue Link                                | Duration |
-|-------------------------------------|-------------------------------------------|----------|
-| Attended the first meeting.        |                        |   120 mins       |
 

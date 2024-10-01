@@ -24,12 +24,14 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 |-------------------------------------|-------------------------------------------|----------|
 | Attended the first meeting.        |                        |   120 mins       |
 | Created my and Yağız Güldal's personal Wiki & effort pages.              | [#261](https://github.com/bounswe/bounswe2024group6/issues/261)                        |    40 mins      |
-| Created an empty wiki page for Ali Tarık Şahin.              |      [#261](https://github.com/bounswe/bounswe2024group6/issues/261)                    |    20 mins      |
+| Created an empty wiki page for Ali Tarık Şahin.              |      [#261](https://github.com/bounswe/bounswe2024group6/issues/261)                    |    10 mins      |
+| Requirements page is created and some parts are appended to the functional requirements. | [#269](https://github.com/bounswe/bounswe2024group6/issues/269) | 180 mins |
+| Created a Glossary part for requirements | [#268](https://github.com/bounswe/bounswe2024group6/issues/268) | 120 mins |
 
 ### Week 2: Oct 2
 
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
-| Participated to the discussions regarding to mobile and semantic search.        |                        |   60 mins       |
+| Participated in the discussions regarding to mobile and semantic search.        |                        |   60 mins       |
 | Took the notes about meeting and created the lab report.       | [#274](https://github.com/bounswe/bounswe2024group6/issues/274)  |   120 mins     |
 

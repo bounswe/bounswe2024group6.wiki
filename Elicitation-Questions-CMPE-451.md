@@ -32,13 +32,29 @@
 
 **9.** Should forum posts be structured in categories (e.g., language learning, grammar, vocabulary), and how will these categories be managed?
 
-> Answer: These can be implemented with tags.
+> Answer: These can be implemented with fixed tags.
 
 **10.** How are user levels (beginner, intermediate, advanced) determined? 
 
 > Answer: Users identify themselves.
 
-
 **11.** Are registered users allowed to delete or edit their own quizzes and forum posts after submission, or should this require admin approval?
 
 > Answer: They can delete forum posts but not quizzes.
+
+**12.** In which stage Lexvo suggestions will be used?
+
+> Answer: Quiz creation process. 
+
+**13.** Which content can guest user interact?
+
+> Answer: Guests should be able to view the posts but not the quizzes. They can only see the header of the quizzes.
+
+**14.** What will be the content of the forum posts? 
+
+> Answer: Related to language, questions etc.
+
+**15.** Will there be a link between quizzes and forum?
+
+> Answer: Not a must, but it can be done.
+

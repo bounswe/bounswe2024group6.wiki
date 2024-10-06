@@ -22,6 +22,7 @@
 * [Weekly Meeting 1](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Weekly-Meeting-1)
 * [Lab Meeting 2](https://github.com/bounswe/bounswe2024group6/wiki/Lab-Meeting-2)
 * [Weekly Meeting 2](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Weekly-Meeting-2)
+* [Frontend Meeting 1](./Frontend-Meeting-1)
 ## 💻 451 Project
 * [Requirements(Draft)](https://github.com/bounswe/bounswe2024group6/wiki/Requirements-%E2%80%90-CmpE451)
 * [Elicitation Questions](https://github.com/bounswe/bounswe2024group6/wiki/Elicitation-Questions-CMPE-451)

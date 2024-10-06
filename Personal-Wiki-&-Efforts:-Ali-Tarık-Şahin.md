@@ -20,5 +20,5 @@ Hi 👋 I am Ali Tarik Şahin, a senior Computer Engineering Student studying @ 
 
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
-| Research W3C Standards       |                        |     [issue270](https://github.com/bounswe/bounswe2024group6/issues/270)  | 3 hours
+| Research W3C Standards       |  [issue270](https://github.com/bounswe/bounswe2024group6/issues/270)                      |  3 hours     | 
 

@@ -16,11 +16,12 @@
 * [Yağız Güldal](./Personal-Wiki-&-Efforts:-Yağız-Güldal)
 ## Lab Reports 
 * [Lab Report 1](https://github.com/bounswe/bounswe2024group6/wiki/Lab-Report-1)
-* [Lab Report 2](https://github.com/bounswe/bounswe2024group6/wiki/Lab-Report-2/40fe6362907712d8643493164499670436443e3e)
+* [Lab Report 2](https://github.com/bounswe/bounswe2024group6/wiki/Lab-Report-2)
 ## 📅 451 Meetings
 * [Lab Meeting 1](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Lab-1-Meeting)
 * [Weekly Meeting 1](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Weekly-Meeting-1)
-
+* [Lab Meeting 2](https://github.com/bounswe/bounswe2024group6/wiki/Lab-Meeting-2)
+* [Weekly Meeting 2](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Weekly-Meeting-2)
 ## 💻 451 Project
 * [Requirements(Draft)](https://github.com/bounswe/bounswe2024group6/wiki/Requirements-%E2%80%90-CmpE451)
 * [Elicitation Questions](https://github.com/bounswe/bounswe2024group6/wiki/Elicitation-Questions-CMPE-451)

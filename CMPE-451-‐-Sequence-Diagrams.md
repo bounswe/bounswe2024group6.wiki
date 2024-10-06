@@ -6,13 +6,13 @@
 
 ## Logout
 
-# Feed
+# Feed (Tentative)
 
 ## View Feed
 
-## Browse
-
 # Post (Forum)
+
+## Search Post
 
 ## Create Post
 
@@ -24,20 +24,32 @@
 
 ## Report
 
+## Add tags to a post 
+
+## Remove tags from a post 
+
 # Quizzes
 
 ## Create Quiz
 
 ## Solve Quiz
 
-## Add a quiz to the favourites
+## Delete Quiz (Only Admin)
 
-## Remove a quiz from the favourites
+## Add a Quiz to the Favourites
+
+## Remove a Quiz from the Favourites
 
 ## Search Quizzes
+
+## Add a Difficulty Level Tag to a Quiz 
 
 # Profile
 
 ## View Profile
 
 ## Update Profile
+
+## Follow Other Users
+
+## Unfollow Other Users

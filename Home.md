@@ -28,7 +28,7 @@ We are currently organizing our wiki page and getting prepared for our upcoming 
 * [Lab Meeting 1](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Lab-1-Meeting)
 * [Weekly Meeting 1](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Weekly-Meeting-1)
 * [Lab Meeting 2](https://github.com/bounswe/bounswe2024group6/wiki/Lab-Meeting-2)
-
+* [Weekly Meeting 2](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Weekly-Meeting-2)
 ## 🔬 Research
 * [Linked Data, Lexvo and WordNet](https://github.com/bounswe/bounswe2024group6/wiki/Brief-Research-on-Linked-Data,-Lexvo-and-WordNet)
 * [W3C Standards](https://github.com/bounswe/bounswe2024group6/wiki/W3C-Standards)

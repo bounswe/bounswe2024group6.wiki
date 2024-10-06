@@ -6,7 +6,7 @@
 
 ## Logout
 
-# Feed (Tentative)
+# Feed
 
 ## View Feed
 

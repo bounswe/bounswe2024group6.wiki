@@ -4,6 +4,10 @@
 * Guest: A user who can only view content in read-only mode without creating an account or interacting with features like quizzes or forums.
 * Registered User: A person who creates an account, whether or not they actively interact with quizzes, forums, or other features of the platform.
 * Admin: A super registered user with special permissions to manage and oversee forums, quizzes, and users when needed. They have more control than regular users.
+
+* Username: Used for login purposes.
+* Nickname: Publicly visible name; used in forums, comments, etc.
+
 * Login: Users can access the application or website by entering their username and password.
 * Authentication: The steps of establishing identity and verifying permission to access the platform.
 * User Level: A classification that indicates a user's proficiency level in a language, helping to tailor learning experiences to their skills (e.g., beginner, intermediate, advanced).
@@ -20,6 +24,7 @@
 * Quiz Difficulty Tag: A label used to indicate the level of challenge of a quiz, helping users choose quizzes that match their skill level (e.g., #easy, #medium, #hard).
 
 
+
 ## 1. Functional Requirements 
 -----------------------------------------------------------
 ### 1.1 User Requirements
@@ -34,7 +39,7 @@
 * Users shall be able to log in to the application or website by inputting their username and password.
 * Users shall be able to reset their password using their e-mail as a recovery option or current password.
 * Registered user shall safely logout from the application or website. 
-* Users should be able to register or login to the web or application using other login\registration options which requires services like Google Sign-In.
+* Users shall be able to register or log in using third-party authentication services such as Google Sign-In, Facebook Login, or Apple Sign-In.
 
 </details>
 
@@ -106,6 +111,7 @@
 * Quizzes and words should be able to be searched using keywords or specific queries.
 * Results should be sorted based on relevance.
 * Relevant words and quizzes shall be displayed when searching for a word.
+* Advanced search filters for difficulty level, user level etc.
 </details>
 
 <details>
@@ -126,7 +132,7 @@
 * Question should be the smallest unit in Quiz part.
 * Posts should be posted about words.
 * There should be comments section for posts.
-* There should be rating part at the end of the quiz.
+* There should be rating part at the end of the quiz, users can give among 1 to 5 stars.
 * Posts should have the functionality to be liked and disliked.
 </details>
 

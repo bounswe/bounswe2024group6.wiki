@@ -39,7 +39,6 @@
 * Users shall be able to log in to the application or website by inputting their username and password.
 * Users shall be able to reset their password using their e-mail as a recovery option or current password.
 * Registered user shall safely logout from the application or website. 
-* Users shall be able to register or log in using third-party authentication services such as Google Sign-In, Facebook Login, or Apple Sign-In.
 
 </details>
 

@@ -2,7 +2,7 @@
 
 | 📅 Date | 🕐 Time | ⏲️ Duration | 📍 Context | 👤 Host |
 |---|---|---|---|---|
-| Sunday, October 6th, 2024  | 13:00 | 30 mins | Discord | Ahmet Oguz Engin |
+| Sunday, October 6th, 2024  | 13:00 | 30 mins | Discord | Ahmet Oğuz Engin |
 
 ## 👤 Attendees
 | ❔ | 👤 Member             |

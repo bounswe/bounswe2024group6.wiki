@@ -34,4 +34,9 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 |-------------------------------------|-------------------------------------------|----------|
 | Participated in the discussions regarding to semantic search and mobile. |                        |   60 mins       |
 | Took the notes about meeting and created the lab report.       | [#274](https://github.com/bounswe/bounswe2024group6/issues/274)  |   120 mins     |
+| Took the notes about weekly meeting and made the issue assignment.       | [#280](https://github.com/bounswe/bounswe2024group6/issues/280)  |   120 mins     |
+| Created a list for sequence diagrams       | [#281](https://github.com/bounswe/bounswe2024group6/issues/281)  |   80 mins     |
+| Created three sequence diagrams       | [#281](https://github.com/bounswe/bounswe2024group6/issues/281)  |   150 mins     |
+| Reviewed use case diagram voluntarily       | [#279](https://github.com/bounswe/bounswe2024group6/issues/279)  |   60 mins     |
+
 

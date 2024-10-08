@@ -26,7 +26,7 @@
 * [Frontend Meeting 1](./Frontend-Meeting-1)
 * [Lab Meeting 3](https://github.com/bounswe/bounswe2024group6/wiki/Lab-Meeting-3)
 ## 💻 451 Project
-* [Requirements(Draft)](https://github.com/bounswe/bounswe2024group6/wiki/Requirements-%E2%80%90-CmpE451)
+* [Requirements](https://github.com/bounswe/bounswe2024group6/wiki/Requirements-%E2%80%90-451)
 * [Elicitation Questions](https://github.com/bounswe/bounswe2024group6/wiki/Elicitation-Questions-CMPE-451)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2024group6/wiki/Use-case-diagram-%E2%80%90-451)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-%E2%80%90-Sequence-Diagrams)

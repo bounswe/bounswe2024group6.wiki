@@ -4,20 +4,20 @@
 ```mermaid
 sequenceDiagram
   actor User
-  participant Registration Service
+  participant RegistrationService
   participant Database
   User->>AccountServer: createAccount(username, email, password, user_level)
   activate AccountServer
   activate Database
   alt success
-    Registration Service->>Database: Credentials
-    Database-->>Registration Service: Success
-    Registration Service-->>User: Success
+    RegistrationService->>Database: Credentials
+    Database-->>RegistrationService: Success
+    RegistrationService-->>User: Success
   else username/email exists
-    Database-->>Registration Service: Failure
+    Database-->>RegistrationService: Failure
     deactivate Database
     AccountServer-->>User: Failure
-    deactivate Registration Service
+    deactivate RegistrationService
   end
 ```
 ## Login

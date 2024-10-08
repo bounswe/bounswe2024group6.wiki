@@ -41,7 +41,10 @@
 ## 🚀 Action Items:
 | 🚀 Action             | 👤 Assigned to              | ❗️ Deadline              | Issue              |
 |--------------------|------------------------|------------------------|------------------------|
-| Create Class Diagram |  Aras Tasci, Oktay Ozel      | 12/10/2024 | [#283](https://github.com/bounswe/bounswe2024group6/issues/283) |
-| Frontend Mockups |  Oguz, Elif Nur, Yunus      | 10/10/2024 | [#282](https://github.com/bounswe/bounswe2024group6/issues/282) |
-| Create Project Plan |  Aras, Kaan      | 10/10/2024 | [#285](https://github.com/bounswe/bounswe2024group6/issues/285)|
-| Update Requirements and Use Case Diagram |  Yagiz, Halil      | 10/10/2024 | [#286](https://github.com/bounswe/bounswe2024group6/issues/286) |
+| Create Class Diagrams |  Aras Taşçı, Oktay Özel      | 12/10/2024 | [#283](https://github.com/bounswe/bounswe2024group6/issues/283) |
+| Frontend Mockups |  Ali Tarık Şahin, Elif Nur Deniz, Yunus Emre Özdemir    | 10/10/2024 | [#282](https://github.com/bounswe/bounswe2024group6/issues/282) |
+| Create Project Plan |  Aras Taşçı, Kaan Yolcu  | 10/10/2024 | [#285](https://github.com/bounswe/bounswe2024group6/issues/285)|
+| Update Requirements|  Yağız Güldal, Ahmet Oğuz Engin | 10/10/2024 | [#289](https://github.com/bounswe/bounswe2024group6/issues/289) |
+| Write User Scenarios Mock-ups |  Yağız Güldal, Ahmet Oğuz Engin | 10/10/2024 | [#288](https://github.com/bounswe/bounswe2024group6/issues/288) |
+| Creating Mobile Mockups |  Yağız Güldal, Ahmet Oğuz Engin | 10/10/2024 | [#290](https://github.com/bounswe/bounswe2024group6/issues/290) |
+| Update Use Case Diagram | Yağız Güldal, Halil Özkan | 10/10/2024 | [#286](https://github.com/bounswe/bounswe2024group6/issues/286) |

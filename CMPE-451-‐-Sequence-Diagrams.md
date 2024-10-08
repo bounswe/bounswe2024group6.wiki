@@ -8,8 +8,8 @@ sequenceDiagram
   participant Database
   User->> RegistrationService: createAccount(username, email, password, user_level)
   activate RegistrationService
-  activate Database
   RegistrationService->>Database: Credentials
+  activate Database
   alt success
     Database-->>RegistrationService: Success
     RegistrationService-->>User: Success

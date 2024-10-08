@@ -58,7 +58,7 @@ In this section, write a brief description of the objectives for this lab, inclu
 ## 🎖 Challenges
 
 We have faced a challenge of Anil transferring to another group which caused a great panic among us since he is very proficient in mobile development.
-Other than that we had some heated debates about the use case diagrams.
+Other than that we had some heated debates about the use case diagrams. We got feedbacks from Suzan Hoca
 
 
 

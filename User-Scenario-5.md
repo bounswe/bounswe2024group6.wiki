@@ -14,3 +14,10 @@ Eleanor is an elderly former author with a deep interest in language. As a seaso
 3. She notices something particular that sparks her interest while creating a quiz, and goes to the forum to create a thread about it.
 4. She explains the concept in her forum post and creates the thread.
 
+# Mock-up Illustrations
+
+![WhatsApp Image 2024-10-08 at 18 58 22](https://github.com/user-attachments/assets/6b77c372-5753-4aee-b59c-bd9b6762ebaa)
+
+# Related Requirements
+
+TODO

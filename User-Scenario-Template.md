@@ -4,12 +4,12 @@ Explain the background of the user here including any relevant past experience u
 # Goals
 List the goals the user has when using the app. The list should include all possible use cases relevant to the user.
 
-# Scenarios
-List here the scenarios the user may go through while using the app. Make sure to populate this list with plenty of items to cover as many cases as possible, taking into consideration the background and goals of the user.
+# Example Scenario
+Generate an example scenario that the user may go through in order to meet one or more of his/her goals. List all the steps that the user would go through.
 
 # Mock-up Illustrations
 
-Include in here mock-up illustrations for the aforementioned scenarios.
+Include in here mock-up illustrations for the aforementioned scenario.
 
 # Related Requirements
 

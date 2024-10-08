@@ -48,7 +48,26 @@ sequenceDiagram
 ```
 
 ## Logout
-
+```mermaid
+sequenceDiagram
+  actor User
+  participant AuthService
+  participant Database
+  User->>AuthService: logout(JWT)
+  activate AuthService
+  
+  alt JWT is valid
+    AuthService->>Database: Invalidate JWT
+    activate Database
+    Database-->>AuthService: <200, JWT invalidated>
+    deactivate Database
+    AuthService-->>User: <200, "Logged out">
+  else JWT is invalid/expired
+    AuthService-->>User: <401, "Unauthorized">
+  end
+  
+  deactivate AuthService
+```
 # Feed
 
 ## View Feed

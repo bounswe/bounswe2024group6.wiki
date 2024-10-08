@@ -33,7 +33,6 @@ sequenceDiagram
   
   alt success
     Database-->>AuthService: <200, userData>
-    deactivate Database
     AuthService->>TokenService: Generate JWT (userData)
     activate TokenService
     TokenService-->>AuthService: JWT

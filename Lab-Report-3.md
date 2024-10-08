@@ -50,7 +50,7 @@ In this section, write a brief description of the objectives for this lab, inclu
 [First Draft](https://github.com/bounswe/bounswe2024group6/wiki/Front%E2%80%90End-Mockups-First-Drafts)
 
 **Deliverable 2:**
-[Use Case Diagram Issue](https://github.com/bounswe/bounswe2024group6/issues)
+[Use Case Diagram Issue](https://github.com/bounswe/bounswe2024group6/issues/279)
 
 # Latest version by 8 Oct
 ![image](https://github.com/user-attachments/assets/8f9293a0-a9a7-494e-9546-da5804f2e2d3)

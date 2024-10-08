@@ -21,6 +21,32 @@ sequenceDiagram
   end
 ```
 ## Login
+```mermaid
+sequenceDiagram
+  actor User
+  participant AuthService
+  participant Database
+  User->>AuthService: login(username, password)
+  activate AuthService
+  AuthService->>Database: Verify Credentials
+  activate Database
+  
+  alt success
+    Database-->>AuthService: <200, userData>
+    deactivate Database
+    AuthService->>TokenService: Generate JWT (userData)
+    activate TokenService
+    TokenService-->>AuthService: JWT
+    deactivate TokenService
+    AuthService-->>User: <200, JWT>
+  else failure
+    Database-->>AuthService: no match
+    deactivate Database
+    AuthService-->>User: <401, "Unauthorized">
+  end
+  
+  deactivate AuthService
+```
 
 ## Logout
 

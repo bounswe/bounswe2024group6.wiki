@@ -9,7 +9,7 @@ Linda is an experienced English teacher with a master’s degree in English Lite
 5. Assist and guide users by answering questions or clarifying language-related issues.
 
 # Example Scenario
-1. Linda browses the quiz feed for any new threads that may need reviewing.
+1. Linda browses the forum feed for any new threads that may need reviewing.
 2. She finds a thread with a misleading tag and goes into the thread to remove it.
 3. She edits the tags for the thread.
 4. She starts browsing the posts and finds a racist post.
@@ -22,4 +22,7 @@ Linda is an experienced English teacher with a master’s degree in English Lite
 
 # Related Requirements
 
-TODO
+* 1.3.2.2 - Logged-in users shall have their feeds customized.
+* 1.1.3.2 - Admins shall be able to ban users.
+* 1.3.3.3 - Admins shall be able to delete any post.
+* 1.3.1.2 - Guests(and therefore admins) shall be able to view the posts under a forum thread.

@@ -15,3 +15,11 @@ Linda is an experienced English teacher with a master’s degree in English Lite
 4. She starts browsing the posts and finds a racist post.
 5. She goes to the profile of the user who posted it and bans the user.
 6. She navigates back to the forum thread and deletes the racist post.
+
+# Mock-up Illustrations
+
+![WhatsApp Image 2024-10-08 at 18 33 12](https://github.com/user-attachments/assets/8ba72db7-ea6c-4793-b243-14d627766909)
+
+# Related Requirements
+
+TODO

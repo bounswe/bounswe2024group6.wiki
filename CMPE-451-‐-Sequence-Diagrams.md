@@ -9,8 +9,8 @@ sequenceDiagram
   User->> RegistrationService: createAccount(username, email, password, user_level)
   activate RegistrationService
   activate Database
+  RegistrationService->>Database: Credentials
   alt success
-    RegistrationService->>Database: Credentials
     Database-->>RegistrationService: Success
     RegistrationService-->>User: Success
   else username/email exists

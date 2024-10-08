@@ -12,3 +12,11 @@ Abraham is an intermediate-level English language learner who learned about the 
 1. Abraham uses the user search functionality in the profile to search for his friend's username.
 2. He navigates to his friend's profile and presses the follow button.
 3. He navigates back to his forum feed and now sees the forum threads created by his friend.
+
+# Mock-up Illustrations
+
+![WhatsApp Image 2024-10-08 at 18 48 58](https://github.com/user-attachments/assets/5a7a74f5-8002-4182-b208-c28368af8142)
+
+# Related Requirements
+
+TODO

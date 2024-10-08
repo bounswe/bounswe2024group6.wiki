@@ -14,3 +14,11 @@ Mary is an intermediate-level English language learner who has experience using 
 3. Mary solves the quiz, going through the questions one by one.
 4. Mary views the quiz results and decides to bookmark it since she liked the quiz.
 5. Mary goes to the bookmarked quizzes section in her profile page and sees the quiz as successfully bookmarked.
+
+# Mock-up Illustrations
+
+![WhatsApp Image 2024-10-08 at 18 12 52](https://github.com/user-attachments/assets/5572feef-b598-4fcb-9f32-d33b8d52a0c6)
+
+# Related Requirements
+
+TODO

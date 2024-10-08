@@ -1,7 +1,25 @@
 # Auth
 
 ## Create Account
-
+```mermaid
+sequenceDiagram
+  actor User
+  participant Registration Service
+  participant Database
+  User->>AccountServer: createAccount(username, email, password, user_level)
+  activate AccountServer
+  activate Database
+  alt success
+    Registration Service->>Database: Credentials
+    Database-->>Registration Service: Success
+    Registration Service-->>User: Success
+  else username/email exists
+    Database-->>Registration Service: Failure
+    deactivate Database
+    AccountServer-->>User: Failure
+    deactivate Registration Service
+  end
+```
 ## Login
 
 ## Logout

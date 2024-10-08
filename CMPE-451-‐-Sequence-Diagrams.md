@@ -72,7 +72,21 @@ sequenceDiagram
 
 ## View Feed
 
-# Post (Forum)
+# Thread (Forum)
+
+## Search Thread
+
+## Create Thread
+
+## Delete Thread
+
+## Add Tags To Thread
+
+## Remove Tags To Thread
+
+## Upvote/Downvote Thread
+
+# Post
 
 ## Search Post
 
@@ -80,15 +94,10 @@ sequenceDiagram
 
 ## Delete Post
 
-## Comment
+## Upvote/Downvote Post
 
-## Bookmark
+## Bookmark Post
 
-## Report
-
-## Add tags to a post 
-
-## Remove tags from a post 
 
 # Quizzes
 

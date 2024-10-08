@@ -39,4 +39,11 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 | Created three sequence diagrams       | [#281](https://github.com/bounswe/bounswe2024group6/issues/281)  |   150 mins     |
 | Reviewed use case diagram voluntarily       | [#279](https://github.com/bounswe/bounswe2024group6/issues/279)  |   60 mins     |
 
+### Week 3: Oct 8
+
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Created scenario mockups | [#288](https://github.com/bounswe/bounswe2024group6/issues/288) | 180 mins |
+
+
 

@@ -57,9 +57,9 @@ sequenceDiagram
   activate AuthService
   
   alt JWT is valid
-    AuthService->>Database: Invalidate JWT
+    AuthService->>Database: Invalidate Token
     activate Database
-    Database-->>AuthService: <200, JWT invalidated>
+    Database-->>AuthService: <200, Token invalidated>
     deactivate Database
     AuthService-->>User: <200, "Logged out">
   else JWT is invalid/expired

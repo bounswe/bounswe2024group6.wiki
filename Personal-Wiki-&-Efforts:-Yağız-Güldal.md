@@ -27,5 +27,15 @@ Hi 👋 I am Yağız Güldal, a senior year Computer Engineering Student studyin
 | Meeting Notes            |                        |    60 mins      |
 | Created a lab report template | [Issue #266](https://github.com/bounswe/bounswe2024group6/issues/266) | 60 mins |
 | Complete a brief research related to linked data and lexvo | [Issue #267](https://github.com/bounswe/bounswe2024group6/issues/267)| 3 hours | 
+
+### Week 2: Oct 1
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
 | Weekly Meeting Notes & Issue Creation | [Issue #273](https://github.com/bounswe/bounswe2024group6/issues/273) | 90 mins |
 | Creating the Use Case Diagram | [Issue #279](https://github.com/bounswe/bounswe2024group6/issues/279) | 90 mins | 
+
+### Week 3: Oct 8
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Creating the scenario mock-ups | [Issue #288](https://github.com/bounswe/bounswe2024group6/issues/288) | 180 mins |
+| Updating the requirements | [Issue #289](https://github.com/bounswe/bounswe2024group6/issues/289) | 60 mins | 

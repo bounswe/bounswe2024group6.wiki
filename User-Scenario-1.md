@@ -16,7 +16,8 @@ Bobby is a new user who recently discovered the app. He has very little experien
 5. Bobby fills in the fields requested to sign up to the system and creates his account.
 6. Bobby navigates back to the forum post that he enjoyed and successfully bookmarks the post.
 # Mock-up Illustrations
- TODO
+
+![WhatsApp Image 2024-10-08 at 17 49 13](https://github.com/user-attachments/assets/f68061d5-49c8-492d-9843-61eaa3b47dda)
 
 # Related Requirements
 

@@ -31,6 +31,8 @@
 * [Use Case Diagram](https://github.com/bounswe/bounswe2024group6/wiki/Use-case-diagram-%E2%80%90-451)
 * [Mockups (Draft)](./Front‐End-Mockups-First-Drafts)
 * [User Scenario 1](./User-Scenario-1)
+* [User Scenario 2](./User-Scenario-2)
+* [User Scenario 3](./User-Scenario-3)
 
 ## 🔬 451 Research
 * [Linked Data, Lexvo and WordNet](https://github.com/bounswe/bounswe2024group6/wiki/Brief-Research-on-Linked-Data,-Lexvo-and-WordNet)

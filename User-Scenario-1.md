@@ -21,8 +21,8 @@ Bobby is a new user who recently discovered the app. He has very little experien
 
 # Related Requirements
 
-1.1.1.1 - Guests shall be able to sign up.
-1.3.1.1 - Guests shall be able to view the forum feed.
-1.3.1.2 - Guests shall be able to view the posts under a forum thread.
-1.3.2.6 - Logged-in users shall be able to bookmark posts in the forum.
+* 1.1.1.1 - Guests shall be able to sign up.
+* 1.3.1.1 - Guests shall be able to view the forum feed.
+* 1.3.1.2 - Guests shall be able to view the posts under a forum thread.
+* 1.3.2.6 - Logged-in users shall be able to bookmark posts in the forum.
 

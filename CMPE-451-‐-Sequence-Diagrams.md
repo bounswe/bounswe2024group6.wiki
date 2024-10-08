@@ -6,8 +6,8 @@ sequenceDiagram
   actor User
   participant RegistrationService
   participant Database
-  User->>AccountServer: createAccount(username, email, password, user_level)
-  activate AccountServer
+  User->> RegistrationService: createAccount(username, email, password, user_level)
+  activate RegistrationService
   activate Database
   alt success
     RegistrationService->>Database: Credentials
@@ -16,7 +16,7 @@ sequenceDiagram
   else username/email exists
     Database-->>RegistrationService: Failure
     deactivate Database
-    AccountServer-->>User: Failure
+    RegistrationService-->>User: Failure
     deactivate RegistrationService
   end
 ```

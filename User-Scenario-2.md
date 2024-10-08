@@ -21,4 +21,8 @@ Mary is an intermediate-level English language learner who has experience using 
 
 # Related Requirements
 
-TODO
+* 1.1.1.4 - Guest shall be able to log in.
+* 1.3.2.2 - Logged-in users shall have their feeds customized.
+* 1.2.2.5 - Logged-in Users shall be able to take a quiz.
+* 1.2.2.7 - Logged-in Users shall be able to bookmark a quiz.
+* 1.1.2.5 - Logged-in Users shall be able to view their bookmarked quizzes while viewing their profile.

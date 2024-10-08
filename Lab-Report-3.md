@@ -35,7 +35,7 @@ In this section, write a brief description of the objectives for this lab, inclu
 * Feed algorithm has been discussed. Followed Ones, Most Liked Ones, Then Random
 * Scenario mock-ups has been discussed.
 * Upvote functionality has been discussed.
-* Quiz harness functionality has been discussed.
+* Quiz difficulty functionality has been discussed.
 * Admin's cababilities has been discussed.
 * Forget password has been asked and discussed.
 * Email verification related questions has been elicitated.
@@ -44,13 +44,24 @@ In this section, write a brief description of the objectives for this lab, inclu
 
 ## 📦 Deliverables
 
-
 **Deliverable 1:** 
-[Front End Mockup Issue](https://github.com/bounswe/bounswe2024group6/issues/282)
-[First Draft](https://github.com/bounswe/bounswe2024group6/wiki/Front%E2%80%90End-Mockups-First-Drafts)
+[Use Case Diagram 1](https://github.com/bounswe/bounswe2024group6/wiki/User-Scenario-1)
+[Use Case Diagram 2](https://github.com/bounswe/bounswe2024group6/wiki/User-Scenario-2)
+[Use Case Diagram 3](https://github.com/bounswe/bounswe2024group6/wiki/User-Scenario-3)
+[Use Case Diagram 4](https://github.com/bounswe/bounswe2024group6/wiki/User-Scenario-4)
+[Use Case Diagram 5](https://github.com/bounswe/bounswe2024group6/wiki/User-Scenario-5)
 
-**Deliverable 2:**
-[Use Case Diagram Issue](https://github.com/bounswe/bounswe2024group6/issues/279)
+**Deliverable 2:** 
+[Requirements](https://github.com/bounswe/bounswe2024group6/wiki/Requirements-%E2%80%90-451)
+
+**Deliverable 3: Creating Issues for the 1st Customer Presentation** 
+* [Issue #290](https://github.com/bounswe/bounswe2024group6/issues/290)
+* [Issue #285](https://github.com/bounswe/bounswe2024group6/issues/285)
+* [Issue #286](https://github.com/bounswe/bounswe2024group6/issues/286)
+* [Issue #284](https://github.com/bounswe/bounswe2024group6/issues/284)
+* [Issue #283](https://github.com/bounswe/bounswe2024group6/issues/283)
+* [Issue #282](https://github.com/bounswe/bounswe2024group6/issues/282)
+* [Issue #281](https://github.com/bounswe/bounswe2024group6/issues/281)
 
 # Latest version by 8 Oct
 ![image](https://github.com/user-attachments/assets/8f9293a0-a9a7-494e-9546-da5804f2e2d3)

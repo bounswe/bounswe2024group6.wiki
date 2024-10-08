@@ -45,11 +45,11 @@ In this section, write a brief description of the objectives for this lab, inclu
 ## 📦 Deliverables
 
 **Deliverable 1:** 
-* [Use Case Diagram 1](https://github.com/bounswe/bounswe2024group6/wiki/User-Scenario-1)
-* [Use Case Diagram 2](https://github.com/bounswe/bounswe2024group6/wiki/User-Scenario-2)
-* [Use Case Diagram 3](https://github.com/bounswe/bounswe2024group6/wiki/User-Scenario-3)
-* [Use Case Diagram 4](https://github.com/bounswe/bounswe2024group6/wiki/User-Scenario-4)
-* [Use Case Diagram 5](https://github.com/bounswe/bounswe2024group6/wiki/User-Scenario-5)
+* [User Scenario 1](https://github.com/bounswe/bounswe2024group6/wiki/User-Scenario-1)
+* [User Scenario 2](https://github.com/bounswe/bounswe2024group6/wiki/User-Scenario-2)
+* [User Scenario 3](https://github.com/bounswe/bounswe2024group6/wiki/User-Scenario-3)
+* [User Scenario 4](https://github.com/bounswe/bounswe2024group6/wiki/User-Scenario-4)
+* [User Scenario 5](https://github.com/bounswe/bounswe2024group6/wiki/User-Scenario-5)
 
 **Deliverable 2:** 
 [Requirements](https://github.com/bounswe/bounswe2024group6/wiki/Requirements-%E2%80%90-451)

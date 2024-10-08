@@ -8,27 +8,10 @@ Linda is an experienced English teacher with a master’s degree in English Lite
 4. Ban users who violate guidelines to protect the community.
 5. Assist and guide users by answering questions or clarifying language-related issues.
 
-# Scenarios
-1. **Reviewing New Forum Posts**  
-   Linda browses recent posts in the forum, ensuring that content aligns with the community guidelines and that posts are appropriate for all users.
-
-2. **Deleting Inappropriate Content**  
-   After spotting a post or thread that violates community standards, Linda uses her admin privileges to delete it, keeping the forum safe and respectful.
-
-3. **Banning Users for Violations**  
-   Linda encounters a user repeatedly violating guidelines, such as by posting offensive content or spamming. She uses her admin rights to ban this user.
-
-4. **Answering Language-Related Questions**  
-   Linda responds to user questions in the forum, leveraging her expertise to clarify language concepts or suggest resources, thereby contributing to the learning community.
-
-5. **Issuing Warnings to Users**  
-   When Linda notices minor guideline breaches, she sends warnings to users, reminding them of community standards without needing to ban them.
-
-6. **Moderating Discussions on Sensitive Topics**  
-   If a forum thread covers a sensitive topic, Linda monitors the conversation closely, ensuring that users engage respectfully and stay on-topic.
-
-9. **Blocking or Hiding Spammers’ Posts**  
-   Linda identifies a user posting spam across multiple threads. She quickly hides or blocks these posts to prevent distraction for other users.
-
-9. **Encouraging Positive Interactions**  
-    Linda creates or comments on posts that encourage constructive discussions, reinforcing positive behavior within the community.
+# Example Scenario
+1. Linda browses the quiz feed for any new threads that may need reviewing.
+2. She finds a thread with a misleading tag and goes into the thread to remove it.
+3. She edits the tags for the thread.
+4. She starts browsing the posts and finds a racist post.
+5. She goes to the profile of the user who posted it and bans the user.
+6. She navigates back to the forum thread and deletes the racist post.

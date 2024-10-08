@@ -20,4 +20,6 @@ Eleanor is an elderly former author with a deep interest in language. As a seaso
 
 # Related Requirements
 
-TODO
+* 1.2.2.2 - Logged-in Users shall be able to create a quiz.
+* 1.2.2.3 - Logged-in Users shall be able to add questions to a quiz with the help of Lexvo while creating a quiz.
+* 1.3.2.3 - Logged-in users shall be able to create new threads in the forum.

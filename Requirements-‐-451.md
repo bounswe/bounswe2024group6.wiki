@@ -31,6 +31,7 @@
 <details>
 <summary>1.1.1 Guest Requirements</summary> 
 <br>
+
 * 1.1.1.1 Guests shall be able to sign up.
 * 1.1.1.2 Guests may need to verify their email when they sign up.
 * 1.1.1.3 Guest may be able to reset their passwords through the 'Forget Password' functionality.
@@ -40,6 +41,7 @@
 <details>
 <summary>1.1.2 Logged-in User Requirements</summary> 
 <br>
+
 * 1.1.2.1 Logged-in Users shall be able to log out.
 * 1.1.2.2 Logged-in Users shall be able to view their profile.
 * 1.1.2.3 Logged-in Users shall be able to change their password.
@@ -63,6 +65,7 @@
 <details>
 <summary>1.1.3 Admin Requirements</summary> 
 <br>
+
 * 1.1.3.1 Admins shall be able to do everything that a user can.
 * 1.1.3.2 Admins shall be able to ban users.
 
@@ -73,6 +76,7 @@
 <details>
 <summary>1.2.1 Guest Requirements</summary> 
 <br>
+
 * 1.2.1.1 Guests shall be able to view the quiz feed.
 * 1.2.1.2 Guests shall be able to see quiz statistics and details.
 * 1.2.1.3 Guests shall be able to search for quizzes.
@@ -81,6 +85,7 @@
 <details>
 <summary>1.2.2 Logged-in User Requirements</summary> 
 <br>
+
 * 1.2.2.1 Logged-in Users shall be able to do everything that guests can.
 * 1.2.2.2 Logged-in Users shall be able to create a quiz.
 * 1.2.2.3 Logged-in Users shall be able to add questions to a quiz with the help of Lexvo while creating a quiz.
@@ -95,6 +100,7 @@
 <details>
 <summary>1.2.3 Admin Requirements</summary> 
 <br>
+
 * 1.2.3.1 Admins shall be able to do everything that a logged-in user can.
 * 1.2.3.2 Admins shall be able to delete a quiz.
 * 1.2.3.3 Admins shall be able to change the tags of a quiz.
@@ -106,6 +112,7 @@
 <details>
 <summary>1.3.1 Guest Requirements</summary> 
 <br>
+
 * 1.3.1.1 Guests shall be able to view the forum feed.
 * 1.3.1.2 Guests shall be able to view the posts under a forum thread.
 * 1.3.1.3 Guests shall be able to search for forum threads.
@@ -114,6 +121,7 @@
 <details>
 <summary>1.3.2 Logged-in User Requirements</summary> 
 <br>
+
 * 1.3.2.1 Logged-in users shall be able to do everything that a guest can.
 * 1.3.2.2 Logged-in users shall have their feeds customized.
 * 1.3.2.3 Logged-in users shall be able to create new threads in the forum.
@@ -127,6 +135,7 @@
 <details>
 <summary>1.3.3 Admin Requirements</summary> 
 <br>
+
 * 1.3.3.1 Admins shall be able to do everything that a logged-in user can.
 * 1.3.3.2 Admins shall be able to delete any thread. 
 * 1.3.3.3 Admins shall be able to delete any post.

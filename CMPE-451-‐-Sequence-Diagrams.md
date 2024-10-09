@@ -113,7 +113,47 @@ sequenceDiagram
 
 ## Create Post
 
+```mermaid
+sequenceDiagram
+  actor User
+  participant PostService
+  participant Database
+  User->> PostService: createPost(title, content, userId)
+  activate PostService
+  PostService->>Database: StorePost(title, content, userId)
+  activate Database
+  alt success
+    Database-->>PostService: Success(postId)
+    PostService-->>User: PostCreatedSuccess(postId)
+  else failure (e.g., database error)
+    Database-->>PostService: Failure
+    deactivate Database
+    PostService-->>User: PostCreationFailure
+    deactivate PostService
+  end
+
+
+```
 ## Delete Post
+```mermaid
+sequenceDiagram
+  actor User
+  participant PostService
+  participant Database
+  User->> PostService: deletePost(postId, userId)
+  activate PostService
+  PostService->>Database: MarkAsDeleted(postId, userId)
+  activate Database
+  alt success
+    Database-->>PostService: Success
+    PostService-->>User: PostDeletedSuccess
+  else failure (e.g., post not found or unauthorized)
+    Database-->>PostService: Failure
+    deactivate Database
+    PostService-->>User: PostDeletionFailure
+    deactivate PostService
+  end
+```
 
 ## Upvote/Downvote Post
 

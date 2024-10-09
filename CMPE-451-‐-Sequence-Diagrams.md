@@ -77,7 +77,24 @@ sequenceDiagram
 ## Search Thread
 
 ## Create Thread
-
+```mermaid
+  actor User
+  participant ThreadService
+  participant Database
+  User->>ThreadService: createThread(threadName, tags)
+  activate ThreadService
+  ThreadService->>Database: Credentials
+  activate Database
+  alt success
+    Database-->>ThreadService: Success
+    ThreadService-->>User: Success
+  else username/email exists
+    Database-->>ThreadService: Failure
+    deactivate Database
+    ThreadService-->>User: Failure
+    deactivate ThreadService
+  end
+```
 ## Delete Thread
 
 ## Add Tags To Thread

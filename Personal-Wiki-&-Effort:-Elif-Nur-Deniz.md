@@ -2,7 +2,7 @@
 
 
 ## About
-I'm a 3rd grade student in Boğaziçi University. I am very passionate about my major and have great time management skills.
+I'm a 4rd grade student in Boğaziçi University. I am very passionate about my major and have great time management skills.
 
 ## Skills
 * Programming skills in Java, Python, C, C++ etc.
@@ -10,7 +10,7 @@ I'm a 3rd grade student in Boğaziçi University. I am very passionate about my 
 * Web scraping and data handling
 
 ## Hobbies
-* Athletics ❤️. In the school team for 2.5 years.
+* Athletics ❤️. In the school team for 3 years.
 * Yoga
 * Traveling & hiking
 

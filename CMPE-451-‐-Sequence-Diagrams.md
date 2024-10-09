@@ -78,13 +78,16 @@ sequenceDiagram
 
 ## Create Thread
 ```mermaid
+  sequenceDiagram
   actor User
   participant ThreadService
   participant Database
+  
   User->>ThreadService: createThread(threadName, tags)
   activate ThreadService
   ThreadService->>Database: Credentials
   activate Database
+  
   alt success
     Database-->>ThreadService: Success
     ThreadService-->>User: Success
@@ -92,8 +95,9 @@ sequenceDiagram
     Database-->>ThreadService: Failure
     deactivate Database
     ThreadService-->>User: Failure
-    deactivate ThreadService
   end
+  deactivate ThreadService
+
 ```
 ## Delete Thread
 

@@ -19,6 +19,31 @@ I'm a 3rd grade student in Boğaziçi University. I am very passionate about my 
 * Linkedin: [Elif Nur Deniz](https://www.linkedin.com/in/elifnurdeniz/)
 
 ## NAME SURNAME's Weekly Personal Effort Journal
+### 451 Journal
+### Week 1: September 23 - September 29
+1. Joined lab meeting.
+2. Archived CmpE352 related documents and reorganized wiki sidebar.
+3. Got to know the new team members. Created teams for frontend, backend and mobile.
+4. Started learning about the project and had a question-answer session with the TA.
+5. Joined the weekly meeting
+
+### Week 2: September 30 - October 6
+1. Started editing requirements based on the answers we got in the previous lab. Added the quiz requirements part and made some additions to other functional requirements.
+2. Joined lab session and asked the customer our elicitation questions with the team.
+3. Filled the answers to the elicitation questions.
+4. Joined a meeting with the frontend team. Started the initial design for pages in the project and started designing mockups.
+5. Searched for component libraries with the frontend team.
+
+### Week 3: October 7 - October 13
+1. Joined the lab session and reviewed use-case diagrams together with the team.
+
+
+
+<details>
+
+<summary>352 Journal</summary>
+
+
 ### Week 1: February 13 - February 19
 1. Joined the weekly meeting.
 2. Created my personal effort page.
@@ -107,3 +132,5 @@ I'm a 3rd grade student in Boğaziçi University. I am very passionate about my 
 6. Created post component UI. Created mock data for it and made the initial and final design with my teammate's reviews. After that filled it with real data and fixed bugs.
 7. Dynamically linked result pages to each other so that you can visit the architect page from its building page etc.
 8. Created response messages for post creation.
+
+</details>

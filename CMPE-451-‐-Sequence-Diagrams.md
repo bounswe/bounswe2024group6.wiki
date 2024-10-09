@@ -83,7 +83,7 @@ sequenceDiagram
   participant ThreadService
   participant Database
   
-  User->>ThreadService: createThread(userID, threadHeader, threadBody,tags)
+  User->>ThreadService: createThread(userID, threadHeader, threadBody, tags)
   activate ThreadService
   ThreadService->>Database: Credentials
   activate Database

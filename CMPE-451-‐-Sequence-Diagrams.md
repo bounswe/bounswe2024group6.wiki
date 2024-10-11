@@ -298,27 +298,39 @@ sequenceDiagram
 
 ## Create Quiz
 ```mermaid
-  sequenceDiagram
+    sequenceDiagram
   actor User
   participant QuizService
   participant Database
+  participant LexvoService
   
-  User->>QuizService: createQuiz(userId, quizTitle, questions)
+  User->>QuizService: createQuiz(userId, quizTitle, questionType)
   activate QuizService
   QuizService->>Database: checkUserPermissions(userId)
   activate Database
   
   alt user has permissions
     Database-->>QuizService: Success
-    QuizService->>Database: createNewQuiz(userId, quizTitle, questions)
+    QuizService->>LexvoService: fetchAnswerOptions(questionType)
+    activate LexvoService
     
-    alt quiz creation successful
-      Database-->>QuizService: Quiz Created
-      QuizService-->>User: Quiz Created Successfully
-    else quiz creation failed
-      Database-->>QuizService: Error (Quiz Creation Failed)
-      QuizService-->>User: Quiz Creation Failed
+    alt answer options fetched successfully
+      LexvoService-->>QuizService: answerOptions (e.g., word pairs)
+      QuizService->>Database: createNewQuiz(userId, quizTitle, answerOptions)
+      
+      alt quiz creation successful
+        Database-->>QuizService: Quiz Created
+        QuizService-->>User: Quiz Created Successfully
+      else quiz creation failed
+        Database-->>QuizService: Error (Quiz Creation Failed)
+        QuizService-->>User: Quiz Creation Failed
+      end
+      
+    else fetching answer options failed
+      LexvoService-->>QuizService: Error (Answer Options Not Fetched)
+      QuizService-->>User: Error Fetching Answer Options
     end
+    deactivate LexvoService
     
   else user lacks permissions
     Database-->>QuizService: Error (Permission Denied)

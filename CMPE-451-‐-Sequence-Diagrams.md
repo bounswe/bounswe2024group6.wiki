@@ -83,7 +83,7 @@ sequenceDiagram
   participant ThreadService
   participant Database
   
-  User->>ThreadService: createThread(userID, threadHeader, threadBody, tags)
+  User->>ThreadService: createThread(userID, threadHeader, threadBody)
   activate ThreadService
   ThreadService->>Database: Credentials
   activate Database
@@ -100,6 +100,29 @@ sequenceDiagram
 
 ```
 ## Delete Thread
+
+```mermaid
+  sequenceDiagram
+  actor User
+  participant ThreadService
+  participant Database
+  
+  User->>ThreadService: deleteThread(userID, threadId)
+  activate ThreadService
+  ThreadService->>Database: Credentials
+  activate Database
+  
+  alt success
+    Database-->>ThreadService: Success
+    ThreadService-->>User: Success
+  else username/email exists
+    Database-->>ThreadService: Failure
+    deactivate Database
+    ThreadService-->>User: Failure
+  end
+  deactivate ThreadService
+
+```
 
 ## Add Tags To Thread
 

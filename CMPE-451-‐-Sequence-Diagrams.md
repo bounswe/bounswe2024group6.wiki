@@ -304,13 +304,29 @@ sequenceDiagram
   participant Database
   participant LexvoService
   
-  User->>QuizService: createQuiz(userId, quizTitle, questionType, numQuestions)
+  User->>QuizService: createQuiz(userId, quizTitle, questionType)
   activate QuizService
   QuizService->>Database: checkUserPermissions(userId)
   activate Database
+   
   
   alt user has permissions
     Database-->>QuizService: Success
+    loop for each question
+      QuizService->>LexvoService: fetchAnswerOptions(questionType)
+      activate LexvoService
+      deactivate LexvoService
+    end
+    
+    alt all questions added successfully
+      QuizService-->>User: Quiz Created Successfully
+    else quiz creation failed for some questions
+      QuizService-->>User: Quiz Partially Created
+    end
+    
+  else user lacks permissions
+    Database-->>QuizService: Error (Permission Denied)
+    QuizService-->>User: Permission Denied
   end
   deactivate Database
   deactivate QuizService

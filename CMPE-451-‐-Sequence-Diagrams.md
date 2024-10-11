@@ -298,19 +298,20 @@ sequenceDiagram
 
 ## Create Quiz
 ```mermaid
-  sequenceDiagram
+sequenceDiagram
   actor User
   participant QuizService
   participant Database
   participant LexvoService
-
+  
   User->>QuizService: createQuiz(userId, quizTitle, questionType, numQuestions)
   activate QuizService
   QuizService->>Database: checkUserPermissions(userId)
   activate Database
+  
   alt user has permissions
     Database-->>QuizService: Success
-   
+    
     loop for each question
       QuizService->>LexvoService: fetchAnswerOptions(questionType)
       activate LexvoService
@@ -344,6 +345,7 @@ sequenceDiagram
   end
   deactivate Database
   deactivate QuizService
+
 ```
 
 ## Solve Quiz

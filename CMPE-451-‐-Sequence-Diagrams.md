@@ -298,39 +298,47 @@ sequenceDiagram
 
 ## Create Quiz
 ```mermaid
-    sequenceDiagram
+      sequenceDiagram
   actor User
   participant QuizService
   participant Database
   participant LexvoService
   
-  User->>QuizService: createQuiz(userId, quizTitle, questionType)
+  User->>QuizService: createQuiz(userId, quizTitle, questionType, numQuestions)
   activate QuizService
   QuizService->>Database: checkUserPermissions(userId)
   activate Database
   
   alt user has permissions
     Database-->>QuizService: Success
-    QuizService->>LexvoService: fetchAnswerOptions(questionType)
-    activate LexvoService
     
-    alt answer options fetched successfully
-      LexvoService-->>QuizService: answerOptions (e.g., word pairs)
-      QuizService->>Database: createNewQuiz(userId, quizTitle, answerOptions)
+    loop for each question
+      QuizService->>LexvoService: fetchAnswerOptions(questionType)
+      activate LexvoService
       
-      alt quiz creation successful
-        Database-->>QuizService: Quiz Created
-        QuizService-->>User: Quiz Created Successfully
-      else quiz creation failed
-        Database-->>QuizService: Error (Quiz Creation Failed)
-        QuizService-->>User: Quiz Creation Failed
+      alt answer options fetched successfully
+        LexvoService-->>QuizService: answerOptions
+        QuizService->>Database: addQuestionToQuiz(userId, quizTitle, answerOptions)
+        
+        alt question added successfully
+          Database-->>QuizService: Question Added
+        else question addition failed
+          Database-->>QuizService: Error (Question Not Added)
+        end
+        
+      else fetching answer options failed
+        LexvoService-->>QuizService: Error (Answer Options Not Fetched)
+        QuizService-->>User: Error Fetching Answer Options for One of the Questions
+        break
       end
-      
-    else fetching answer options failed
-      LexvoService-->>QuizService: Error (Answer Options Not Fetched)
-      QuizService-->>User: Error Fetching Answer Options
+      deactivate LexvoService
     end
-    deactivate LexvoService
+    
+    alt all questions added successfully
+      QuizService-->>User: Quiz Created Successfully
+    else quiz creation failed for some questions
+      QuizService-->>User: Quiz Partially Created
+    end
     
   else user lacks permissions
     Database-->>QuizService: Error (Permission Denied)
@@ -338,6 +346,7 @@ sequenceDiagram
   end
   deactivate Database
   deactivate QuizService
+
 ```
 
 ## Solve Quiz

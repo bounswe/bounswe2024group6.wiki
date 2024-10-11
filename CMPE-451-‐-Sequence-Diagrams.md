@@ -80,54 +80,39 @@ sequenceDiagram
   actor User
   participant ThreadService
   participant Database
-  participant SemanticSearchEngine
   participant LexvoService
   participant WordNetService
   
   User->>ThreadService: searchThread(userId, searchQuery)
-  activate ThreadService
   ThreadService->>Database: checkUserExists(userId)
-  activate Database
   
   alt user exists
     Database-->>ThreadService: Success
-    ThreadService->>SemanticSearchEngine: performSemanticSearch(searchQuery)
-    activate SemanticSearchEngine
-    
-    SemanticSearchEngine->>LexvoService: fetchLexvoData(searchQuery)
-    SemanticSearchEngine->>WordNetService: fetchWordNetData(searchQuery)
+    ThreadService->>LexvoService: fetchLexvoData(searchQuery)
+    ThreadService->>WordNetService: fetchWordNetData(searchQuery)
     
     alt Lexvo and WordNet responses received
-      LexvoService-->>SemanticSearchEngine: lexvoData
-      WordNetService-->>SemanticSearchEngine: wordNetData
-      SemanticSearchEngine->>SemanticSearchEngine: integrateSemanticData(lexvoData, wordNetData)
-      SemanticSearchEngine->>Database: queryThreads(integratedData)
+      LexvoService-->>ThreadService: lexvoData
+      WordNetService-->>ThreadService: wordNetData
+      ThreadService->>Database: queryThreads(lexvoData, wordNetData)
       
       alt relevant threads found
-        Database-->>SemanticSearchEngine: relevantThreads
-        SemanticSearchEngine-->>ThreadService: relevantThreads
-        deactivate SemanticSearchEngine
+        Database-->>ThreadService: relevantThreads
         ThreadService-->>User: Display relevantThreads
         
-      else no relevant threads
-        Database-->>SemanticSearchEngine: No threads found
-        SemanticSearchEngine-->>ThreadService: No relevant threads found
-        deactivate SemanticSearchEngine
+      else no threads found
+        Database-->>ThreadService: No threads found
         ThreadService-->>User: No relevant threads found
       end
       
-    else error in fetching semantic data
-      SemanticSearchEngine-->>ThreadService: Semantic Search Error
-      deactivate SemanticSearchEngine
-      ThreadService-->>User: Error performing semantic search
+    else error in semantic search
+      ThreadService-->>User: Error in semantic search
     end
     
   else user not found
-    Database-->>ThreadService: Error (User Not Found)
+    Database-->>ThreadService: User Not Found
     ThreadService-->>User: User Not Found
   end
-  deactivate Database
-  deactivate ThreadService
 
 ```
 ## Create Thread

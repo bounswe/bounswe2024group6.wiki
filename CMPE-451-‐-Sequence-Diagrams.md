@@ -144,10 +144,98 @@ sequenceDiagram
 ```
 
 ## Add Tags To Thread
+  sequenceDiagram
+  actor User
+  participant ThreadService
+  participant Database
+  
+  User->>ThreadService: addTagsToThread(userId, threadId, tags)
+  activate ThreadService
+  ThreadService->>Database: checkThreadOwnership(userId, threadId)
+  activate Database
+  
+  alt thread belongs to user
+    Database-->>ThreadService: Success
+    ThreadService->>Database: addTags(threadId, tags)
+    
+    alt tags added successfully
+      Database-->>ThreadService: Tags Added
+      ThreadService-->>User: Tags Added Successfully
+    else tags addition failed
+      Database-->>ThreadService: Error (Tags Not Added)
+      ThreadService-->>User: Tags Not Added
+    end
+    
+  else thread does not belong to user
+    Database-->>ThreadService: Error (Unauthorized)
+    ThreadService-->>User: Unauthorized
+  end
+  deactivate Database
+  deactivate ThreadService
 
 ## Remove Tags To Thread
 
+  sequenceDiagram
+  actor User
+  participant ThreadService
+  participant Database
+  
+  User->>ThreadService: removeTagsFromThread(userId, threadId, tags)
+  activate ThreadService
+  ThreadService->>Database: checkThreadOwnership(userId, threadId)
+  activate Database
+  
+  alt thread belongs to user
+    Database-->>ThreadService: Success
+    ThreadService->>Database: removeTags(threadId, tags)
+    
+    alt tags removed successfully
+      Database-->>ThreadService: Tags Removed
+      ThreadService-->>User: Tags Removed Successfully
+    else tags removal failed
+      Database-->>ThreadService: Error (Tags Not Removed)
+      ThreadService-->>User: Tags Not Removed
+    end
+    
+  else thread does not belong to user
+    Database-->>ThreadService: Error (Unauthorized)
+    ThreadService-->>User: Unauthorized
+  end
+  deactivate Database
+  deactivate ThreadService
+
+
 ## Upvote/Downvote Thread
+
+  sequenceDiagram
+  actor User
+  participant ThreadService
+  participant Database
+  
+  User->>ThreadService: voteThread(userId, threadId, voteType)
+  activate ThreadService
+  ThreadService->>Database: checkThreadExists(threadId)
+  activate Database
+  
+  alt thread exists
+    Database-->>ThreadService: Success
+    ThreadService->>Database: applyVote(userId, threadId, voteType)
+    
+    alt vote applied successfully
+      Database-->>ThreadService: Vote Applied
+      ThreadService-->>User: Vote Recorded
+    else vote failed
+      Database-->>ThreadService: Error (Vote Failed)
+      ThreadService-->>User: Vote Failed
+    end
+    
+  else thread does not exist
+    Database-->>ThreadService: Error (Thread Not Found)
+    ThreadService-->>User: Thread Not Found
+  end
+  deactivate Database
+  deactivate ThreadService
+
 
 # Post
 

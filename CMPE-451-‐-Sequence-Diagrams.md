@@ -144,6 +144,7 @@ sequenceDiagram
 ```
 
 ## Add Tags To Thread
+```mermaid
   sequenceDiagram
   actor User
   participant ThreadService
@@ -172,9 +173,10 @@ sequenceDiagram
   end
   deactivate Database
   deactivate ThreadService
+```
 
 ## Remove Tags To Thread
-
+```mermaid
   sequenceDiagram
   actor User
   participant ThreadService
@@ -203,10 +205,11 @@ sequenceDiagram
   end
   deactivate Database
   deactivate ThreadService
+```
 
 
 ## Upvote/Downvote Thread
-
+```mermaid
   sequenceDiagram
   actor User
   participant ThreadService
@@ -235,6 +238,7 @@ sequenceDiagram
   end
   deactivate Database
   deactivate ThreadService
+```
 
 
 # Post

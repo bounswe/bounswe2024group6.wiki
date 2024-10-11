@@ -298,7 +298,7 @@ sequenceDiagram
 
 ## Create Quiz
 ```mermaid
-    sequenceDiagram
+  sequenceDiagram
   actor User
   participant QuizService
   participant Database

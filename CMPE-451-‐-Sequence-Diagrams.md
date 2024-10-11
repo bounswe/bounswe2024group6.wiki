@@ -297,6 +297,36 @@ sequenceDiagram
 # Quizzes
 
 ## Create Quiz
+```mermaid
+  sequenceDiagram
+  actor User
+  participant QuizService
+  participant Database
+  
+  User->>QuizService: createQuiz(userId, quizTitle, questions)
+  activate QuizService
+  QuizService->>Database: checkUserPermissions(userId)
+  activate Database
+  
+  alt user has permissions
+    Database-->>QuizService: Success
+    QuizService->>Database: createNewQuiz(userId, quizTitle, questions)
+    
+    alt quiz creation successful
+      Database-->>QuizService: Quiz Created
+      QuizService-->>User: Quiz Created Successfully
+    else quiz creation failed
+      Database-->>QuizService: Error (Quiz Creation Failed)
+      QuizService-->>User: Quiz Creation Failed
+    end
+    
+  else user lacks permissions
+    Database-->>QuizService: Error (Permission Denied)
+    QuizService-->>User: Permission Denied
+  end
+  deactivate Database
+  deactivate QuizService
+```
 
 ## Solve Quiz
 

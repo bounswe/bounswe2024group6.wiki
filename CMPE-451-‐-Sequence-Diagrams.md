@@ -323,6 +323,35 @@ sequenceDiagram
 ```
 
 ## Solve Quiz
+```mermaid
+sequenceDiagram
+  actor User
+  participant QuizService
+  participant Database
+  
+  User->>QuizService: solveQuiz(userId, quizId, answers)
+  QuizService->>Database: getQuiz(quizId)
+  
+  alt quiz exists
+    Database-->>QuizService: quizData
+    QuizService->>QuizService: validateAnswers(quizData, answers)
+    
+    alt answers are correct
+      QuizService->>Database: saveQuizResult(userId, quizId, "Passed")
+      Database-->>QuizService: Result Saved
+      QuizService-->>User: Quiz Passed
+    
+    else answers are incorrect
+      QuizService->>Database: saveQuizResult(userId, quizId, "Failed")
+      Database-->>QuizService: Result Saved
+      QuizService-->>User: Quiz Failed
+    end
+    
+  else quiz does not exist
+    Database-->>QuizService: Quiz Not Found
+    QuizService-->>User: Quiz Not Found
+  end
+```
 
 ## Delete Quiz (Only Admin)
 ```mermaid
@@ -390,6 +419,24 @@ sequenceDiagram
 
 ```
 ## Search Quizzes
+```mermaid
+sequenceDiagram
+  actor User
+  participant QuizService
+  participant Database
+  
+  User->>QuizService: searchQuizzes(userId, searchCriteria)
+  QuizService->>Database: fetchQuizzes(searchCriteria)
+  
+  alt quizzes found
+    Database-->>QuizService: quizList
+    QuizService-->>User: quizList
+    
+  else no quizzes found
+    Database-->>QuizService: No Quizzes Found
+    QuizService-->>User: No Quizzes Found
+  end
+```
 
 # Profile
 

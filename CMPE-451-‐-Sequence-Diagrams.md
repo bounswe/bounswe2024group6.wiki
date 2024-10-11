@@ -315,8 +315,23 @@ sequenceDiagram
     loop for each question
       QuizService->>LexvoService: fetchAnswerOptions(questionType)
       activate LexvoService
+      alt answer options fetched successfully
+        LexvoService-->>QuizService: answerOptions
+        QuizService->>Database: addQuestionToQuiz(userId, quizTitle, answerOptions)
+        
+        alt question added successfully
+          Database-->>QuizService: Question Added
+        else question addition failed
+          Database-->>QuizService: Error (Question Not Added)
+        end
+      else fetching answer options failed
+        LexvoService-->>QuizService: Error (Answer Options Not Fetched)
+        QuizService-->>User: Error Fetching Answer Options for One of the Questions
+        break
+      end
       deactivate LexvoService
     end
+
     
     alt all questions added successfully
       QuizService-->>User: Quiz Created Successfully

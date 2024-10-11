@@ -309,7 +309,7 @@ sequenceDiagram
   
   alt user has permissions
     Database-->>QuizService: Success
-    QuizService->>LexvoService: fetchAnswerOptions(questionType)
+    QuizService->>LexvoService: fetchAnswerOptions(questionType, question)
     LexvoService-->>QuizService: answerOptions
     QuizService->>Database: addQuestionToQuiz(userId, quizTitle, answerOptions)
     Database-->>QuizService: Question Added
@@ -325,14 +325,71 @@ sequenceDiagram
 ## Solve Quiz
 
 ## Delete Quiz (Only Admin)
-
+```mermaid
+sequenceDiagram
+  actor Admin
+  participant QuizService
+  participant Database
+  
+  Admin->>QuizService: deleteQuiz(adminId, quizId)
+  QuizService->>Database: checkAdminPermissions(adminId)
+  
+  alt admin has permissions
+    Database-->>QuizService: Success
+    QuizService->>Database: deleteQuiz(quizId)
+    Database-->>QuizService: Quiz Deleted
+    QuizService-->>Admin: Quiz Deleted Successfully
+    
+  else admin lacks permissions
+    Database-->>QuizService: Permission Denied
+    QuizService-->>Admin: Permission Denied
+  end
+```
 ## Add a Quiz to the Favourites
+```mermaid
+sequenceDiagram
+  actor User
+  participant QuizService
+  participant Database
+  
+  User->>QuizService: addQuizToFavourites(userId, quizId)
+  QuizService->>Database: checkIfQuizExists(quizId)
+  
+  alt quiz exists
+    Database-->>QuizService: Quiz Found
+    QuizService->>Database: addQuizToFavourites(userId, quizId)
+    Database-->>QuizService: Quiz Added to Favourites
+    QuizService-->>User: Quiz Added to Favourites Successfully
+    
+  else quiz does not exist
+    Database-->>QuizService: Quiz Not Found
+    QuizService-->>User: Quiz Not Found
+  end
 
+```
 ## Remove a Quiz from the Favourites
+```mermaid
+sequenceDiagram
+  actor User
+  participant QuizService
+  participant Database
+  
+  User->>QuizService: removeQuizFromFavourites(userId, quizId)
+  QuizService->>Database: checkIfFavouriteQuizExists(userId, quizId)
+  
+  alt quiz is in favourites
+    Database-->>QuizService: Quiz Found in Favourites
+    QuizService->>Database: removeQuizFromFavourites(userId, quizId)
+    Database-->>QuizService: Quiz Removed from Favourites
+    QuizService-->>User: Quiz Removed from Favourites Successfully
+    
+  else quiz is not in favourites
+    Database-->>QuizService: Quiz Not Found in Favourites
+    QuizService-->>User: Quiz Not in Favourites
+  end
 
+```
 ## Search Quizzes
-
-## Add a Difficulty Level Tag to a Quiz 
 
 # Profile
 

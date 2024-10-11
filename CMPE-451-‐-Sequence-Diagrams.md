@@ -78,49 +78,68 @@ sequenceDiagram
 
 ## Create Thread
 ```mermaid
-  sequenceDiagram
+    sequenceDiagram
   actor User
   participant ThreadService
   participant Database
   
-  User->>ThreadService: createThread(userID, threadHeader, threadBody)
+  User->>ThreadService: createThread(userId, threadTitle, threadContent)
   activate ThreadService
-  ThreadService->>Database: Credentials
+  ThreadService->>Database: checkUserExists(userId)
   activate Database
   
-  alt success
+  alt user exists
     Database-->>ThreadService: Success
-    ThreadService-->>User: Success
-  else username/email exists
-    Database-->>ThreadService: Failure
-    deactivate Database
-    ThreadService-->>User: Failure
+    ThreadService->>Database: createNewThread(userId, threadTitle, threadContent)
+    
+    alt thread creation successful
+      Database-->>ThreadService: Thread Created
+      ThreadService-->>User: Thread Created
+    else thread creation failed
+      Database-->>ThreadService: Error (Thread Not Created)
+      ThreadService-->>User: Thread Not Created
+    end
+    
+  else user not found
+    Database-->>ThreadService: Error (User Not Found)
+    ThreadService-->>User: User Not Found
   end
+  deactivate Database
   deactivate ThreadService
 
 ```
 ## Delete Thread
 
 ```mermaid
-  sequenceDiagram
+    sequenceDiagram
   actor User
   participant ThreadService
   participant Database
   
-  User->>ThreadService: deleteThread(userID, threadId)
+  User->>ThreadService: deleteThread(userId, threadId)
   activate ThreadService
-  ThreadService->>Database: Credentials
+  ThreadService->>Database: checkThreadOwnership(userId, threadId)
   activate Database
   
-  alt success
+  alt thread belongs to user
     Database-->>ThreadService: Success
-    ThreadService-->>User: Success
-  else username/email exists
-    Database-->>ThreadService: Failure
-    deactivate Database
-    ThreadService-->>User: Failure
+    ThreadService->>Database: deleteThread(threadId)
+    
+    alt deletion successful
+      Database-->>ThreadService: Thread Deleted
+      ThreadService-->>User: Thread Deleted
+    else deletion failed
+      Database-->>ThreadService: Error (Thread Not Deleted)
+      ThreadService-->>User: Thread Not Deleted
+    end
+    
+  else thread does not belong to user
+    Database-->>ThreadService: Error (Unauthorized)
+    ThreadService-->>User: Unauthorized
   end
+  deactivate Database
   deactivate ThreadService
+
 
 ```
 

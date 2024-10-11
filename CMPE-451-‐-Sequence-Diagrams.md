@@ -298,7 +298,7 @@ sequenceDiagram
 
 ## Create Quiz
 ```mermaid
-  sequenceDiagram
+    sequenceDiagram
   actor User
   participant QuizService
   participant Database
@@ -346,8 +346,6 @@ sequenceDiagram
   end
   deactivate Database
   deactivate QuizService
-
-
 ```
 
 ## Solve Quiz

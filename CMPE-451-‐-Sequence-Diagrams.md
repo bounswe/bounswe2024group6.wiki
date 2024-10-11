@@ -442,6 +442,27 @@ sequenceDiagram
   end
 ```
 
+## Bookmark Quiz
+```mermaid
+sequenceDiagram
+  actor User
+  participant QuizService
+  participant Database
+  
+  User->>QuizService: bookmarkQuiz(userId, quizId)
+  QuizService->>Database: checkIfQuizExists(quizId)
+  
+  alt quiz exists
+    Database-->>QuizService: Quiz Found
+    QuizService->>Database: bookmarkQuiz(userId, quizId)
+    Database-->>QuizService: Quiz Added to Favourites
+    QuizService-->>User: Quiz Added to Favourites Successfully
+    
+  else quiz does not exist
+    Database-->>QuizService: Quiz Not Found
+    QuizService-->>User: Quiz Not Found
+  end
+```
 # Profile
 
 ## View Profile

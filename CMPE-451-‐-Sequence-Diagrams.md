@@ -340,8 +340,8 @@ sequenceDiagram
     end
     
   else user lacks permissions
-    Database-->>QuizService: Error (Permission Denied)
-    QuizService-->>User: Permission Denied
+     Database-->>QuizService: Error (Permission Denied)
+     QuizService-->>User: Permission Denied
   end
   deactivate Database
   deactivate QuizService

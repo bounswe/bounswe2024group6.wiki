@@ -81,6 +81,8 @@ sequenceDiagram
   participant ThreadService
   participant Database
   participant SemanticSearchEngine
+  participant LexvoService
+  participant WordNetService
   
   User->>ThreadService: searchThread(userId, searchQuery)
   activate ThreadService
@@ -92,15 +94,32 @@ sequenceDiagram
     ThreadService->>SemanticSearchEngine: performSemanticSearch(searchQuery)
     activate SemanticSearchEngine
     
-    alt search successful
-      SemanticSearchEngine-->>ThreadService: relevantThreads
-      deactivate SemanticSearchEngine
-      ThreadService-->>User: Display relevantThreads
+    SemanticSearchEngine->>LexvoService: fetchLexvoData(searchQuery)
+    SemanticSearchEngine->>WordNetService: fetchWordNetData(searchQuery)
+    
+    alt Lexvo and WordNet responses received
+      LexvoService-->>SemanticSearchEngine: lexvoData
+      WordNetService-->>SemanticSearchEngine: wordNetData
+      SemanticSearchEngine->>SemanticSearchEngine: integrateSemanticData(lexvoData, wordNetData)
+      SemanticSearchEngine->>Database: queryThreads(integratedData)
       
-    else no relevant threads
-      SemanticSearchEngine-->>ThreadService: No threads found
+      alt relevant threads found
+        Database-->>SemanticSearchEngine: relevantThreads
+        SemanticSearchEngine-->>ThreadService: relevantThreads
+        deactivate SemanticSearchEngine
+        ThreadService-->>User: Display relevantThreads
+        
+      else no relevant threads
+        Database-->>SemanticSearchEngine: No threads found
+        SemanticSearchEngine-->>ThreadService: No relevant threads found
+        deactivate SemanticSearchEngine
+        ThreadService-->>User: No relevant threads found
+      end
+      
+    else error in fetching semantic data
+      SemanticSearchEngine-->>ThreadService: Semantic Search Error
       deactivate SemanticSearchEngine
-      ThreadService-->>User: No relevant threads found
+      ThreadService-->>User: Error performing semantic search
     end
     
   else user not found
@@ -109,6 +128,7 @@ sequenceDiagram
   end
   deactivate Database
   deactivate ThreadService
+
 ```
 ## Create Thread
 ```mermaid

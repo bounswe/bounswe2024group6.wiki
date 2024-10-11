@@ -336,21 +336,25 @@ sequenceDiagram
     Database-->>QuizService: quizData
     QuizService->>QuizService: validateAnswers(quizData, answers)
     
-    alt answers are correct
-      QuizService->>Database: saveQuizResult(userId, quizId, "Passed")
-      Database-->>QuizService: Result Saved
-      QuizService-->>User: Quiz Passed
+    QuizService->>QuizService: calculateScore(quizData, answers)
+    QuizService-->>QuizService: score
     
-    else answers are incorrect
-      QuizService->>Database: saveQuizResult(userId, quizId, "Failed")
+    alt answers are sufficient to pass
+      QuizService->>Database: saveQuizResult(userId, quizId, score)
       Database-->>QuizService: Result Saved
-      QuizService-->>User: Quiz Failed
+      QuizService-->>User: Quiz Passed with score
+      
+    else answers are insufficient to pass
+      QuizService->>Database: saveQuizResult(userId, quizId, score)
+      Database-->>QuizService: Result Saved
+      QuizService-->>User: Quiz Failed with score
     end
     
   else quiz does not exist
     Database-->>QuizService: Quiz Not Found
     QuizService-->>User: Quiz Not Found
   end
+
 ```
 
 ## Delete Quiz (Only Admin)

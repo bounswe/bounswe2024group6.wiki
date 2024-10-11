@@ -283,6 +283,31 @@ sequenceDiagram
 # Post
 
 ## Search Post
+```mermaid
+sequenceDiagram
+  actor User
+  participant PostService
+  participant Database
+  User->>PostService: searchPost(searchQuery, userId)
+  activate PostService
+  PostService->>Database: FetchPostsAndPermissionData(searchQuery)
+  activate Database
+  alt posts found
+    Database-->>PostService: FoundPostsWithPermissionData(list of posts + metadata)
+    PostService->>PostService: CheckPermissions(list of posts, userId)
+    alt posts visible
+      PostService-->>User: DisplayFoundPosts(filtered list)
+    else no posts visible
+      PostService-->>User: NoPostsVisible
+    end
+  else no posts found
+    Database-->>PostService: NoPostsFound
+    deactivate Database
+    PostService-->>User: NoPostsFound
+  end
+  deactivate PostService
+```
+
 
 ## Create Post
 

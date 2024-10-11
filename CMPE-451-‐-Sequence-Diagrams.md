@@ -75,7 +75,41 @@ sequenceDiagram
 # Thread (Forum)
 
 ## Search Thread
-
+```mermaid
+sequenceDiagram
+  actor User
+  participant ThreadService
+  participant Database
+  participant SemanticSearchEngine
+  
+  User->>ThreadService: searchThread(userId, searchQuery)
+  activate ThreadService
+  ThreadService->>Database: checkUserExists(userId)
+  activate Database
+  
+  alt user exists
+    Database-->>ThreadService: Success
+    ThreadService->>SemanticSearchEngine: performSemanticSearch(searchQuery)
+    activate SemanticSearchEngine
+    
+    alt search successful
+      SemanticSearchEngine-->>ThreadService: relevantThreads
+      deactivate SemanticSearchEngine
+      ThreadService-->>User: Display relevantThreads
+      
+    else no relevant threads
+      SemanticSearchEngine-->>ThreadService: No threads found
+      deactivate SemanticSearchEngine
+      ThreadService-->>User: No relevant threads found
+    end
+    
+  else user not found
+    Database-->>ThreadService: Error (User Not Found)
+    ThreadService-->>User: User Not Found
+  end
+  deactivate Database
+  deactivate ThreadService
+```
 ## Create Thread
 ```mermaid
     sequenceDiagram

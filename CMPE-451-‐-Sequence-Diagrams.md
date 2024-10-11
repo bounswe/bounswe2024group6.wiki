@@ -298,7 +298,7 @@ sequenceDiagram
 
 ## Create Quiz
 ```mermaid
-  sequenceDiagram
+    sequenceDiagram
   actor User
   participant QuizService
   participant Database
@@ -325,7 +325,6 @@ sequenceDiagram
         else question addition failed
           Database-->>QuizService: Error (Question Not Added)
         end
-        
       else fetching answer options failed
         LexvoService-->>QuizService: Error (Answer Options Not Fetched)
         QuizService-->>User: Error Fetching Answer Options for One of the Questions
@@ -346,6 +345,7 @@ sequenceDiagram
   end
   deactivate Database
   deactivate QuizService
+
 ```
 
 ## Solve Quiz

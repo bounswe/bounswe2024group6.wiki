@@ -40,7 +40,7 @@
 |-------------------------------------|-------------------------------------------|----------|
 | Attended the weekly meeting.        |                        |   60 mins       |
 | Drawed Sequence Diagrams on Posts and Quizzes |                    |   90 mins        |
-| Made a research about Lexvo and Wordnet |                          |   120 mins         |
+| Made a research about Lexvo and Wordnet | [Issue 277](https://github.com/bounswe/bounswe2024group6/issues/277)                        |   120 mins         |
 
 ## KAAN YOLCU's Weekly Personal Effort Journal at 352
 <details>

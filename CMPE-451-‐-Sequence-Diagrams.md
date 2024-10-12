@@ -115,7 +115,7 @@ sequenceDiagram
   end
 
 ```
-## Create Thread
+## Create Post
 ```mermaid
     sequenceDiagram
   actor User
@@ -147,7 +147,7 @@ sequenceDiagram
   deactivate PostService
 
 ```
-## Delete Thread
+## Delete Post
 
 ```mermaid
     sequenceDiagram

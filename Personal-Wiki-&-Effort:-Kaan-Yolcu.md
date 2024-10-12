@@ -21,13 +21,13 @@
 
 
 ## KAAN YOLCU's Weekly Personal Effort Journal at 451
-### Week 1: Sep 24
+### Week 1: Sep 24 - Sep 30
 
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 | Attended the first meeting.        |                        |   120 mins       |
 
-### Week 2: October 1
+### Week 2: October 1 - October 7 
 
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
@@ -35,7 +35,7 @@
 | Contributed on-functional requirements | [Issue 271](https://github.com/bounswe/bounswe2024group6/issues/271)                 |   15 mins        |
 
 
-### Week 2: October 8
+### Week 2: October 8 - October 14
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 | Attended the weekly meeting.        |                        |   60 mins       |

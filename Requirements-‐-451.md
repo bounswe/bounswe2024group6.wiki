@@ -11,7 +11,7 @@
 * Login: Users can access the application or website by entering their username and password.
 * Authentication: The steps of establishing identity and verifying permission to access the platform.
 * User Level: A classification that indicates a user's proficiency level in a language, helping to tailor learning experiences to their skills (e.g., beginner, intermediate, advanced).
-* Profile Page: A page that displays a user's quizzes, favourite quizzes, forum interactions, and personal stats.
+* Profile Page: A page that displays a user's quizzes, forum interactions, and personal stats.
 * Quiz: A tool for learning a language that can be provided by the app or created by users using provided quiz creation tools. It has one or more questions on a topic.
 * Question: A prompt in a quiz that asks for an answer. It can be a multiple-choice question or require a written response which helps users test their knowledge in language learning.
 * Forum: A platform where users can share posts and comment on others about language learning.
@@ -45,9 +45,9 @@
 * 1.1.2.1 Logged-in Users shall be able to log out.
 * 1.1.2.2 Logged-in Users shall be able to view their profile.
 * 1.1.2.3 Logged-in Users shall be able to change their password.
-* 1.1.2.4 Logged-in Users shall be able to view their bookmarked forum posts while viewing their profile.
+* 1.1.2.4 Logged-in Users shall be able to view their bookmarked forum posts/comments while viewing their profile.
 * 1.1.2.5 Logged-in Users shall be able to view their bookmarked quizzes while viewing their profile.
-* 1.1.2.6 Logged-in Users shall be able to view their own forum posts while viewing their profile.
+* 1.1.2.6 Logged-in Users shall be able to view their own forum posts/comments while viewing their profile.
 * 1.1.2.7 Logged-in Users shall be able to change their profile picture while viewing their profile.
 * 1.1.2.8 Logged-in Users shall be able to view their own created quizzes while viewing their profile.
 * 1.1.2.9 Logged-in Users shall be able to view their own solved quizzes & results while viewing their profile.
@@ -58,7 +58,7 @@
 * 1.1.2.14 Logged-in Users shall be able to go to the forum post when viewing a post in someone's profile.
 * 1.1.2.15 Logged-in Users shall be able to follow other users.
 * 1.1.2.16 Logged-in Users shall be able to unfollow other users.
-* 1.1.2.17 Logged-in Users shall be able to view the created, solved quizzes and the forum posts of another user when viewing their profile.
+* 1.1.2.17 Logged-in Users shall be able to view the created, solved quizzes and the forum posts/comments of another user when viewing their profile.
 * 1.1.2.18 Logged-in Users shall be able to view the following/followers of another user from their profile.
 </details>
 
@@ -102,8 +102,8 @@
 <br>
 
 * 1.2.3.1 Admins shall be able to do everything that a logged-in user can.
-* 1.2.3.2 Admins shall be able to delete a quiz.
-* 1.2.3.3 Admins shall be able to change the tags of a quiz.
+* 1.2.3.2 Admins shall be able to delete any quiz.
+* 1.2.3.3 Admins shall be able to change the tags of any quiz.
 </details>
 
 
@@ -114,8 +114,8 @@
 <br>
 
 * 1.3.1.1 Guests shall be able to view the forum feed.
-* 1.3.1.2 Guests shall be able to view the posts under a forum thread.
-* 1.3.1.3 Guests shall be able to search for forum threads.
+* 1.3.1.2 Guests shall be able to view the comments under a forum post.
+* 1.3.1.3 Guests shall be able to search for forum posts.
 </details>
 
 <details>
@@ -124,12 +124,12 @@
 
 * 1.3.2.1 Logged-in users shall be able to do everything that a guest can.
 * 1.3.2.2 Logged-in users shall have their feeds customized.
-* 1.3.2.3 Logged-in users shall be able to create new threads in the forum.
-* 1.3.2.4 Logged-in users shall be able to add tags to the thread while creating new threads in the forum.
-* 1.3.2.5 Logged-in users shall be able to create new posts under threads.
-* 1.3.2.6 Logged-in users shall be able to bookmark posts in the forum. 
-* 1.3.2.7 Logged-in users shall be able to delete their own posts.
-* 1.3.2.8 Logged-in users shall be able to like/unlike posts.
+* 1.3.2.3 Logged-in users shall be able to create new posts in the forum.
+* 1.3.2.4 Logged-in users shall be able to add tags to the post while creating new posts in the forum.
+* 1.3.2.5 Logged-in users shall be able to create new comments under posts.
+* 1.3.2.6 Logged-in users shall be able to bookmark posts and comments in the forum. 
+* 1.3.2.7 Logged-in users shall be able to delete their own comments.
+* 1.3.2.8 Logged-in users shall be able to like/unlike posts and comments.
 </details>
 
 <details>

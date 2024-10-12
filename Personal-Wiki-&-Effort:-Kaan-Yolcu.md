@@ -38,8 +38,9 @@
 ### Week 2: October 8
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
-| Attended the first meeting.        |                        |   60 mins       |
-| Drawed Sequence Diagrams on Posts and Quizzes |                    |   120 mins        |
+| Attended the weekly meeting.        |                        |   60 mins       |
+| Drawed Sequence Diagrams on Posts and Quizzes |                    |   90 mins        |
+| Made a research about Lexvo and Wordnet |                          |   120 mins         |
 
 ## KAAN YOLCU's Weekly Personal Effort Journal at 352
 <details>

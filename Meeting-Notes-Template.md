@@ -18,7 +18,7 @@
 | ⚫️ | Halil Özkan          |
 | ⚫️ | Kaan Yolcu           |
 
-## 💬 Topics:
+## 📅 Agenda:
 * Topic #1
 * Topic #2
 

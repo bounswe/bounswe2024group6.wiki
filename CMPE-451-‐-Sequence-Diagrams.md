@@ -280,82 +280,82 @@ sequenceDiagram
 ```
 
 
-# Post
+# Comment
 
-## Search Post
-```mermaid
-sequenceDiagram
-  actor User
-  participant PostService
-  participant Database
-  User->>PostService: searchPost(searchQuery, userId)
-  activate PostService
-  PostService->>Database: FetchPostsAndPermissionData(searchQuery)
-  activate Database
-  alt posts found
-    Database-->>PostService: FoundPostsWithPermissionData(list of posts + metadata)
-    PostService->>PostService: CheckPermissions(list of posts, userId)
-    alt posts visible
-      PostService-->>User: DisplayFoundPosts(filtered list)
-    else no posts visible
-      PostService-->>User: NoPostsVisible
-    end
-  else no posts found
-    Database-->>PostService: NoPostsFound
-    deactivate Database
-    PostService-->>User: NoPostsFound
-  end
-  deactivate PostService
-```
-
-
-## Create Post
+## Create Comment
 
 ```mermaid
 sequenceDiagram
   actor User
-  participant PostService
+  participant CommentService
   participant Database
-  User->> PostService: createPost(title, content, userId)
-  activate PostService
-  PostService->>Database: StorePost(title, content, userId)
+  User->> CommentService: createComment(title, content, userId)
+  activate CommentService
+  CommentService->>Database: StoreComment(title, content, userId)
   activate Database
   alt success
-    Database-->>PostService: Success(postId)
-    PostService-->>User: PostCreatedSuccess(postId)
+    Database-->>CommentService: Success(commentId)
+    CommentService-->>User: CommentCreatedSuccess(commentId)
   else failure (e.g., database error)
-    Database-->>PostService: Failure
+    Database-->>CommentService: Failure
     deactivate Database
-    PostService-->>User: PostCreationFailure
-    deactivate PostService
+    CommentService-->>User: CommentCreationFailure
+    deactivate CommentService
   end
 
 
 ```
-## Delete Post
+## Delete Comment
 ```mermaid
 sequenceDiagram
   actor User
-  participant PostService
+  participant CommentService
   participant Database
-  User->> PostService: deletePost(postId, userId)
-  activate PostService
-  PostService->>Database: MarkAsDeleted(postId, userId)
+  User->> CommentService: deleteComment(commentId, userId)
+  activate CommentService
+  CommentService->>Database: MarkAsDeleted(commentId, userId)
   activate Database
   alt success
-    Database-->>PostService: Success
-    PostService-->>User: PostDeletedSuccess
+    Database-->>CommentService: Success
+    CommentService-->>User: CommentDeletedSuccess
   else failure (e.g., post not found or unauthorized)
-    Database-->>PostService: Failure
+    Database-->>CommentService: Failure
     deactivate Database
-    PostService-->>User: PostDeletionFailure
-    deactivate PostService
+    CommentService-->>User: CommentDeletionFailure
+    deactivate CommentService
   end
 ```
 
-## Upvote/Downvote Post
+## Upvote/Downvote Comment
+```mermaid
+sequenceDiagram
+  actor User
+  participant VoteService
+  participant Database
+  User->>VoteService: voteComment(commentId, userId, vote)
+  activate VoteService
+  VoteService->>Database: CheckVotePermissions(commentId, userId)
+  activate Database
+  alt authorized
+    Database-->>VoteService: Authorized
+    VoteService->>Database: RecordVote(commentId, userId, vote)
+    alt success
+      Database-->>VoteService: VoteRecordedSuccess
+      VoteService-->>User: VoteSuccess
+    else failure (e.g., database error)
+      Database-->>VoteService: VoteRecordFailure
+      VoteService-->>User: VoteFailure
+    end
+  else unauthorized
+    Database-->>VoteService: Unauthorized
+    VoteService-->>User: UnauthorizedError
+  end
+  deactivate Database
+  deactivate VoteService
+```
 
-## Bookmark Post
+## Bookmark Comment
+?
 
 
 # Quizzes
@@ -530,8 +530,57 @@ sequenceDiagram
 # Profile
 
 ## View Profile
-
+```mermaid
+sequenceDiagram
+  actor User
+  participant ProfileService
+  participant Database
+  User->>ProfileService: viewProfile(profileId, viewerId)
+  activate ProfileService
+  ProfileService->>Database: FetchProfileData(profileId)
+  activate Database
+  alt profile found
+    Database-->>ProfileService: ProfileData(profileId + visibility settings)
+    ProfileService->>ProfileService: CheckProfileVisibility(profileId, viewerId)
+    alt authorized to view
+      ProfileService-->>User: DisplayProfile(profile data)
+    else unauthorized to view
+      ProfileService-->>User: UnauthorizedError
+    end
+  else profile not found
+    Database-->>ProfileService: ProfileNotFound
+    deactivate Database
+    ProfileService-->>User: ProfileNotFoundError
+  end
+  deactivate ProfileService
+```
 ## Update Profile
+```mermaid
+sequenceDiagram
+  actor User
+  participant ProfileService
+  participant Database
+  User->>ProfileService: updateProfile(profileId, newProfileData, userId)
+  activate ProfileService
+  ProfileService->>Database: CheckUpdatePermissions(profileId, userId)
+  activate Database
+  alt authorized to update
+    Database-->>ProfileService: Authorized
+    ProfileService->>Database: UpdateProfileData(profileId, newProfileData)
+    alt update success
+      Database-->>ProfileService: UpdateSuccess
+      ProfileService-->>User: ProfileUpdateSuccess
+    else update failure (e.g., database error)
+      Database-->>ProfileService: UpdateFailure
+      ProfileService-->>User: ProfileUpdateFailure
+    end
+  else unauthorized
+    Database-->>ProfileService: UnauthorizedError
+    deactivate Database
+    ProfileService-->>User: UnauthorizedError
+  end
+  deactivate ProfileService
+```
 
 ## Follow Other Users
 

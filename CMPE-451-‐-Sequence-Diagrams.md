@@ -87,7 +87,7 @@ sequenceDiagram
   PostService->>Database: checkUserExists(userId)
   
   alt user exists
-    Database-->>ThreadService: Success
+    Database-->>PostService: Success
     PostService->>LexvoService: fetchLexvoData(searchQuery)
     PostService->>WordNetService: fetchWordNetData(searchQuery)
     
@@ -119,32 +119,32 @@ sequenceDiagram
 ```mermaid
     sequenceDiagram
   actor User
-  participant ThreadService
+  participant PostService
   participant Database
   
-  User->>ThreadService: createThread(userId, threadTitle, threadContent)
-  activate ThreadService
-  ThreadService->>Database: checkUserExists(userId)
+  User->>PostService: createPost(userId, threadTitle, threadContent)
+  activate PostService
+  PostService->>Database: checkUserExists(userId)
   activate Database
   
   alt user exists
-    Database-->>ThreadService: Success
-    ThreadService->>Database: createNewThread(userId, threadTitle, threadContent)
+    Database-->>PostService: Success
+    PostService->>Database: createNewPost(userId, postTitle, postContent)
     
-    alt thread creation successful
-      Database-->>ThreadService: Thread Created
-      ThreadService-->>User: Thread Created
-    else thread creation failed
-      Database-->>ThreadService: Error (Thread Not Created)
-      ThreadService-->>User: Thread Not Created
+    alt post creation successful
+      Database-->>PostService: Post Created
+      PostService-->>User: Post Created
+    else post creation failed
+      Database-->>PostService: Error (Post Not Created)
+      PostService-->>User: Post Not Created
     end
     
   else user not found
-    Database-->>ThreadService: Error (User Not Found)
-    ThreadService-->>User: User Not Found
+    Database-->>PostService: Error (User Not Found)
+    PostService-->>User: User Not Found
   end
   deactivate Database
-  deactivate ThreadService
+  deactivate PostService
 
 ```
 ## Delete Thread
@@ -152,131 +152,131 @@ sequenceDiagram
 ```mermaid
     sequenceDiagram
   actor User
-  participant ThreadService
+  participant PostService
   participant Database
   
-  User->>ThreadService: deleteThread(userId, threadId)
-  activate ThreadService
-  ThreadService->>Database: checkThreadOwnership(userId, threadId)
+  User->>PostService: deletePost(userId, postId)
+  activate PostService
+  PostService->>Database: checkPostOwnership(userId, postId)
   activate Database
   
-  alt thread belongs to user
-    Database-->>ThreadService: Success
-    ThreadService->>Database: deleteThread(threadId)
+  alt post belongs to user
+    Database-->>PostService: Success
+    PostService->>Database: deletePost(threadId)
     
     alt deletion successful
-      Database-->>ThreadService: Thread Deleted
-      ThreadService-->>User: Thread Deleted
+      Database-->>PostService: Post Deleted
+      PostService-->>User: Post Deleted
     else deletion failed
-      Database-->>ThreadService: Error (Thread Not Deleted)
-      ThreadService-->>User: Thread Not Deleted
+      Database-->>PostService: Error (Post Not Deleted)
+      PostService-->>User: Post Not Deleted
     end
     
-  else thread does not belong to user
-    Database-->>ThreadService: Error (Unauthorized)
-    ThreadService-->>User: Unauthorized
+  else post does not belong to user
+    Database-->>PostService: Error (Unauthorized)
+    PostService-->>User: Unauthorized
   end
   deactivate Database
-  deactivate ThreadService
+  deactivate PostService
 
 
 ```
 
-## Add Tags To Thread
+## Add Tags To Post
 ```mermaid
   sequenceDiagram
   actor User
-  participant ThreadService
+  participant PostService
   participant Database
   
-  User->>ThreadService: addTagsToThread(userId, threadId, tags)
-  activate ThreadService
-  ThreadService->>Database: checkThreadOwnership(userId, threadId)
+  User->>PostService: addTagsToPost(userId, postId, tags)
+  activate PostService
+  PostService->>Database: checkPostOwnership(userId, postId)
   activate Database
   
-  alt thread belongs to user
-    Database-->>ThreadService: Success
-    ThreadService->>Database: addTags(threadId, tags)
+  alt post belongs to user
+    Database-->>PostService: Success
+    PostService->>Database: addTags(postId, tags)
     
     alt tags added successfully
-      Database-->>ThreadService: Tags Added
-      ThreadService-->>User: Tags Added Successfully
+      Database-->>PostService: Tags Added
+      PostService-->>User: Tags Added Successfully
     else tags addition failed
-      Database-->>ThreadService: Error (Tags Not Added)
-      ThreadService-->>User: Tags Not Added
+      Database-->>PostService: Error (Tags Not Added)
+      PostService-->>User: Tags Not Added
     end
     
-  else thread does not belong to user
-    Database-->>ThreadService: Error (Unauthorized)
-    ThreadService-->>User: Unauthorized
+  else post does not belong to user
+    Database-->>PostService: Error (Unauthorized)
+    PostService-->>User: Unauthorized
   end
   deactivate Database
-  deactivate ThreadService
+  deactivate PostService
 ```
 
-## Remove Tags To Thread
+## Remove Tags From Post
 ```mermaid
   sequenceDiagram
   actor User
-  participant ThreadService
+  participant PostService
   participant Database
   
-  User->>ThreadService: removeTagsFromThread(userId, threadId, tags)
-  activate ThreadService
-  ThreadService->>Database: checkThreadOwnership(userId, threadId)
+  User->>PostService: removeTagsFromPost(userId, postId, tags)
+  activate PostService
+  PostService->>Database: checkPostOwnership(userId, postId)
   activate Database
   
-  alt thread belongs to user
-    Database-->>ThreadService: Success
-    ThreadService->>Database: removeTags(threadId, tags)
+  alt post belongs to user
+    Database-->>PostService: Success
+    PostService->>Database: removeTags(postId, tags)
     
     alt tags removed successfully
-      Database-->>ThreadService: Tags Removed
-      ThreadService-->>User: Tags Removed Successfully
+      Database-->>PostService: Tags Removed
+      PostService-->>User: Tags Removed Successfully
     else tags removal failed
-      Database-->>ThreadService: Error (Tags Not Removed)
-      ThreadService-->>User: Tags Not Removed
+      Database-->>PostService: Error (Tags Not Removed)
+      PostService-->>User: Tags Not Removed
     end
     
-  else thread does not belong to user
-    Database-->>ThreadService: Error (Unauthorized)
-    ThreadService-->>User: Unauthorized
+  else post does not belong to user
+    Database-->>PostService: Error (Unauthorized)
+    PostService-->>User: Unauthorized
   end
   deactivate Database
-  deactivate ThreadService
+  deactivate PostService
 ```
 
 
-## Upvote/Downvote Thread
+## Upvote/Downvote Post
 ```mermaid
   sequenceDiagram
   actor User
-  participant ThreadService
+  participant PostService
   participant Database
   
-  User->>ThreadService: voteThread(userId, threadId, voteType)
-  activate ThreadService
-  ThreadService->>Database: checkThreadExists(threadId)
+  User->>PostService: votePost(userId, postId, voteType)
+  activate PostService
+  PostService->>Database: checkPostExists(postId)
   activate Database
   
-  alt thread exists
-    Database-->>ThreadService: Success
-    ThreadService->>Database: applyVote(userId, threadId, voteType)
+  alt post exists
+    Database-->>PostService: Success
+    PostService->>Database: applyVote(userId, postId, voteType)
     
     alt vote applied successfully
-      Database-->>ThreadService: Vote Applied
-      ThreadService-->>User: Vote Recorded
+      Database-->>PostService: Vote Applied
+      PostService-->>User: Vote Recorded
     else vote failed
-      Database-->>ThreadService: Error (Vote Failed)
-      ThreadService-->>User: Vote Failed
+      Database-->>PostService: Error (Vote Failed)
+      PostService-->>User: Vote Failed
     end
     
-  else thread does not exist
-    Database-->>ThreadService: Error (Thread Not Found)
-    ThreadService-->>User: Thread Not Found
+  else post does not exist
+    Database-->>PostService: Error (Thread Not Found)
+    PostService-->>User: Post Not Found
   end
   deactivate Database
-  deactivate ThreadService
+  deactivate PostService
 ```
 
 

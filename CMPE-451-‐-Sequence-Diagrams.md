@@ -72,46 +72,46 @@ sequenceDiagram
 
 ## View Feed
 
-# Thread (Forum)
+# Post
 
-## Search Thread
+## Search Post
 ```mermaid
 sequenceDiagram
   actor User
-  participant ThreadService
+  participant PostService
   participant Database
   participant LexvoService
   participant WordNetService
   
-  User->>ThreadService: searchThread(userId, searchQuery)
-  ThreadService->>Database: checkUserExists(userId)
+  User->>PostService: searchPost(userId, searchQuery)
+  PostService->>Database: checkUserExists(userId)
   
   alt user exists
     Database-->>ThreadService: Success
-    ThreadService->>LexvoService: fetchLexvoData(searchQuery)
-    ThreadService->>WordNetService: fetchWordNetData(searchQuery)
+    PostService->>LexvoService: fetchLexvoData(searchQuery)
+    PostService->>WordNetService: fetchWordNetData(searchQuery)
     
     alt Lexvo and WordNet responses received
-      LexvoService-->>ThreadService: lexvoData
-      WordNetService-->>ThreadService: wordNetData
+      LexvoService-->>PostService: lexvoData
+      WordNetService-->>PostService: wordNetData
       ThreadService->>Database: queryThreads(lexvoData, wordNetData)
       
       alt relevant threads found
-        Database-->>ThreadService: relevantThreads
-        ThreadService-->>User: Display relevantThreads
+        Database-->>PostService: relevantPosts
+        PostService-->>User: Display relevantPosts
         
       else no threads found
-        Database-->>ThreadService: No threads found
-        ThreadService-->>User: No relevant threads found
+        Database-->>PostService: No posts found
+        PostService-->>User: No relevant posts found
       end
       
     else error in semantic search
-      ThreadService-->>User: Error in semantic search
+      PostService-->>User: Error in semantic search
     end
     
   else user not found
-    Database-->>ThreadService: User Not Found
-    ThreadService-->>User: User Not Found
+    Database-->>PostService: User Not Found
+    PostService-->>User: User Not Found
   end
 
 ```

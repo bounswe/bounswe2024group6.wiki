@@ -31,8 +31,15 @@
 
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
-| Attended the first meeting.        |                        |   120 mins       |
-| Contributed on-functional requirements |                    |   15 mins.        |
+| Attended the weekly meeting.        |                        |   60 mins       |
+| Contributed on-functional requirements |                    |   15 mins        |
+
+
+### Week 2: October 8
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Attended the first meeting.        |                        |   60 mins       |
+| Drawed Sequence Diagrams on Posts and Quizzes |                    |   120 mins        |
 
 ## KAAN YOLCU's Weekly Personal Effort Journal at 352
 <details>

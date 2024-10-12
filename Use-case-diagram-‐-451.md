@@ -46,4 +46,5 @@ The use case diagram showcases the system architecture divided into three main s
 The diagram effectively captures how different user roles interact with the system. Guests have their access limited to browsing and viewing content, while registered users can participate more actively by creating, posting, and managing content. Admins hold the highest level of control, with the ability to delete or ban as necessary across all subsystems.
 
 
-![373877529-3c0bacc9-2255-43d4-9cd8-bc6bdc6e650d](https://github.com/user-attachments/assets/6f982d7d-eabc-4437-bf66-32856747bc51)
+![CMPE 451 Use Case Diagram-Page-1 drawio](https://github.com/user-attachments/assets/a89ea466-c868-407d-b5b2-6429b5344c0a)
+

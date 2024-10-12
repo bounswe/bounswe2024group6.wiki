@@ -32,16 +32,16 @@ sequenceDiagram
   activate Database
   
   alt success
-    Database-->>AuthService: <200, userData>
+    Database-->>AuthService: UserData
     AuthService->>TokenService: Generate JWT (userData)
     activate TokenService
     TokenService-->>AuthService: JWT
     deactivate TokenService
-    AuthService-->>User: <200, JWT>
+    AuthService-->>User: Success<JWT>
   else failure
     Database-->>AuthService: no match
     deactivate Database
-    AuthService-->>User: <401, "Unauthorized">
+    AuthService-->>User: UnauthorizedError
   end
   
   deactivate AuthService
@@ -59,18 +59,58 @@ sequenceDiagram
   alt JWT is valid
     AuthService->>Database: Invalidate Token
     activate Database
-    Database-->>AuthService: <200, Token invalidated>
+    Database-->>AuthService: TokenInvalidatedMessage
     deactivate Database
-    AuthService-->>User: <200, "Logged out">
+    AuthService-->>User: Success
   else JWT is invalid/expired
-    AuthService-->>User: <401, "Unauthorized">
+    AuthService-->>User: UnauthorizedError
   end
   
   deactivate AuthService
 ```
 # Feed
 
-## View Feed
+## Quiz Feed
+```mermaid
+sequenceDiagram
+  actor User
+  participant QuizFeedService
+  participant Database
+  User->>QuizFeedService: viewQuizFeed(userId, userLevel)
+  activate QuizFeedService
+  QuizFeedService->>Database: FetchQuizzesByLevel(userLevel)
+  activate Database
+  alt quizzes found
+    Database-->>QuizFeedService: QuizzesList
+    QuizFeedService-->>User: DisplayQuizFeed(quizzes list)
+  else no quizzes found
+    Database-->>QuizFeedService: NoQuizzesFound
+    deactivate Database
+    QuizFeedService-->>User: DisplayEmptyFeedMessage
+  end
+  deactivate QuizFeedService
+```
+
+## Forum Feed
+```mermaid
+sequenceDiagram
+  actor User
+  participant ForumFeedService
+  participant Database
+  User->>ForumFeedService: viewForumFeed(userId)
+  activate ForumFeedService
+  ForumFeedService->>Database: FetchFollowedUsersPosts(userId)
+  activate Database
+  Database-->>ForumFeedService: FollowedUsersPosts
+  deactivate Database
+  ForumFeedService->>Database: FetchGeneralPosts()
+  activate Database
+  Database-->>ForumFeedService: GeneralPosts
+  deactivate Database
+  ForumFeedService->>ForumFeedService: ApplyRankingAlgorithm(followedUsersOnTop)
+  ForumFeedService-->>User: DisplayForumFeed(ranked posts)
+  deactivate ForumFeedService
+```
 
 # Post
 
@@ -583,5 +623,43 @@ sequenceDiagram
 ```
 
 ## Follow Other Users
+```mermaid
+sequenceDiagram
+  actor User
+  participant FollowService
+  participant Database
+  User->>FollowService: followUser(followerId, followeeId)
+  activate FollowService
+  FollowService->>Database: RecordFollow(followerId, followeeId)
+  activate Database
+  alt follow success
+    Database-->>FollowService: FollowSuccess
+    FollowService-->>User: FollowSuccess
+  else follow failure (e.g., database error)
+    Database-->>FollowService: FollowFailure
+    FollowService-->>User: FollowFailure
+  end
+  deactivate Database
+  deactivate FollowService
+```
 
 ## Unfollow Other Users
+```mermaid
+sequenceDiagram
+  actor User
+  participant FollowService
+  participant Database
+  User->>FollowService: unfollowUser(followerId, followeeId)
+  activate FollowService
+  FollowService->>Database: RemoveFollow(followerId, followeeId)
+  activate Database
+  alt unfollow success
+    Database-->>FollowService: UnfollowSuccess
+    FollowService-->>User: UnfollowSuccess
+  else unfollow failure (e.g., database error)
+    Database-->>FollowService: UnfollowFailure
+    FollowService-->>User: UnfollowFailure
+  end
+  deactivate Database
+  deactivate FollowService
+```

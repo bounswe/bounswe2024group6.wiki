@@ -32,7 +32,7 @@
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 | Attended the weekly meeting.        |                        |   60 mins       |
-| Contributed on-functional requirements |                    |   15 mins        |
+| Contributed on-functional requirements | [Issue 271](https://github.com/bounswe/bounswe2024group6/issues/271)                 |   15 mins        |
 
 
 ### Week 2: October 8

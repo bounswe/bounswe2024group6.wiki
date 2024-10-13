@@ -121,7 +121,6 @@ sequenceDiagram
   participant PostService
   participant Database
   participant LexvoService
-  participant WordNetService
   
   User->>PostService: searchPost(userId, searchQuery)
   PostService->>Database: checkUserExists(userId)
@@ -129,12 +128,10 @@ sequenceDiagram
   alt user exists
     Database-->>PostService: Success
     PostService->>LexvoService: fetchLexvoData(searchQuery)
-    PostService->>WordNetService: fetchWordNetData(searchQuery)
     
-    alt Lexvo and WordNet responses received
+    alt Lexvo responses received
       LexvoService-->>PostService: lexvoData
-      WordNetService-->>PostService: wordNetData
-      ThreadService->>Database: queryThreads(lexvoData, wordNetData)
+      PostService->>Database: queryThreads(lexvoData)
       
       alt relevant threads found
         Database-->>PostService: relevantPosts

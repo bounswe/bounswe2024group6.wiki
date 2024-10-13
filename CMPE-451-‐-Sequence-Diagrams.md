@@ -76,19 +76,28 @@ sequenceDiagram
   actor User
   participant QuizFeedService
   participant Database
-  User->>QuizFeedService: viewQuizFeed(userId, userLevel)
+  User->>QuizFeedService: viewQuizFeed(userId)
   activate QuizFeedService
+  
+  QuizFeedService->>Database: FetchRecentQuizResults(userId)
+  activate Database
+  Database-->>QuizFeedService: RecentQuizResults
+  deactivate Database
+
+  QuizFeedService->>Database: FetchFollowedUsers(userId)
+  activate Database
+  Database-->>QuizFeedService: FollowedUsersList
+  deactivate Database
+  
   QuizFeedService->>Database: FetchQuizzesByLevel(userLevel)
   activate Database
-  alt quizzes found
-    Database-->>QuizFeedService: QuizzesList
-    QuizFeedService-->>User: DisplayQuizFeed(quizzes list)
-  else no quizzes found
-    Database-->>QuizFeedService: NoQuizzesFound
-    deactivate Database
-    QuizFeedService-->>User: DisplayEmptyFeedMessage
-  end
+  Database-->>QuizFeedService: QuizzesList
+  deactivate Database
+
+  QuizFeedService->>QuizFeedService: ProcessQuizFeed(RecentQuizResults, FollowedUsersList, QuizzesList)
+  QuizFeedService-->>User: DisplayQuizFeed(customized quizzes)
   deactivate QuizFeedService
+
 ```
 
 ## Forum Feed
@@ -133,11 +142,11 @@ sequenceDiagram
       LexvoService-->>PostService: lexvoData
       PostService->>Database: queryPosts(lexvoData)
       
-      alt relevant threads found
+      alt relevant posts found
         Database-->>PostService: relevantPosts
         PostService-->>User: Display relevantPosts
         
-      else no threads found
+      else no posts found
         Database-->>PostService: No posts found
         PostService-->>User: No relevant posts found
       end
@@ -159,7 +168,7 @@ sequenceDiagram
   participant PostService
   participant Database
   
-  User->>PostService: createPost(userId, threadTitle, threadContent)
+  User->>PostService: createPost(userId, postTitle, postContent)
   activate PostService
   PostService->>Database: checkUserExists(userId)
   activate Database
@@ -184,11 +193,11 @@ sequenceDiagram
   deactivate PostService
 
 ```
-## Delete Post
+## Delete Post (Only Admin)
 
 ```mermaid
     sequenceDiagram
-  actor User
+  actor Admin
   participant PostService
   participant Database
   
@@ -199,7 +208,7 @@ sequenceDiagram
   
   alt post belongs to user
     Database-->>PostService: Success
-    PostService->>Database: deletePost(threadId)
+    PostService->>Database: deletePost(postId)
     
     alt deletion successful
       Database-->>PostService: Post Deleted
@@ -284,7 +293,7 @@ sequenceDiagram
 ```
 
 
-## Upvote/Downvote Post
+## Like/Unlike Post
 ```mermaid
   sequenceDiagram
   actor User
@@ -309,7 +318,7 @@ sequenceDiagram
     end
     
   else post does not exist
-    Database-->>PostService: Error (Thread Not Found)
+    Database-->>PostService: Error (Post Not Found)
     PostService-->>User: Post Not Found
   end
   deactivate Database
@@ -326,9 +335,9 @@ sequenceDiagram
   actor User
   participant CommentService
   participant Database
-  User->> CommentService: createComment(title, content, userId)
+  User->> CommentService: createComment(content, userId, postId)
   activate CommentService
-  CommentService->>Database: StoreComment(title, content, userId)
+  CommentService->>Database: StoreComment(content, userId, postId)
   activate Database
   alt success
     Database-->>CommentService: Success(commentId)
@@ -363,7 +372,7 @@ sequenceDiagram
   end
 ```
 
-## Upvote/Downvote Comment
+## Like/Unlike Comment
 ```mermaid
 sequenceDiagram
   actor User
@@ -410,10 +419,14 @@ sequenceDiagram
   
   alt user has permissions
     Database-->>QuizService: Success
-    QuizService->>LexvoService: fetchAnswerOptions(questionType, question)
-    LexvoService-->>QuizService: answerOptions
-    QuizService->>Database: addQuestionToQuiz(userId, quizTitle, answerOptions)
-    Database-->>QuizService: Question Added
+    
+    loop Add Questions
+      QuizService->>LexvoService: fetchAnswerOptions(questionType, question)
+      LexvoService-->>QuizService: answerOptions
+      QuizService->>Database: addQuestionToQuiz(userId, quizTitle, answerOptions)
+      Database-->>QuizService: Question Added
+    end
+    
     QuizService-->>User: Quiz Created Successfully
     
   else user lacks permissions
@@ -430,31 +443,34 @@ sequenceDiagram
   participant QuizService
   participant Database
   
-  User->>QuizService: solveQuiz(userId, quizId, answers)
+  User->>QuizService: solveQuiz(userId, quizId)
   QuizService->>Database: getQuiz(quizId)
   
   alt quiz exists
     Database-->>QuizService: quizData
-    QuizService->>QuizService: validateAnswers(quizData, answers)
-    
-    QuizService->>QuizService: calculateScore(quizData, answers)
-    QuizService-->>QuizService: score
-    
-    alt answers are sufficient to pass
-      QuizService->>Database: saveQuizResult(userId, quizId, score)
-      Database-->>QuizService: Result Saved
-      QuizService-->>User: Quiz Passed with score
-      
-    else answers are insufficient to pass
-      QuizService->>Database: saveQuizResult(userId, quizId, score)
-      Database-->>QuizService: Result Saved
-      QuizService-->>User: Quiz Failed with score
+
+    loop Answer Questions
+      User->>QuizService: submitAnswer(questionId, answer)
+
+      alt user cancels quiz
+        QuizService-->>User: Quiz Aborted
+        note right of QuizService: End of quiz session
+      else continue answering
+        QuizService->>QuizService: collectAnswers(answer)
+      end
     end
-    
-  else quiz does not exist
+
+    QuizService->>QuizService: calculateResult(collectedAnswers)
+    QuizService->>Database: saveQuizResult(userId, quizId, result)
+    Database-->>QuizService: Result Saved
+    QuizService-->>User: Quiz Completed with Result
+  end
+  
+  alt quiz does not exist
     Database-->>QuizService: Quiz Not Found
     QuizService-->>User: Quiz Not Found
   end
+
 
 ```
 
@@ -479,50 +495,7 @@ sequenceDiagram
     QuizService-->>Admin: Permission Denied
   end
 ```
-## Add a Quiz to the Favourites
-```mermaid
-sequenceDiagram
-  actor User
-  participant QuizService
-  participant Database
-  
-  User->>QuizService: addQuizToFavourites(userId, quizId)
-  QuizService->>Database: checkIfQuizExists(quizId)
-  
-  alt quiz exists
-    Database-->>QuizService: Quiz Found
-    QuizService->>Database: addQuizToFavourites(userId, quizId)
-    Database-->>QuizService: Quiz Added to Favourites
-    QuizService-->>User: Quiz Added to Favourites Successfully
-    
-  else quiz does not exist
-    Database-->>QuizService: Quiz Not Found
-    QuizService-->>User: Quiz Not Found
-  end
 
-```
-## Remove a Quiz from the Favourites
-```mermaid
-sequenceDiagram
-  actor User
-  participant QuizService
-  participant Database
-  
-  User->>QuizService: removeQuizFromFavourites(userId, quizId)
-  QuizService->>Database: checkIfFavouriteQuizExists(userId, quizId)
-  
-  alt quiz is in favourites
-    Database-->>QuizService: Quiz Found in Favourites
-    QuizService->>Database: removeQuizFromFavourites(userId, quizId)
-    Database-->>QuizService: Quiz Removed from Favourites
-    QuizService-->>User: Quiz Removed from Favourites Successfully
-    
-  else quiz is not in favourites
-    Database-->>QuizService: Quiz Not Found in Favourites
-    QuizService-->>User: Quiz Not in Favourites
-  end
-
-```
 ## Search Quizzes
 ```mermaid
 sequenceDiagram
@@ -556,14 +529,38 @@ sequenceDiagram
   alt quiz exists
     Database-->>QuizService: Quiz Found
     QuizService->>Database: bookmarkQuiz(userId, quizId)
-    Database-->>QuizService: Quiz Added to Favourites
-    QuizService-->>User: Quiz Added to Favourites Successfully
+    Database-->>QuizService: Quiz Added to Bookmarks
+    QuizService-->>User: Quiz Added to Bookmarks Successfully
     
   else quiz does not exist
     Database-->>QuizService: Quiz Not Found
     QuizService-->>User: Quiz Not Found
   end
 ```
+
+## Remove Quiz from Bookmarks
+```mermaid
+sequenceDiagram
+  actor User
+  participant QuizService
+  participant Database
+  
+  User->>QuizService: removeQuizFromBookmarks(userId, quizId)
+  QuizService->>Database: checkIfBookmarkExists(userId, quizId)
+  
+  alt quiz is in bookmarks
+    Database-->>QuizService: Quiz Found in Bookmarks
+    QuizService->>Database: removeQuizFromBookmarks(userId, quizId)
+    Database-->>QuizService: Quiz Removed from Bookmarks
+    QuizService-->>User: Quiz Removed from Bookmarks Successfully
+    
+  else quiz is not in bookmarks
+    Database-->>QuizService: Quiz Not Found in Bookmarks
+    QuizService-->>User: Quiz Not in Bookmarks
+  end
+
+```
+
 # Profile
 
 ## View Profile

@@ -401,7 +401,26 @@ sequenceDiagram
 ```
 
 ## Bookmark Comment
-?
+```mermaid
+sequenceDiagram
+  actor User
+  participant CommentService
+  participant Database
+  
+  User->>CommentService: bookmarkComment(userId, commentId)
+  CommentService->>Database: checkIfCommentExists(commentId)
+  
+  alt comment exists
+    Database-->>CommentService: Comment Found
+    CommentService->>Database: bookmarkComment(userId, commentId)
+    Database-->>CommentService: Comment Added to Bookmarks
+    CommentService-->>User: Comment Added to Bookmarks Successfully
+    
+  else comment does not exist
+    Database-->>CommentService: Comment Not Found
+    CommentService-->>User: Comment Not Found
+  end
+```
 
 
 # Quizzes

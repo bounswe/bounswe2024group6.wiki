@@ -131,7 +131,7 @@ sequenceDiagram
     
     alt Lexvo responses received
       LexvoService-->>PostService: lexvoData
-      PostService->>Database: queryThreads(lexvoData)
+      PostService->>Database: queryPosts(lexvoData)
       
       alt relevant threads found
         Database-->>PostService: relevantPosts

@@ -35,7 +35,7 @@
 | Contributed on-functional requirements | [Issue 271](https://github.com/bounswe/bounswe2024group6/issues/271)                 |   15 mins        |
 
 
-### Week 2: October 8 - October 14
+### Week 3: October 8 - October 14
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 | Drawed Sequence Diagrams on Posts and Quizzes | [Issue 281](https://github.com/bounswe/bounswe2024group6/issues/281)                |   90 mins        |

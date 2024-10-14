@@ -25,4 +25,6 @@ Linda is an experienced English teacher with a master’s degree in English Lite
 * 1.3.2.2 - Logged-in users shall have their feeds customized.
 * 1.1.3.2 - Admins shall be able to ban users.
 * 1.3.3.3 - Admins shall be able to delete any post.
-* 1.3.1.2 - Guests(and therefore admins) shall be able to view the posts under a forum thread.
+* 1.3.1.2 - Guests shall be able to view the comments under a forum post.
+* 1.3.2.1 - Logged-in users shall be able to do everything that a guest can.
+* 1.3.3.1 - Admins shall be able to do everything that a logged-in user can.

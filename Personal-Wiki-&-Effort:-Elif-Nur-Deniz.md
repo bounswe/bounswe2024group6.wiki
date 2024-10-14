@@ -36,6 +36,13 @@ I'm a 4rd grade student in Boğaziçi University. I am very passionate about my 
 
 ### Week 3: October 7 - October 13
 1. Joined the lab session and reviewed use-case diagrams together with the team.
+2. Joined the weekly meetings and created notes for it. 
+3. Reviewed sequence and class diagrams, mobile and web mockups with the team.
+4. Discussed about additional features for the project.
+5. Added profile page mockups and login-register page mockups. Reviewed the rest of the mockups and compared them all with mobile mockups. 
+
+### Week 4: October 14 - October 20
+1. Reviewed and edited user scenarios. Decided to replace the illustrations with mockups.
 
 
 ##

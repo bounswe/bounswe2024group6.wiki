@@ -21,5 +21,6 @@ Abraham is an intermediate-level English language learner who learned about the 
 
 * 1.1.2.12 - Logged-in Users shall be able to search for other users using their nicknames.
 * 1.1.2.15 - Logged-in Users shall be able to follow other users.
-* 1.3.1.1 - Guests(and therefore logged-in users) shall be able to view the forum feed.
+* 1.3.1.1 - Guests shall be able to view the forum feed.
+* 1.3.2.1 - Logged-in users shall be able to do everything that a guest can.
 * 1.3.2.2 - Logged-in users shall have their feeds customized.

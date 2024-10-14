@@ -41,7 +41,7 @@
 | Drawed Sequence Diagrams on Posts and Quizzes | [Issue 281](https://github.com/bounswe/bounswe2024group6/issues/281)                |   90 mins        |
 | Made a research about Lexvo and Wordnet | [Issue 277](https://github.com/bounswe/bounswe2024group6/issues/277)                        |   120 mins         |
 | Created a project plan until milestone 1| [Issue 285](https://github.com/bounswe/bounswe2024group6/issues/285)                       |
-60 mins |
+60 mins                                  |
 
 
 

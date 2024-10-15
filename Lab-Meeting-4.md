@@ -37,3 +37,6 @@
 | Front-end Application Setup | Yunus Emre Özdemir      | 19 October 2024 | [Issue #294](https://github.com/bounswe/bounswe2024group6/issues/294) |
 | Clear Obsolete Branches | Aras Taşçı      | 15 October 2024 | [Issue #296](https://github.com/bounswe/bounswe2024group6/issues/296) |
 | Checking the wiki for Inconsistencies | Elif Nur Deniz & Yağız Güldal      | 16 October 2024 | [Issue #297](https://github.com/bounswe/bounswe2024group6/issues/297) |
+| Front-end Customer Presentation Prep | Ali Tarık Şahin & Elif Nur Deniz & Yunus Emre Özdemir | 20 October 2024| [Issue #299](https://github.com/bounswe/bounswe2024group6/issues/299)|
+| Mobile Customer Presentation Prep | Yağız Güldal & Anıl Köse & Ahmet Oğuz Engin | 20 October 2024 | [Issue #300](https://github.com/bounswe/bounswe2024group6/issues/300)| 
+| Back-end Customer Presentation Prep | Aras Taşçı & Halil Özkan & Oktay Özel & Kaan Yolcu | 20 October 2024| [Issue #301](https://github.com/bounswe/bounswe2024group6/issues/301)| 

@@ -23,11 +23,12 @@
 ## 🎯 Lab Objectives
 
 In this section, write a brief description of the objectives for this lab, including the requested deliverables and other tasks.
-* Planning for the 1st milestone deadline, and creating issues.
-* Finalizing a project plan
-* Finalizing scenario mockups
-* Finalizing Sequence Diagrams
-* Create a lab report under your wikis reporting what you've done in this lab.
+* Start design documents, if not started, with considerable progress:
+  - Class diagram
+  - Use case diagram
+  - Sequence diagrams
+* Plan for the presentation next week
+* Prepare a lab report documenting what’s done during the lab on Wiki
 ## 💬 Discussion Summary
 
 * Assigned tasks regarding first milestone for backend, frontend and mobile crews.

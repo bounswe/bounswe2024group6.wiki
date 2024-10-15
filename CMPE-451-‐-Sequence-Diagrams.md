@@ -196,26 +196,34 @@ sequenceDiagram
 ## Delete Post (Only Admin)
 
 ```mermaid
-    sequenceDiagram
-  actor Admin
+
+sequenceDiagram
+  actor User
   participant PostService
   participant Database
-  
-  Admin->>PostService: deletePost(userId, postId)
+
+  User->>PostService: deletePost(userId, postId)
   activate PostService
-  PostService->>Database: deletePost(postId)
+  PostService->>Database: verifyAdmin(userId)
   activate Database
+  
+  alt user is an admin
+    Database-->>PostService: Admin Verified
+    PostService->>Database: deletePost(postId)
     alt deletion successful
       Database-->>PostService: Post Deleted
-      PostService-->> Admin: Post Deleted
+      PostService-->>User: Post Deleted
     else deletion failed
       Database-->>PostService: Error (Post Not Deleted)
-      PostService-->> Admin: Post Not Deleted
+      PostService-->>User: Post Not Deleted
     end
-    
+  else user is not an admin
+    Database-->>PostService: Error (Not Authorized)
+    PostService-->>User: Not Authorized
+  end
+  
   deactivate Database
   deactivate PostService
-
 
 ```
 

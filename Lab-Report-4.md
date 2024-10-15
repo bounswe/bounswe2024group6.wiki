@@ -50,7 +50,7 @@ In this section, write a brief description of the objectives for this lab, inclu
 
 **Deliverable 1:** 
 * [Frontend Mockups](https://github.com/bounswe/bounswe2024group6/wiki/Front%E2%80%90End-Mockups-First-Drafts)
-* [Mobile Mockups](https://drive.google.com/file/d/1xshwlrnt6A8Pwo946_FZgWUQ5Uq-Orbp/view?usp=share_link)
+* [Mobile Mockups](https://github.com/bounswe/bounswe2024group6/wiki/Mobile-Mockups)
 * [Sequence Diagram](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-%E2%80%90-Sequence-Diagrams/c6f25ab1c545cbf548a0c568ef52c5658cbc76ca)
 
 

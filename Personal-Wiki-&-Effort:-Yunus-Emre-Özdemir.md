@@ -1,13 +1,13 @@
-<img src="https://github.com/bounswe/bounswe2024group6/assets/47982397/e715800b-2a62-4769-8266-6efe29404739" width=25% />
+<img src="https://github.com/user-attachments/assets/a0c5112d-b1c6-4486-8dcf-413cd320de95" width=25% />
 
 ## About
-I am a junior Computer Engineering student at Boğaziçi University, currently interested in data engineering and web application development.
+I am a senior Computer Engineering student at Boğaziçi University, currently interested in web application development.
 
 ## Skills
-* Python, Java, C, C++, JavaScript
+* Java, Python, TypeScript, C, C++
+* Experience in full-stack web development, mainly React, Node.js and Next.js.
 * Some education and practice on the fundamentals of Machine Learning, Deep Learning, Natural Language Processing, Computer Vision.
 * Experience in model training and serving for NLP & ASR tasks, mainly transcription, diarization, summarization and document classification.
-* Some experience in full-stack web development, mainly React, Node.js and Next.js.
 
 ## Hobbies
 * Photography
@@ -19,6 +19,35 @@ Email: emreozdemir@mail.com
 LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 
 ## Yunus Emre Özdemir's Weekly Personal Effort Journal
+
+### 451 Journal
+### Week 1: September 23 - September 29
+1. Joined the lab session.
+2. Archived the repository from CMPE352.
+3. Met with the new team members, reformed frontend, backend and mobile teams together.
+4. Discussed the project details with TA.
+
+### Week 2: September 30 - October 6
+1. Joined the lab session.
+2. Discussed the application specifics and went over our elicitation questions with the team and TA.
+3. Researched W3C standards and decided on Activity Streams 2.0 with Ali Tarık Şahin.
+4. Started the web mockups with the frontend team.
+5. Researched about component libraries and decided on Ant Design with the frontend team.
+
+### Week 3: October 7 - October 13
+1. Refactored class diagrams.
+2. Joined the weekly meeting.
+3. Went over use case, sequence, class diagrams and web, mobile mockups with the team.
+4. Refactored the web mockups with example data, added the browse page and different question types.
+
+### Week 4: October 14 - October 20
+1. Joined the lab session.
+2. Initialized the Frontend Application with TypeScript, Ant Design, Tailwind CSS, React Router and ESLint.
+
+<details>
+
+<summary>352 Journal</summary>
+
 ### Week 1 :  February 13 - February 19 
 1. Participated in the first meeting.
 2. Contributed to the discussion on the wiki's structure.
@@ -38,3 +67,4 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 3. Created the new meeting notes template.
 4. Updated the first three meeting's notes according to the new template.
 5. Did a research on Linked Data and SPARQL Semantic Queries and documented my research on the [Domain Analysis](https://github.com/bounswe/bounswe2024group6/wiki/Domain-Analysis) page under the Research section of the wiki.
+</details>

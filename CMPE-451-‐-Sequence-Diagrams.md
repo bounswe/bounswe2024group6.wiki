@@ -123,44 +123,6 @@ sequenceDiagram
 
 # Post
 
-## Search Post
-```mermaid
-sequenceDiagram
-  actor User
-  participant PostService
-  participant Database
-  participant LexvoService
-  
-  User->>PostService: searchPost(userId, searchQuery)
-  PostService->>Database: checkUserExists(userId)
-  
-  alt user exists
-    Database-->>PostService: Success
-    PostService->>LexvoService: fetchLexvoData(searchQuery)
-    
-    alt Lexvo responses received
-      LexvoService-->>PostService: lexvoData
-      PostService->>Database: queryPosts(lexvoData)
-      
-      alt relevant posts found
-        Database-->>PostService: relevantPosts
-        PostService-->>User: Display relevantPosts
-        
-      else no posts found
-        Database-->>PostService: No posts found
-        PostService-->>User: No relevant posts found
-      end
-      
-    else error in semantic search
-      PostService-->>User: Error in semantic search
-    end
-    
-  else user not found
-    Database-->>PostService: User Not Found
-    PostService-->>User: User Not Found
-  end
-
-```
 ## Create Post
 ```mermaid
     sequenceDiagram
@@ -514,26 +476,6 @@ sequenceDiagram
   end
 ```
 
-## Search Quizzes
-```mermaid
-sequenceDiagram
-  actor User
-  participant QuizService
-  participant Database
-  
-  User->>QuizService: searchQuizzes(userId, searchCriteria)
-  QuizService->>Database: fetchQuizzes(searchCriteria)
-  
-  alt quizzes found
-    Database-->>QuizService: quizList
-    QuizService-->>User: quizList
-    
-  else no quizzes found
-    Database-->>QuizService: No Quizzes Found
-    QuizService-->>User: No Quizzes Found
-  end
-```
-
 ## Bookmark Quiz
 ```mermaid
 sequenceDiagram
@@ -577,6 +519,60 @@ sequenceDiagram
     QuizService-->>User: Quiz Not in Bookmarks
   end
 
+```
+
+# Search
+
+## Search Quizzes and Posts
+
+```mermaid
+sequenceDiagram
+  actor User
+  participant SearchService
+  participant Database
+  participant LexvoService
+  
+  User->>SearchService: searchContent(userId, searchCriteria)
+  SearchService->>Database: checkUserExists(userId)
+  
+  alt user exists
+    Database-->>SearchService: User Found
+    
+    SearchService->>LexvoService: fetchLexvoData(searchCriteria)
+    
+    alt Lexvo responses received
+      LexvoService-->>SearchService: lexvoData
+      
+      par searchPosts
+        SearchService->>Database: queryPosts(lexvoData)
+        alt posts found
+          Database-->>SearchService: relevantPosts
+        else no posts found
+          Database-->>SearchService: No relevant posts
+        end
+      and searchQuizzes
+        SearchService->>Database: fetchQuizzes(lexvoData)
+        alt quizzes found
+          Database-->>SearchService: quizList
+        else no quizzes found
+          Database-->>SearchService: No quizzes found
+        end
+      end
+      
+      alt posts or quizzes found
+        SearchService-->>User: Display relevantPosts and quizList
+      else no content found
+        SearchService-->>User: No relevant content found
+      end
+    
+    else error in semantic search
+      SearchService-->>User: Error in semantic search
+    end
+    
+  else user not found
+    Database-->>SearchService: User Not Found
+    SearchService-->>User: User Not Found
+  end
 ```
 
 # Profile

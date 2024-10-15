@@ -22,22 +22,20 @@
 # Quizzes Page
 ## Quiz Feed
 ![image](https://github.com/user-attachments/assets/24881486-86ab-494d-820f-266c161bc36e)
-
-![image](https://github.com/user-attachments/assets/4f1947fc-f136-4b9a-a810-e20d36804bad)
 ## Details
-![image](https://github.com/user-attachments/assets/41c6ade0-5b06-425c-9029-8e23f5d0bc37)
+![image](https://github.com/user-attachments/assets/4f1947fc-f136-4b9a-a810-e20d36804bad)
 ## Type 1 Question
-![image](https://github.com/user-attachments/assets/0d9321a1-8a17-43b7-8f2a-f07d6ebde83a)
+![image](https://github.com/user-attachments/assets/41c6ade0-5b06-425c-9029-8e23f5d0bc37)
 ## Type 2 Question
-![image](https://github.com/user-attachments/assets/0ddcf6f8-88a8-42a6-8f6f-7c5b46f9cf87)
+![image](https://github.com/user-attachments/assets/0d9321a1-8a17-43b7-8f2a-f07d6ebde83a)
 ## Type 3 Question
-![image](https://github.com/user-attachments/assets/afbbbe47-dd1c-44c7-a747-968e72b17b69)
+![image](https://github.com/user-attachments/assets/0ddcf6f8-88a8-42a6-8f6f-7c5b46f9cf87)
 ## Results
-![image](https://github.com/user-attachments/assets/8f94b13d-ea6a-4ac4-beb3-bfa3ad5c9f52)
+![image](https://github.com/user-attachments/assets/afbbbe47-dd1c-44c7-a747-968e72b17b69)
 # Forum Pages
 ## Forum Feed
-![image](https://github.com/user-attachments/assets/feff4c6d-d51f-448d-9d51-4bf759164f59)
+![image](https://github.com/user-attachments/assets/8f94b13d-ea6a-4ac4-beb3-bfa3ad5c9f52)
 ## Post Details
-![image](https://github.com/user-attachments/assets/c2b85ceb-df70-4b37-b99c-7495e70509cb)
+![image](https://github.com/user-attachments/assets/feff4c6d-d51f-448d-9d51-4bf759164f59)
 ## Post Create
-![image](https://github.com/user-attachments/assets/0fa4c24d-65b0-41de-af0b-f4206dfa509c)
+![image](https://github.com/user-attachments/assets/c2b85ceb-df70-4b37-b99c-7495e70509cb)

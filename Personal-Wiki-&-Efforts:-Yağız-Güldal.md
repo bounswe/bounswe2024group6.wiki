@@ -42,3 +42,10 @@ Hi 👋 I am Yağız Güldal, a senior year Computer Engineering Student studyin
 | Updating the Use Case Diagram after team's feedback | [Issue #279](https://github.com/bounswe/bounswe2024group6/issues/279) | 90 mins |
 | Creating Mobile UI Mock-ups | [Issue #290](https://github.com/bounswe/bounswe2024group6/issues/290) | 300 mins |
 
+
+### Week 3: Oct 8
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Meeting Notes and Issue Creation | [Issue #298](https://github.com/bounswe/bounswe2024group6/issues/298) | 90 mins | 
+
+

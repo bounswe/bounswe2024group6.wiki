@@ -30,6 +30,10 @@
 ![image](https://github.com/user-attachments/assets/0d9321a1-8a17-43b7-8f2a-f07d6ebde83a)
 ## Type 3 Question
 ![image](https://github.com/user-attachments/assets/0ddcf6f8-88a8-42a6-8f6f-7c5b46f9cf87)
+# Quiz Creation
+![image](https://github.com/user-attachments/assets/b762c812-c684-4214-a7ec-a866100e8229)
+![image](https://github.com/user-attachments/assets/92b0c1ab-3f92-493d-ab91-1b45a282e7a9)
+![image](https://github.com/user-attachments/assets/0ce306cd-f191-4279-aa7d-701b50d1a235)
 ## Results
 ![image](https://github.com/user-attachments/assets/afbbbe47-dd1c-44c7-a747-968e72b17b69)
 # Forum Pages

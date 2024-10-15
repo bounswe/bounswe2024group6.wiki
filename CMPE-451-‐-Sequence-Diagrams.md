@@ -203,8 +203,8 @@ sequenceDiagram
   
   Admin->>PostService: deletePost(userId, postId)
   activate PostService
-    PostService->>Database: deletePost(postId)
-    
+  PostService->>Database: deletePost(postId)
+  activate Database
     alt deletion successful
       Database-->>PostService: Post Deleted
       PostService-->> Admin: Post Deleted

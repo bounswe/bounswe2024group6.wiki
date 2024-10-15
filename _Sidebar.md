@@ -34,7 +34,7 @@
 * [Elicitation Questions](https://github.com/bounswe/bounswe2024group6/wiki/Elicitation-Questions-CMPE-451)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2024group6/wiki/Use-case-diagram-%E2%80%90-451)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-%E2%80%90-Sequence-Diagrams)
-* [Mockups](./Front‐End-Mockups-First-Drafts)
+* [Front-End Mockups](./Front‐End-Mockups-First-Drafts)
 * [Mobile Mockups](https://github.com/bounswe/bounswe2024group6/wiki/Mobile-Mockups)
 * [User Scenario 1](./User-Scenario-1)
 * [User Scenario 2](./User-Scenario-2)

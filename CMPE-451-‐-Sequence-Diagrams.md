@@ -201,27 +201,18 @@ sequenceDiagram
   participant PostService
   participant Database
   
-  User->>PostService: deletePost(userId, postId)
+  Admin->>PostService: deletePost(userId, postId)
   activate PostService
-  PostService->>Database: checkPostOwnership(userId, postId)
-  activate Database
-  
-  alt post belongs to user
-    Database-->>PostService: Success
     PostService->>Database: deletePost(postId)
     
     alt deletion successful
       Database-->>PostService: Post Deleted
-      PostService-->>User: Post Deleted
+      PostService-->> Admin: Post Deleted
     else deletion failed
       Database-->>PostService: Error (Post Not Deleted)
-      PostService-->>User: Post Not Deleted
+      PostService-->> Admin: Post Not Deleted
     end
     
-  else post does not belong to user
-    Database-->>PostService: Error (Unauthorized)
-    PostService-->>User: Unauthorized
-  end
   deactivate Database
   deactivate PostService
 

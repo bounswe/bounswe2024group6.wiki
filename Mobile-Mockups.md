@@ -17,16 +17,33 @@
 
 # Quiz 
 ## Quiz Feed
+<img width="427" alt="Screenshot 2024-10-15 at 18 52 48" src="https://github.com/user-attachments/assets/52f4b6fa-469d-4198-b871-b71e5a9943fe">
 
 ## Quiz Creation 
+<img width="431" alt="Screenshot 2024-10-15 at 18 52 55" src="https://github.com/user-attachments/assets/500d5567-6ef9-4993-a2c6-c55602a3ce11">
+<img width="430" alt="Screenshot 2024-10-15 at 18 53 02" src="https://github.com/user-attachments/assets/6b3b634a-1266-495d-9d08-068cc521ec56">
+<img width="425" alt="Screenshot 2024-10-15 at 18 53 08" src="https://github.com/user-attachments/assets/2f6b56bd-3dec-4d25-b0e5-ded64819a7c6">
+
 
 ## Quiz Details
+<img width="432" alt="Screenshot 2024-10-15 at 18 53 16" src="https://github.com/user-attachments/assets/c377f0ae-db95-44ae-8e28-a6fab7a4b2dc">
+
+<img width="423" alt="Screenshot 2024-10-15 at 18 53 23" src="https://github.com/user-attachments/assets/b7feb4c2-7b93-4089-a0d1-b0ebbdaa0165">
+
 
 ## Edit Quiz Tags
+<img width="427" alt="Screenshot 2024-10-15 at 18 53 28" src="https://github.com/user-attachments/assets/824462a2-177f-4d43-9473-7812bad284c7">
+
 
 ## Quiz Questions
+<img width="424" alt="Screenshot 2024-10-15 at 18 53 37" src="https://github.com/user-attachments/assets/d95b6df9-6b78-4c19-b09b-1bf0
+<img width="435" alt="Screenshot 2024-10-15 at 18 53 42" src="https://github.com/user-attachments/assets/262d5f1d-2268-48ae-a5fe-409e6d41af24">
+<img width="428" alt="Screenshot 2024-10-15 at 18 53 48" src="https://github.com/user-attachments/assets/a53e2647-cfb8-430d-a745-9498be1ae2c6">
+
+f703a184">
 
 ## Quiz Results
+<img width="418" alt="Screenshot 2024-10-15 at 18 53 55" src="https://github.com/user-attachments/assets/0fefec5b-9f3e-4331-93c9-bb9654d79f16">
 
 # Forum
 ## Forum Feed

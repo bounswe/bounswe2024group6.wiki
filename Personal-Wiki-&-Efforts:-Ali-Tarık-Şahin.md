@@ -2,7 +2,7 @@
 
 
 ## About
-Hi 👋 I am Ali Tarik Şahin, a senior Computer Engineering Student studying @ Bogazici University. My recent areas of interest are frontend and backend development.
+Hi 👋 I am Ali Tarık Şahin, a senior Computer Engineering Student studying @ Bogazici University. My recent areas of interest are frontend and backend development.
 ## Skills
 - React, Next.js, Frontend Development, Node.js, Backend development
 
@@ -16,9 +16,18 @@ Hi 👋 I am Ali Tarik Şahin, a senior Computer Engineering Student studying @ 
 
 ## My Weekly Personal Effort Journal
 
-### Week 1: October 01 - February 08
+### Week 1: October 01 - October 08
 
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 | Research W3C Standards       |  [issue270](https://github.com/bounswe/bounswe2024group6/issues/270)                      |  3 hours     | 
+
+
+### Week 2: October 09 - October 17
+
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Frontend Mockups       |  [issue282](https://github.com/bounswe/bounswe2024group6/issues/282)                      |  3 hours     | 
+| Lab Report 4      |  [labreport4](https://github.com/bounswe/bounswe2024group6/wiki/Lab-Report-4)                      |  1 hour     | 
+| Improvements for the project      |  [issue292](https://github.com/bounswe/bounswe2024group6/issues/292)                      |  1 hour     |
 

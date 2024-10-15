@@ -45,7 +45,7 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 |-------------------------------------|-------------------------------------------|----------|
 | Created scenario mockups | [#288](https://github.com/bounswe/bounswe2024group6/issues/288) | 180 mins |
 | Updated the requirements | [#289](https://github.com/bounswe/bounswe2024group6/issues/289) | 30 mins |
-| Created and updated the sequence diagrams | [#281](https://github.com/bounswe/bounswe2024group6/issues/281) | 240 mins |
+| Created and updated the sequence diagrams | [#281](https://github.com/bounswe/bounswe2024group6/issues/281) | 210 mins |
 | Created mobile mockups with Yağız Güldal. | [#290](https://github.com/bounswe/bounswe2024group6/issues/290) | 300 mins |
 
 

@@ -79,7 +79,7 @@
 
 * 1.2.1.1 Guests shall be able to view the quiz feed.
 * 1.2.1.2 Guests shall be able to see quiz statistics and details.
-* 1.2.1.3 Guests shall be able to search for quizzes.
+* 1.2.1.3 Guests shall be able to use the search functionality to find quizzes.
 </details>
 
 <details>
@@ -115,7 +115,7 @@
 
 * 1.3.1.1 Guests shall be able to view the forum feed.
 * 1.3.1.2 Guests shall be able to view the comments under a forum post.
-* 1.3.1.3 Guests shall be able to search for forum posts.
+* 1.3.1.3 Guests shall be able to search use the search functionality to find forum posts.
 </details>
 
 <details>
@@ -171,7 +171,6 @@
 * 2.3.2 Private personal information of users (their email(s) and password) shall be concealed from other members
 * 2.3.3 The system should allow only strong passwords for user accounts, combining letters, numbers, and symbols
 * 2.3.4 The system will utilize the HTTPS protocol
-* 2.3.5 Unique and valid emails should be used. The system will ensure email validity by sending verification emails.
 </details>
 
 

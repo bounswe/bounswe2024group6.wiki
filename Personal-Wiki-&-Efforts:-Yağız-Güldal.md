@@ -32,11 +32,13 @@ Hi 👋 I am Yağız Güldal, a senior year Computer Engineering Student studyin
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 | Weekly Meeting Notes & Issue Creation | [Issue #273](https://github.com/bounswe/bounswe2024group6/issues/273) | 90 mins |
-| Creating the Use Case Diagram | [Issue #279](https://github.com/bounswe/bounswe2024group6/issues/279) | 90 mins | 
+| Creating the Use Case Diagram | [Issue #279](https://github.com/bounswe/bounswe2024group6/issues/279) | 180 mins | 
 
 ### Week 3: Oct 8
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 | Creating the scenario mock-ups | [Issue #288](https://github.com/bounswe/bounswe2024group6/issues/288) | 180 mins |
 | Updating the requirements | [Issue #289](https://github.com/bounswe/bounswe2024group6/issues/289) | 60 mins | 
-| Creating Mobile UI Mock-ups | [Issue #290](https://github.com/bounswe/bounswe2024group6/issues/290) | 210 mins |
+| Updating the Use Case Diagram after team's feedback | [Issue #279](https://github.com/bounswe/bounswe2024group6/issues/279) | 90 mins |
+| Creating Mobile UI Mock-ups | [Issue #290](https://github.com/bounswe/bounswe2024group6/issues/290) | 300 mins |
+

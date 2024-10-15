@@ -39,3 +39,4 @@ Hi 👋 I am Yağız Güldal, a senior year Computer Engineering Student studyin
 |-------------------------------------|-------------------------------------------|----------|
 | Creating the scenario mock-ups | [Issue #288](https://github.com/bounswe/bounswe2024group6/issues/288) | 180 mins |
 | Updating the requirements | [Issue #289](https://github.com/bounswe/bounswe2024group6/issues/289) | 60 mins | 
+| Creating Mobile UI Mock-ups | [Issue #290](https://github.com/bounswe/bounswe2024group6/issues/290) | 210 mins |

@@ -22,7 +22,8 @@
 ## Quiz Creation 
 <img width="431" alt="Screenshot 2024-10-15 at 18 52 55" src="https://github.com/user-attachments/assets/500d5567-6ef9-4993-a2c6-c55602a3ce11">
 <img width="430" alt="Screenshot 2024-10-15 at 18 53 02" src="https://github.com/user-attachments/assets/6b3b634a-1266-495d-9d08-068cc521ec56">
-<img width="425" alt="Screenshot 2024-10-15 at 18 53 08" src="https://github.com/user-attachments/assets/2f6b56bd-3dec-4d25-b0e5-ded64819a7c6">
+<img width="425" alt="Screenshot 2024-10-15 at 18 53 08" src="https://github.com/user-attachments/assets/10fe3601-a7eb-455f-a1b9-8ca4c34cdc42">
+
 
 
 ## Quiz Details
@@ -36,11 +37,10 @@
 
 
 ## Quiz Questions
-<img width="424" alt="Screenshot 2024-10-15 at 18 53 37" src="https://github.com/user-attachments/assets/d95b6df9-6b78-4c19-b09b-1bf0
-<img width="435" alt="Screenshot 2024-10-15 at 18 53 42" src="https://github.com/user-attachments/assets/262d5f1d-2268-48ae-a5fe-409e6d41af24">
-<img width="428" alt="Screenshot 2024-10-15 at 18 53 48" src="https://github.com/user-attachments/assets/a53e2647-cfb8-430d-a745-9498be1ae2c6">
+<img width="424" alt="Screenshot 2024-10-15 at 18 53 37" src="https://github.com/user-attachments/assets/e49f3f79-f625-4068-9c0b-41c12fd459bf">
+<img width="435" alt="Screenshot 2024-10-15 at 18 53 42" src="https://github.com/user-attachments/assets/8da57582-6c75-4181-83f0-b9163fcad875">
+<img width="428" alt="Screenshot 2024-10-15 at 18 53 48" src="https://github.com/user-attachments/assets/073f4dc0-6a0f-4774-99e7-57a0dc0544a4">
 
-f703a184">
 
 ## Quiz Results
 <img width="418" alt="Screenshot 2024-10-15 at 18 53 55" src="https://github.com/user-attachments/assets/0fefec5b-9f3e-4331-93c9-bb9654d79f16">

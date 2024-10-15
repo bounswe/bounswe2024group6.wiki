@@ -19,6 +19,8 @@
 ![image](https://github.com/user-attachments/assets/93061cc7-2541-4d2b-8009-943d68193429)
 # Search A Word
 ![image](https://github.com/user-attachments/assets/0fa4c24d-65b0-41de-af0b-f4206dfa509c)
+# Other Profiles
+![image](https://github.com/user-attachments/assets/9e0cc631-4ae1-43f9-8aa6-891c5c6458f3)
 # Quizzes Page
 ## Quiz Feed
 ![image](https://github.com/user-attachments/assets/24881486-86ab-494d-820f-266c161bc36e)

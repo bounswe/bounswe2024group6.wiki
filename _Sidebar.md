@@ -32,6 +32,7 @@
 ## 💻 451 Project
 * [Requirements](https://github.com/bounswe/bounswe2024group6/wiki/Requirements-%E2%80%90-451)
 * [Elicitation Questions](https://github.com/bounswe/bounswe2024group6/wiki/Elicitation-Questions-CMPE-451)
+* [Project Plan](https://github.com/bounswe/bounswe2024group6/wiki/General-Project-Plan)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2024group6/wiki/Use-case-diagram-%E2%80%90-451)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-%E2%80%90-Sequence-Diagrams)
 * [Front-End Mockups](./Front‐End-Mockups-First-Drafts)

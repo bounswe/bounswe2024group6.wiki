@@ -46,6 +46,7 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 3. Created the Navbar component and implemented it to all pages.
 4. Set up NextUI and removed Ant Design.
 5. Discussed and reached a branch and PR naming convention with my team members.
+6. Reviewed PRs from my team members.
 
 <details>
 

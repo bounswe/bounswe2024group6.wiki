@@ -43,6 +43,9 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 ### Week 4: October 14 - October 20
 1. Joined the lab session.
 2. Initialized the Frontend Application with TypeScript, Ant Design, Tailwind CSS, React Router and ESLint.
+3. Created the Navbar component and implemented it to all pages.
+4. Set up NextUI and removed Ant Design.
+5. Discussed and reached a branch and PR naming convention with my team members.
 
 <details>
 

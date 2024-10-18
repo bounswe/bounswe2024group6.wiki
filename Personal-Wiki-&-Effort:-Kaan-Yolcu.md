@@ -45,7 +45,7 @@
 ### Week 3: October 15 - October 22
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
-| Created the Project Plan until Milestone 3 using clic-up| [Issue 285](https://github.com/bounswe/bounswe2024group6/issues/285)                |   120 mins        |
+| Created the Project Plan until Milestone 3 using click-up| [Issue 285](https://github.com/bounswe/bounswe2024group6/issues/285)                |   120 mins        |
 
 
 ## KAAN YOLCU's Weekly Personal Effort Journal at 352

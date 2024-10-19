@@ -19,7 +19,9 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 - [LinkedIn](https://www.linkedin.com/in/arastasci/)
 - [GitHub](https://github.com/arastasci)
 
-## My Weekly Personal Effort Journal
+## My Weekly Personal Effort Journal from CMPE352
+
+<details>
 
 ### Week 1: February 13 - February 19
 
@@ -101,3 +103,4 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 |Sped up building page endpoint response time.| [#174](https://github.com/bounswe/bounswe2024group6/issues/174)| 2 hours|
 |Sped up the search query by 200%| [#176](https://github.com/bounswe/bounswe2024group6/issues/176)| 2 hours |
 |Sped up the searching functionality by storing possible search results in the database|[#247](https://github.com/bounswe/bounswe2024group6/issues/247)| 5 hours|
+<\details>

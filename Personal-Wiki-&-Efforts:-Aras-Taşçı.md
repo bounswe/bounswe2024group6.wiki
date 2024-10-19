@@ -45,7 +45,7 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 ### Week 3: October 15 - October 22
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
-| Switched the database from MySQL to PostgreSQL| [Issue 325](https://github.com/bounswe/bounswe2024group6/issues/325)                |  4-5 hours        |
+| Backend Dockerization, switched the database from MySQL to PostgreSQL| [Issue 325](https://github.com/bounswe/bounswe2024group6/issues/325)                |  4-5 hours        |
 
 
 ## My Weekly Personal Effort Journal from CMPE352

@@ -46,6 +46,8 @@
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 | Created the Project Plan until Milestone 3 using click-up| [Issue 285](https://github.com/bounswe/bounswe2024group6/issues/285)                |   120 mins        |
+| Switched from mysql to Postgres because of unending mysql errors and dockerized the backend| [Issue 285](https://github.com/bounswe/bounswe2024group6/issues/285)                |  240 mins        |
+
 
 
 ## KAAN YOLCU's Weekly Personal Effort Journal at 352

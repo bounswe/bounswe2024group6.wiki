@@ -9,7 +9,7 @@
 # Login Page
 ![image](https://github.com/user-attachments/assets/cf717956-60fa-47de-8a49-a8a47857f23b)
 
-# Registation
+# Registration
 ![image](https://github.com/user-attachments/assets/942e1803-a763-4be4-87a7-53afda2e13b5)
 
 # Search Screen

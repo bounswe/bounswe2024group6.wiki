@@ -19,6 +19,35 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 - [LinkedIn](https://www.linkedin.com/in/arastasci/)
 - [GitHub](https://github.com/arastasci)
 
+
+## My Weekly Personal Effort Journal (CMPE 451)
+### Week 1: Sep 24 - Sep 30
+
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Attended the first meeting.        |                        |   120 mins       |
+| Organized the Homepage | [#263](https://github.com/bounswe/bounswe2024group6/issues/263)                 |   15 mins        |
+
+### Week 2: October 1 - October 7 
+
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Attended the weekly meeting.        |                        |   2 hours |
+
+
+### Week 3: October 8 - October 14
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Created Class Diagrams | [#283](https://github.com/bounswe/bounswe2024group6/issues/283)                |   2 hours        |
+| Hosted Lab Meeting 3 | [#287](https://github.com/bounswe/bounswe2024group6/issues/287) | 2 hours |
+| Created a project plan until Milestone 1 | [#285](https://github.com/bounswe/bounswe2024group6/issues/285)| 1.5 hours|
+
+### Week 3: October 15 - October 22
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Switched the database from MySQL to PostgreSQL| [Issue 325](https://github.com/bounswe/bounswe2024group6/issues/325)                |  4-5 hours        |
+
+
 ## My Weekly Personal Effort Journal from CMPE352
 
 <details>

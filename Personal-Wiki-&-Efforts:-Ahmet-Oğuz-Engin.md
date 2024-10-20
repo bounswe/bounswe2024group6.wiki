@@ -49,7 +49,7 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 | Created mobile mockups with Yağız Güldal. | [#290](https://github.com/bounswe/bounswe2024group6/issues/290) | 300 mins |
 
 
-### Week 3: Oct 15
+### Week 4: Oct 15
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 | Took the weekly meeting notes and created the a wiki page.  | [#374](https://github.com/bounswe/bounswe2024group6/issues/374) | 60 mins |

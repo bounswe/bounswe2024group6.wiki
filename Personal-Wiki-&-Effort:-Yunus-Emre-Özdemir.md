@@ -49,6 +49,7 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 6. Reviewed PRs from my team members.
 7. Redesigned the Navbar with NextUI components.
 8. Created the Post Page with comments, updated the PostCard component to accommodate comments.
+9. Dockerized the Frontend and connected to the backend, solved issues in frontend and backend along the way.
 
 <details>
 

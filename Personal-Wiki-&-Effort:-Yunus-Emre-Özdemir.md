@@ -50,6 +50,7 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 7. Redesigned the Navbar with NextUI components.
 8. Created the Post Page with comments, updated the PostCard component to accommodate comments.
 9. Dockerized the Frontend and connected to the backend, solved issues in frontend and backend along the way.
+10. Deployed the application to DigitalOcean to test it and facilitate development.
 
 <details>
 
@@ -68,7 +69,7 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 ### Week 3 :  February 27 - March 4 
 1. Participated in the third meeting.
 
-### Week 4 :  February 5 - March 11 
+### Week 4 :  March 5 - March 11 
 1. Created my personal wiki page.
 2. Updated my personal favourite repository description.
 3. Created the new meeting notes template.

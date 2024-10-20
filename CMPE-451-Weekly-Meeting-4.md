@@ -21,7 +21,7 @@
 ## 📅 Agenda:
 * Planning for the First Customer Presentation
   * Front-end -> Implementations, deployment and the presentation details    
-  * Mobile -> Implementations, presentation use case planning
+  * Mobile -> Implementations and presentation use case planning
   * Backend -> Implementations
 * Communication between teams to finalize demo implementations
 

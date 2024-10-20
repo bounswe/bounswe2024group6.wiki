@@ -23,7 +23,7 @@
   * Front-end -> Implementations, deployment and the presentation details    
   * Mobile -> Implementations, presentation use case planning
   * Backend -> Implementations
-* Communication of different teams to finalize demo implementations 
+* Communication between teams to finalize demo implementations
 
 ## 📌 Outcomes:
 * All teams presented their implementations, and we discussed the details.

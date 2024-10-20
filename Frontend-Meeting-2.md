@@ -2,7 +2,7 @@
 
 | 📅 Date | 🕐 Time | ⏲️ Duration | 📍 Context | 👤 Host |
 |---|---|---|---|---|
-| 17/10/24 | 21.00 | 2 hours | CmpE Lounge | Elif Nur Deniz |
+| 17/10/24 | 21.00 | 2.5 hours | CmpE Lounge | Elif Nur Deniz |
 
 ## 👤 Attendees
 | ❔ | 👤 Member             |

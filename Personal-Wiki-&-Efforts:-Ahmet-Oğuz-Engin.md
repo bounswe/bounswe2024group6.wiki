@@ -59,5 +59,6 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 | Finalised the sequence diagrams according to reviews.   | [#281](https://github.com/bounswe/bounswe2024group6/issues/281) | 60 mins |
 | Created and tested the quiz feed page.   | [#326](https://github.com/bounswe/bounswe2024group6/issues/326) | 180 mins |
 | Created a server on DigitalOcean   | - | 20 mins |
+| Add Agenda Section to the Meeting Notes Template | [#281](https://github.com/bounswe/bounswe2024group6/issues/281) | 10 mins |
 
 

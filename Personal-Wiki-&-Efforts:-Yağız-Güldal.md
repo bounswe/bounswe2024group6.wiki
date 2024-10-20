@@ -23,24 +23,24 @@ Hi 👋 I am Yağız Güldal, a senior year Computer Engineering Student studyin
 
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
-| Attended the first meeting.        |                        |   120 mins       |
-| Meeting Notes            |                        |    60 mins      |
-| Created a lab report template | [Issue #266](https://github.com/bounswe/bounswe2024group6/issues/266) | 60 mins |
+| Attended the first meeting.        |                        |   2 hours       |
+| Meeting Notes            |                        |    1 hour      |
+| Created a lab report template | [Issue #266](https://github.com/bounswe/bounswe2024group6/issues/266) | 1 hour |
 | Complete a brief research related to linked data and lexvo | [Issue #267](https://github.com/bounswe/bounswe2024group6/issues/267)| 3 hours | 
 
 ### Week 2: Oct 1
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 | Weekly Meeting Notes & Issue Creation | [Issue #273](https://github.com/bounswe/bounswe2024group6/issues/273) | 90 mins |
-| Creating the Use Case Diagram | [Issue #279](https://github.com/bounswe/bounswe2024group6/issues/279) | 180 mins | 
+| Creating the Use Case Diagram | [Issue #279](https://github.com/bounswe/bounswe2024group6/issues/279) | 3 hours | 
 
 ### Week 3: Oct 8
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
-| Creating the scenario mock-ups | [Issue #288](https://github.com/bounswe/bounswe2024group6/issues/288) | 180 mins |
-| Updating the requirements | [Issue #289](https://github.com/bounswe/bounswe2024group6/issues/289) | 60 mins | 
+| Creating the scenario mock-ups | [Issue #288](https://github.com/bounswe/bounswe2024group6/issues/288) | 3 hours |
+| Updating the requirements | [Issue #289](https://github.com/bounswe/bounswe2024group6/issues/289) | 1 hour | 
 | Updating the Use Case Diagram after team's feedback | [Issue #279](https://github.com/bounswe/bounswe2024group6/issues/279) | 90 mins |
-| Creating Mobile UI Mock-ups | [Issue #290](https://github.com/bounswe/bounswe2024group6/issues/290) | 300 mins |
+| Creating Mobile UI Mock-ups | [Issue #290](https://github.com/bounswe/bounswe2024group6/issues/290) | 5 hours |
 
 
 ### Week 4: Oct 15

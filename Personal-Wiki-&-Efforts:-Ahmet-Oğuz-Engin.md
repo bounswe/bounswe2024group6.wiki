@@ -49,4 +49,14 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 | Created mobile mockups with Yağız Güldal. | [#290](https://github.com/bounswe/bounswe2024group6/issues/290) | 300 mins |
 
 
+### Week 3: Oct 15
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Took the notes of weekly meeting.  | [#374](https://github.com/bounswe/bounswe2024group6/issues/374) | 30 mins |
+| Implementation of like-unlike on quiz feed page (Mobile).  | [#360](https://github.com/bounswe/bounswe2024group6/issues/360) | 45 mins |
+| Updated icons and added some more.   | [#357](https://github.com/bounswe/bounswe2024group6/issues/357) | 20 mins |
+| Created a registration page with client side checks.   | [#347](https://github.com/bounswe/bounswe2024group6/pull/347) | 120 mins |
+| Finalised the sequence diagrams according to reviews.   | [#281](https://github.com/bounswe/bounswe2024group6/issues/281) | 60 mins |
+| Created a quiz feed page.   | [#326](https://github.com/bounswe/bounswe2024group6/issues/326) | 180 mins |
+
 

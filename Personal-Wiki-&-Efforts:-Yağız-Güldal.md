@@ -47,5 +47,10 @@ Hi 👋 I am Yağız Güldal, a senior year Computer Engineering Student studyin
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 | Meeting Notes and Issue Creation | [Issue #298](https://github.com/bounswe/bounswe2024group6/issues/298) | 90 mins | 
-
+| Upgrade mobile project SDK to Expo51 | [Issue #313](https://github.com/bounswe/bounswe2024group6/issues/313) | 10 mins |
+| Create mobile navigation bar | [Issue #315](https://github.com/bounswe/bounswe2024group6/issues/315) | 2 hours |
+| Create mobile home page | [Issue #316](https://github.com/bounswe/bounswe2024group6/issues/316) | 1 hour |
+| Create mobile login page | [Issue #327](https://github.com/bounswe/bounswe2024group6/issues/327) | 2 hours |
+| Create mobile quiz results page | [Issue #332](https://github.com/bounswe/bounswe2024group6/issues/332) | 3 hours |
+| Add press indicators to mobile navigation bar buttons | [Issue #351](https://github.com/bounswe/bounswe2024group6/issues/351) | 10 mins |
 

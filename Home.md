@@ -34,14 +34,12 @@ We are designing and implementing a quiz app and integrated language forum! Stay
     <li>Navigate to the project directory with the following command.
         <pre><code>cd django_project_491</code></pre>
     </li>
-    <li> (Optional) Run the unit tests to make sure that everything is working with the following command.
-        <pre><code>python manage.py test</code></pre>
-    </li>
+ 
     <li>Run the following command to start the server.
         <pre><code>python manage.py runserver</code></pre>
     </li>  
 </ol>
-<p>Hooray! You can now enjoy our project! 🎉</p>
+<p>You are all set! </p>
 
 
 ## 📅 Meetings

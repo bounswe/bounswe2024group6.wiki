@@ -25,6 +25,26 @@ We are designing and implementing a quiz app and integrated language forum! Stay
 | Ali Tarık Şahin  |[Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Efforts:-Ali-Tarık-Şahin)|
 | Halil Özkan | [Personal Wiki & Effort](https://github.com/bounswe/bounswe2024group6/wiki/Personal-Wiki-&-Effort:-Halil-Özkan) |
 
+<h3>How to run the project?</h3>
+<ol>
+    <li>Clone the repository to your local machine.</li>
+    <li>Create a .env file in the outermost scope and then add JUDGE0_API_KEY=XXX where XXX refers to your API key.</li>
+    <li>Open the terminal and run the following command to install the required packages.
+        <pre><code>pip install -r requirements.txt</code></pre>
+    </li>
+    <li>Navigate to the project directory with the following command.
+        <pre><code>cd django_project_491</code></pre>
+    </li>
+    <li> (Optional) Run the unit tests to make sure that everything is working with the following command.
+        <pre><code>python manage.py test</code></pre>
+    </li>
+    <li>Run the following command to start the server.
+        <pre><code>python manage.py runserver</code></pre>
+    </li>  
+</ol>
+<p>Hooray! You can now enjoy our project! 🎉</p>
+
+
 ## 📅 Meetings
 * [Lab Meeting 1](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Lab-1-Meeting)
 * [Weekly Meeting 1](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Weekly-Meeting-1)
@@ -39,6 +59,8 @@ We are designing and implementing a quiz app and integrated language forum! Stay
 ## 🔬 Research
 * [Linked Data, Lexvo and WordNet](https://github.com/bounswe/bounswe2024group6/wiki/Brief-Research-on-Linked-Data,-Lexvo-and-WordNet)
 * [W3C Standards](https://github.com/bounswe/bounswe2024group6/wiki/W3C-Standards)
+
+
 
 ## 📋 Templates
 | Template |

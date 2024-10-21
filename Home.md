@@ -7,7 +7,8 @@ See our [💬 Communication Plan](https://github.com/bounswe/bounswe2024group6/w
 
 ## 🛠️ About Our Project
 
-We are currently organizing our wiki page and getting prepared for our upcoming project which aims to create an English learning platform for Turkish speakers. With new members joining us, we are stronger than ever - stay tuned for updates!
+We are designing and implementing a quiz app and integrated language forum! Stay tuned!!!
+
 
 
 ## 👤 Team Members

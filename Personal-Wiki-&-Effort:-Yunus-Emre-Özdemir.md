@@ -52,6 +52,12 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 9. Dockerized the Frontend and connected to the backend, solved issues in frontend and backend along the way.
 10. Deployed the application to DigitalOcean to test it and facilitate development.
 
+### Week 5: October 21 - October 27
+1. Fixed the Frontend Dockerfile to resolve file permission issues.
+2. Reduced the initial load time by building and previewing in Docker and refactoring imports.
+3. Connected the post page with backend.
+
+
 <details>
 
 <summary>352 Journal</summary>

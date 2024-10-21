@@ -50,6 +50,7 @@
 | Created mockdata and written the endpoint for backend post feed page | [Commit Link](https://github.com/bounswe/bounswe2024group6/pull/328/commits/b710422e23a8d336b1d149abecbd7d085a467ee6) - [Issue 308](https://github.com/bounswe/bounswe2024group6/issues/308)           |  60 mins        |
 | Attended the weekly meeting | [meeting](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Weekly-Meeting-4)|50 mins|
 |  Mock Data Changes for Post Endpoint | [Issue 336](https://github.com/bounswe/bounswe2024group6/issues/308)| 20 minutes|
+| Fixed Quiz View Endpoint | [Issue 389](https://github.com/bounswe/bounswe2024group6/issues/308)| 35 minutes | 
 
 
 

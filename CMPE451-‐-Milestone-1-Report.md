@@ -19,7 +19,7 @@ posts/, profile_mock/, profile/, profile_update/, get_quizzes/, create-quiz/, si
 ### A summary of the customer feedback and reflections.
 ### List and status of deliverables.
 1. Software Requirements Specification:
-
+[Here you can find the project requirements.](https://github.com/bounswe/bounswe2024group6/wiki/Requirements-%E2%80%90-451)
 2. Software Design (UML diagrams)
 3. Scenarios and Mockups
 4. Project Plan, Communication Plan, Responsibility Assignment Matrix

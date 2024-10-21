@@ -45,7 +45,12 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 ### Week 3: October 15 - October 22
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
-| Backend Dockerization, switched the database from MySQL to PostgreSQL| [Issue 325](https://github.com/bounswe/bounswe2024group6/issues/325)                |  4-5 hours        |
+| Backend Dockerization, switched the database from MySQL to PostgreSQL| [#325](https://github.com/bounswe/bounswe2024group6/issues/325)                |  4-5 hours        |
+| Implement Quiz Creation Endpoint   | [#342](https://github.com/bounswe/bounswe2024group6/issues/342) | 1 hour |
+| Implement Quiz Feed Endpoint | [#344](https://github.com/bounswe/bounswe2024group6/issues/344)| 1.5 hours|
+| Get Docker to work with Database Migrations | [#346](https://github.com/bounswe/bounswe2024group6/issues/346)| 1 hour | 
+| Fix Mock Data Creation | [#380](https://github.com/bounswe/bounswe2024group6/issues/380) | 15 mins | 
+| Fix Quiz View Endpoint Data Structure | [#389](https://github.com/bounswe/bounswe2024group6/issues/389) | 15 mins | 
 
 
 ## My Weekly Personal Effort Journal from CMPE352

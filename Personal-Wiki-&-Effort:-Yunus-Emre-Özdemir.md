@@ -58,6 +58,7 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 3. Connected the post page with backend and set up dynamic routing.
 4. Connected the forum page with backend.
 5. Connected the profile page with backend and set up dynamic routing.
+6. Made the deployment for presentation, fixed some deployment and performance issues along the way.
 
 
 <details>

@@ -28,7 +28,6 @@ We are designing and implementing a quiz app and integrated language forum! Stay
 <h3>How to run the project?</h3>
 <ol>
     <li>Clone the repository to your local machine.</li>
-    <li>Create a .env file in the outermost scope and then add JUDGE0_API_KEY=XXX where XXX refers to your API key.</li>
     <li>Open the terminal and run the following command to install the required packages.
         <pre><code>pip install -r requirements.txt</code></pre>
     </li>

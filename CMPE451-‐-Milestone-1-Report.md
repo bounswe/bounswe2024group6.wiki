@@ -43,26 +43,26 @@ posts/, profile_mock/, profile/, profile_update/, get_quizzes/, create-quiz/, si
 
 ### Oktay Özel 
 **Issues Related**
-[Backend]: Profile Model, Serializer, View and Update Functionality
-[#364 by oktayozel](https://github.com/bounswe/bounswe2024group6/issues/364)
-[BACKEND]: Postman Group Set Up and Translate the Self-Written Endpoints
-[#363 by oktayozel](https://github.com/bounswe/bounswe2024group6/issues/363)
-[Backend]: Login, Signup, Logout Functionalities
-[#350 by oktayozel](https://github.com/bounswe/bounswe2024group6/issues/350)
-Backend - Implement Post View Endpoint with Mockdata
-[#308 by kaanyolcu22](https://github.com/bounswe/bounswe2024group6/issues/308)
-1st Customer Presentation: Backend Endpoint Implementation
-[#302 by YavizGuldalf](https://github.com/bounswe/bounswe2024group6/issues/302)
-[Issue Title]: Setup Backend Infrastructure
-[#284 by oktayozel](https://github.com/bounswe/bounswe2024group6/issues/284)
-[Diagrams]: Class Diagrams
-[#283 by oktayozel](https://github.com/bounswe/bounswe2024group6/issues/283)
-Take Meeting 2 Notes
-[#276 by oktayozel](https://github.com/bounswe/bounswe2024group6/issues/276)
-Requirements: Preliminary Functional Requirements
-[#269 by YavizGuldalf](https://github.com/bounswe/bounswe2024group6/issues/269)
-Lab Report 1: 24 September 2024
-[#265 by oktayozel](https://github.com/bounswe/bounswe2024group6/issues/265)
+* [Backend]: Profile Model, Serializer, View and Update Functionality
+ [#364 ](https://github.com/bounswe/bounswe2024group6/issues/364)
+* [BACKEND]: Postman Group Set Up and Translate the Self-Written Endpoints
+[#363](https://github.com/bounswe/bounswe2024group6/issues/363)
+* [Backend]: Login, Signup, Logout Functionalities
+[#350](https://github.com/bounswe/bounswe2024group6/issues/350)
+* Backend - Implement Post View Endpoint with Mockdata
+[#308 ](https://github.com/bounswe/bounswe2024group6/issues/308)
+* 1st Customer Presentation: Backend Endpoint Implementation
+[#302 ](https://github.com/bounswe/bounswe2024group6/issues/302)
+* [Issue Title]: Setup Backend Infrastructure
+[#284 ](https://github.com/bounswe/bounswe2024group6/issues/284)
+* [Diagrams]: Class Diagrams
+[#283 ](https://github.com/bounswe/bounswe2024group6/issues/283)
+* Take Meeting 2 Notes
+[#276 ](https://github.com/bounswe/bounswe2024group6/issues/276)
+* Requirements: Preliminary Functional Requirements
+[#269 ](https://github.com/bounswe/bounswe2024group6/issues/269)
+* Lab Report 1: 24 September 2024
+[#265 ](https://github.com/bounswe/bounswe2024group6/issues/265)
 
 ### Aras Taşçı 
 ### Yunus Emre Özdemir 

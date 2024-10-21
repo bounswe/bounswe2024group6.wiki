@@ -55,7 +55,9 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 ### Week 5: October 21 - October 27
 1. Fixed the Frontend Dockerfile to resolve file permission issues.
 2. Reduced the initial load time by building and previewing in Docker and refactoring imports.
-3. Connected the post page with backend.
+3. Connected the post page with backend and set up dynamic routing.
+4. Connected the forum page with backend.
+5. Connected the profile page with backend and set up dynamic routing.
 
 
 <details>

@@ -32,3 +32,16 @@ Hi 👋 I am Ali Tarık Şahin, a senior Computer Engineering Student studying @
 | Lab Report 4      |  [labreport4](https://github.com/bounswe/bounswe2024group6/wiki/Lab-Report-4)                      |  1 hour     | 
 | Improvements for the project      |  [issue292](https://github.com/bounswe/bounswe2024group6/issues/292)                      |  1 hour     |
 
+### Week 3: October 18 - October 25
+
+| Task                                | Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+|FRONTEND: Replace Link components with navigate |  [issue415](https://github.com/bounswe/bounswe2024group6/issues/415)    |  30 minutes     | 
+| FRONTEND: fix filtering view     |  [issue394](https://github.com/bounswe/bounswe2024group6/issues/394)                      |  30 minutes     | 
+| Frontend: add filter components to the forum page     |  [issue382](https://github.com/bounswe/bounswe2024group6/issues/382)  |  45 minutes    |
+|Frontend: Create Preview For Post Creation |  [issue366](https://github.com/bounswe/bounswe2024group6/issues/366)    |  1 hour     | 
+| FRONTEND: fix filtering view     |  [issue394](https://github.com/bounswe/bounswe2024group6/issues/394)                      |  30 minutes     | 
+| Create Post Creation Template    |  [issue322](https://github.com/bounswe/bounswe2024group6/issues/322)  |  2 hours    |
+|Finalise Post Component Design |  [issue319](https://github.com/bounswe/bounswe2024group6/issues/319)    |  1 hour 30 minutes     | 
+| Pair Programming with elifnurdeniz on creation of post component   |  [frontend-meeting-notes](https://github.com/bounswe/bounswe2024group6/wiki/Frontend-Meeting-2)  |  3 hours     | 
+

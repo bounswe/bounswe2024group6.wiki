@@ -56,11 +56,6 @@ Hi 👋 I am Yağız Güldal, a senior year Computer Engineering Student studyin
 | Make the mobile Navbar buttons extensible | [Issue #358](https://github.com/bounswe/bounswe2024group6/issues/358) | 10 mins |
 | Edit Login/Register UI and connect to Backend (Mobile) | [Issue #401](https://github.com/bounswe/bounswe2024group6/issues/401)| 2 hours |
 | 1st Customer Presentation: Mobile Part | [Issue #300](https://github.com/bounswe/bounswe2024group6/issues/300)| 30 mins | 
-| Mobile: Upgrade Expo SDK Version | [Issue #313](https://github.com/bounswe/bounswe2024group6/issues/313) | 10 minutes |
-| Create a Navigation bar for Mobile | [Issue #315](https://github.com/bounswe/bounswe2024group6/issues/315) | 1 hour |
-| Create a Home page for Mobile | [Issue #316](https://github.com/bounswe/bounswe2024group6/issues/316) | 2 hours | 
-| Create a Log-in page for Mobile | [Issue #327](https://github.com/bounswe/bounswe2024group6/issues/327) | 1 hour | 
-| Create a Quiz Results page for Mobile | [Issue #332](https://github.com/bounswe/bounswe2024group6/issues/332) | 2 hours |
 | Finish Quiz Solving Pages and create a mock quiz (Mobile) | [Issue #412](https://github.com/bounswe/bounswe2024group6/issues/412) | 90 mins |
 | Prepare mobile app for deployment | [Issue #419](https://github.com/bounswe/bounswe2024group6/issues/419) | 30 mins | 
 | Refactor and connect components for Pre-release (Mobile) | [Issue #421](https://github.com/bounswe/bounswe2024group6/issues/421) | 90 mins | 

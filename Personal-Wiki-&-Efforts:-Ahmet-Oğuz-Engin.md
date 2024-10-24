@@ -55,10 +55,17 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 | Took the weekly meeting notes and created the a wiki page.  | [#374](https://github.com/bounswe/bounswe2024group6/issues/374) | 60 mins |
 | Implementation of like-unlike on quiz feed page (Mobile).  | [#360](https://github.com/bounswe/bounswe2024group6/issues/360) | 45 mins |
 | Updated icons and added some more.   | [#357](https://github.com/bounswe/bounswe2024group6/issues/357) | 20 mins |
-| Created and tested the registration page with client side checks.   | [#347](https://github.com/bounswe/bounswe2024group6/pull/347) | 120 mins |
+| Created and tested the registration page with client side checks.   | [#331](https://github.com/bounswe/bounswe2024group6/issues/331) | 120 mins |
 | Finalised the sequence diagrams according to reviews.   | [#281](https://github.com/bounswe/bounswe2024group6/issues/281) | 60 mins |
 | Created and tested the quiz feed page.   | [#326](https://github.com/bounswe/bounswe2024group6/issues/326) | 180 mins |
 | Created a server on DigitalOcean   | - | 20 mins |
-| Add Agenda Section to the Meeting Notes Template | [#281](https://github.com/bounswe/bounswe2024group6/issues/281) | 10 mins |
+| Add Agenda Section to the Meeting Notes Template | [#291](https://github.com/bounswe/bounswe2024group6/issues/291) | 10 mins |
+| Quiz creation flow with temporary quiz question storage and navigation across quiz creation flow pages. | [#377](https://github.com/bounswe/bounswe2024group6/issues/377) | 120 mins |
+| Mobile build instructions are created with Yağız Güldal. | [#429](https://github.com/bounswe/bounswe2024group6/issues/429) | 15 mins |
+| Refactor of mock data. | [#421](https://github.com/bounswe/bounswe2024group6/issues/421) | 5 mins |
+| Created a pre-release. | [#431](https://github.com/bounswe/bounswe2024group6/issues/431) | 20 mins |
+| I've fixed the design and logic related issues with quizzes. | [#375](https://github.com/bounswe/bounswe2024group6/issues/375) | 120 mins |
+| I've refactored the quiz creation page in accordance with mockups and made some changes to improve UI and functionality. | [#386](https://github.com/bounswe/bounswe2024group6/issues/386) | 80 mins |
+| Created a pre-release. | [#431](https://github.com/bounswe/bounswe2024group6/issues/431) | 20 mins |
 
 

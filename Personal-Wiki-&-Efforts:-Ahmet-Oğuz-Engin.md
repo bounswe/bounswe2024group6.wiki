@@ -52,7 +52,7 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 ### Week 4: Oct 15
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
-| Took the weekly meeting notes and created the a wiki page.  | [#374](https://github.com/bounswe/bounswe2024group6/issues/374) | 60 mins |
+| Took the weekly meeting notes and created the a wiki page.  | [#374](https://github.com/bounswe/bounswe2024group6/issues/374) | 40 mins |
 | Implementation of like-unlike on quiz feed page (Mobile).  | [#360](https://github.com/bounswe/bounswe2024group6/issues/360) | 45 mins |
 | Updated icons and added some more.   | [#357](https://github.com/bounswe/bounswe2024group6/issues/357) | 20 mins |
 | Created and tested the registration page with client side checks.   | [#331](https://github.com/bounswe/bounswe2024group6/issues/331) | 120 mins |

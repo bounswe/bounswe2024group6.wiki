@@ -66,6 +66,5 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 | Created a pre-release. | [#431](https://github.com/bounswe/bounswe2024group6/issues/431) | 20 mins |
 | I've fixed the design and logic related issues with quizzes. | [#375](https://github.com/bounswe/bounswe2024group6/issues/375) | 120 mins |
 | I've refactored the quiz creation page in accordance with mockups and made some changes to improve UI and functionality. | [#386](https://github.com/bounswe/bounswe2024group6/issues/386) | 80 mins |
-| Created a pre-release. | [#431](https://github.com/bounswe/bounswe2024group6/issues/431) | 20 mins |
 
 

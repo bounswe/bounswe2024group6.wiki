@@ -73,6 +73,26 @@ posts/, profile_mock/, profile/, profile_update/, get_quizzes/, create-quiz/, si
 ### Elif Nur Deniz 
 ### Anıl Köse 
 ### Yağız Güldal 
+#### Responsibilities: 
+ - Mobile Application Development
+ - Helping with Software Design (Requirements, UML diagrams, Mockups etc.)
+#### Main Contributions:
+ - Linked Data & Lexvo Research
+ - Use Case Diagram
+ - Creating scenario Mock-ups
+ - Creating Pages & Components for the Mobile App
+ - Getting the Mobile App ready for Customer Milestone 1
+#### Code Related Significant Issues: 
+ - Create mobile navigation bar - [Issue #315](https://github.com/bounswe/bounswe2024group6/issues/315)
+ - Create mobile home page - [Issue #316](https://github.com/bounswe/bounswe2024group6/issues/316)
+ - Create mobile login page - [Issue #327](https://github.com/bounswe/bounswe2024group6/issues/327)
+ - Create mobile quiz results page - [Issue #332](https://github.com/bounswe/bounswe2024group6/issues/332)
+ - Finish Quiz Solving Pages and create a mock quiz (Mobile) - [Issue #412](https://github.com/bounswe/bounswe2024group6/issues/412)
+ - Refactor and connect components for Pre-release (Mobile) - [Issue #421](https://github.com/bounswe/bounswe2024group6/issues/421) 
+ - Remove broken components/functions from the mobile app for Pre-release - [Issue #424](https://github.com/bounswe/bounswe2024group6/issues/424), [Issue #426](https://github.com/bounswe/bounswe2024group6/issues/424)
+
+
+
 ### Ahmet Oğuz Engin 
 ### Ali Tarık Şahin
 ### Halil Özkan

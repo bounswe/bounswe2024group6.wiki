@@ -57,7 +57,7 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 | Updated icons and added some more.   | [#357](https://github.com/bounswe/bounswe2024group6/issues/357) | 20 mins |
 | Created and tested the registration page with client side checks.   | [#331](https://github.com/bounswe/bounswe2024group6/issues/331) | 120 mins |
 | Finalised the sequence diagrams according to reviews.   | [#281](https://github.com/bounswe/bounswe2024group6/issues/281) | 60 mins |
-| Created and tested the quiz feed page.   | [#326](https://github.com/bounswe/bounswe2024group6/issues/326) | 180 mins |
+| Created and tested the quiz feed page.   | [#326](https://github.com/bounswe/bounswe2024group6/issues/326) | 140 mins |
 | Created a server on DigitalOcean   | - | 20 mins |
 | Add Agenda Section to the Meeting Notes Template | [#291](https://github.com/bounswe/bounswe2024group6/issues/291) | 10 mins |
 | Quiz creation flow with temporary quiz question storage and navigation across quiz creation flow pages. | [#377](https://github.com/bounswe/bounswe2024group6/issues/377) | 120 mins |

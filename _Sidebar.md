@@ -45,6 +45,7 @@
 * [User Scenario 3](./User-Scenario-3)
 * [User Scenario 4](./User-Scenario-4)
 * [User Scenario 5](./User-Scenario-5)
+* [RAM](./Responsibility-Assignment-Matrix-‐-451)
 
 ## 🔬 451 Research
 * [Linked Data, Lexvo and WordNet](https://github.com/bounswe/bounswe2024group6/wiki/Brief-Research-on-Linked-Data,-Lexvo-and-WordNet)

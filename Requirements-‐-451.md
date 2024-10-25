@@ -21,7 +21,7 @@
 * Hateful Speech Tag: A tag that can be added to forum posts which contains hate speech, slang, racist discourses etc.
 * Forum Tag: A label used to categorize forum posts. (e.g., #question, #information, #meme).
 * Quiz Tag: A label used to categorize quizzes, helping users identify the topic or type of quiz (e.g., #grammar, #vocabulary, #culture).
-* Quiz Difficulty Tag: A label used to indicate the level of challenge of a quiz, helping users choose quizzes that match their skill level (e.g., #easy, #medium, #hard).
+* Quiz Difficulty Tag: A label used to indicate the level of challenge of a quiz, helping users choose quizzes that match their skill level (e.g., @A2, @B1, @C1).
 
 
 
@@ -160,7 +160,7 @@
 
 * 2.2.1 The system shall respond to requests within 3 seconds.
 * 2.2.2 The system should be capable of handling up to 100 requests per second
-* 2.2.3 The platform must maintain a minimum uptime of 99%.
+* 2.2.3 The platform must maintain a minimum up-time of 99%.
 </details>
 
 <details>

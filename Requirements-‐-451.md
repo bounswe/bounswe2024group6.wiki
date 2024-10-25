@@ -4,11 +4,8 @@
 * Guest: A user who can only view content in read-only mode without creating an account or interacting with features like quizzes or forums.
 * Registered User: A person who creates an account, whether or not they actively interact with quizzes, forums, or other features of the platform.
 * Admin: A super registered user with special permissions to manage and oversee forums, quizzes, and users when needed. They have more control than regular users.
-
-* Username: Used for login purposes.
-* Nickname: Publicly visible name; used in forums, comments, etc.
-
-* Login: Users can access the application or website by entering their username and password.
+* Username: Publicly visible name; used in forums, comments, etc.
+* Login: Users can access the application or website by entering their email address and password.
 * Authentication: The steps of establishing identity and verifying permission to access the platform.
 * User Level: A classification that indicates a user's proficiency level in a language, helping to tailor learning experiences to their skills (e.g., beginner, intermediate, advanced).
 * Profile Page: A page that displays a user's quizzes, forum interactions, and personal stats.
@@ -53,7 +50,7 @@
 * 1.1.2.9 Logged-in Users shall be able to view their own solved quizzes & results while viewing their profile.
 * 1.1.2.10 Logged-in Users shall be able to view their followers while viewing their profile.
 * 1.1.2.11 Logged-in Users shall be able to view the people following them while viewing their profile.
-* 1.1.2.12 Logged-in Users shall be able to search for other users using their nicknames.
+* 1.1.2.12 Logged-in Users shall be able to search for other users using their usernames.
 * 1.1.2.13 Logged-in Users shall be able to go to the quiz page when viewing a quiz in someone's profile.
 * 1.1.2.14 Logged-in Users shall be able to go to the forum post when viewing a post in someone's profile.
 * 1.1.2.15 Logged-in Users shall be able to follow other users.

@@ -26,7 +26,7 @@ sequenceDiagram
   actor User
   participant AuthService
   participant Database
-  User->>AuthService: login(username, password)
+  User->>AuthService: login(email, password)
   activate AuthService
   AuthService->>Database: Verify Credentials
   activate Database

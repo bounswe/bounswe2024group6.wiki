@@ -56,6 +56,7 @@ I'm a 4rd grade student in Boğaziçi University. I am very passionate about my 
 3. Created a Readme file and explained how to run web application both locally and on a cloud host.
 4. Determined implemented requirements for this milestone to be used in release tag.
 5. Presented the frontend features in milestone presentation.
+6. Updated diagrams and requirements based on the review from last week.
 
 ##
 

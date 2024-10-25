@@ -1,4 +1,4 @@
-<img src="https://github.com/bounswe/bounswe2024group6/assets/70893987/5ce6b412-2201-40e6-9351-38372e83b3f1" width=25% />
+<img src="https://github.com/bounswe/bounswe2024group6/assets/70893987/5ce6b412-2201-40e6-9351-38372e83b3f1" width=23% />
 
 
 ## About
@@ -43,7 +43,19 @@ I'm a 4rd grade student in Boğaziçi University. I am very passionate about my 
 
 ### Week 4: October 14 - October 20
 1. Reviewed and edited user scenarios. Decided to replace the illustrations with mockups.
+2. Checking the wiki for inconsistencies in mock-ups, diagrams and requirements.
+3. Discussed frontend presentation with teammates.
+4. Started coding the post component and the forum page. Did pair programming with Ali Tarık.
+5. Started coding the comment component and post details page. Changes got discarded after we decided to implement comments as posts too.
+6. Joined weekly and lab meeting.
+7. Started profile page design for frontend.
 
+### Week 5: October 21 - October 27
+1. Continued with profile page design and made it ready for the 1st milestone.
+2. Adjusted navigation bar multiple times based on our design choices.
+3. Created a Readme file and explained how to run web application both locally and on a cloud host.
+4. Determined implemented requirements for this milestone to be used in release tag.
+5. Presented the frontend features in milestone presentation.
 
 ##
 

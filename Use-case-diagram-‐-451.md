@@ -15,20 +15,20 @@ The use case diagram showcases the system architecture divided into three main s
   *Delete Quiz*: Only admins have the ability to delete quizzes, and they can delete any quiz they see fit.
 
 ### 2. Forum App Subsystem
-  **Guest**: Can browse threads and search for threads and posts. Browsing threads allows guests to view posts under specific threads.
-  **Registered User**: In addition to guest capabilities, registered users can create threads, create posts under a thread, and delete their own posts.
-  **Admin**: Has the ability to delete any post and any thread, as well as add tags to threads.
+  **Guest**: Can browse posts and search for posts. Browsing posts allows guests to view comments under specific posts.
+  **Registered User**: In addition to guest capabilities, registered users can create posts, create comments under a post, and delete their own posts.
+  **Admin**: Has the ability to delete any post and any comment, as well as add tags to posts.
 
 **Use Cases**:
-  *Browse Threads*: Allows users to view existing threads.
-  *Search Threads*: An extended functionality under browse threads, allowing users to filter threads by search.
-  *Browse Posts under a Thread*: Linked to browsing threads, this enables users to view posts under a selected thread.
-  *Create Thread*: Registered users can start new discussion threads.
-  *Create Post under a Thread*: Registered users can contribute to discussions by posting in threads.
-  *Add Tags to a Thread*: Admins can tag threads with relevant keywords.
+  *Browse Posts*: Allows users to view existing posts.
+  *Search Posts*: An extended functionality under browse posts, allowing users to filter posts by search.
+  *Browse Comments under a Post*: Linked to browsing posts, this enables users to view comments under a selected post.
+  *Create Posts*: Registered users can start new discussion posts.
+  *Create Comment under a Post*: Registered users can contribute to discussions by posting in posts.
+  *Add Tags to a Post*: Admins can tag posts with relevant keywords.
   *Delete Own Post*: Registered users can delete posts they have made.
   *Delete Any Post*: Admins can delete any post across the forum.
-  *Delete Any Thread*: Admins have the authority to delete any thread within the forum.
+  *Delete Any Comment*: Admins have the authority to delete any comment within the forum.
 
 ### 3. Account Management Subsystem
   **Guest**: Can sign up to become a registered user.

@@ -51,6 +51,9 @@
 * [Linked Data, Lexvo and WordNet](https://github.com/bounswe/bounswe2024group6/wiki/Brief-Research-on-Linked-Data,-Lexvo-and-WordNet)
 * [W3C Standards](https://github.com/bounswe/bounswe2024group6/wiki/W3C-Standards)
 
+## ✍️ 451 Reports
+* [1st Customer Milestone Report](https://github.com/bounswe/bounswe2024group6/blob/main/reports/m1_group6.md)
+
 ## 📋 Templates
 * [Personal Wiki & Effort](./Personal-Wiki-&-Effort-Template)
 * [Meeting Notes](.//Meeting-Notes-Template)

@@ -17,6 +17,7 @@
 
 ## 📌 Outcomes:
 * We decided to edit profile page design and add a side bar for user related posts-quizzes (bookmarked, solved, created).
+* We decided to start with the initial designs of the remaining pages.
 * We distributed tasks and opened issues for them.
 
 

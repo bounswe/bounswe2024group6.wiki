@@ -60,3 +60,14 @@ Hi 👋 I am Yağız Güldal, a senior year Computer Engineering Student studyin
 | Prepare mobile app for deployment | [Issue #419](https://github.com/bounswe/bounswe2024group6/issues/419) | 30 mins | 
 | Refactor and connect components for Pre-release (Mobile) | [Issue #421](https://github.com/bounswe/bounswe2024group6/issues/421) | 90 mins | 
 | Remove broken components/functions from the mobile app for Pre-release | [Issue #424](https://github.com/bounswe/bounswe2024group6/issues/424), [Issue #426](https://github.com/bounswe/bounswe2024group6/issues/424) | 30 mins| 
+
+### Week 5: Oct 22
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Add a new milestone to the Project Plan | [Issue #446](https://github.com/bounswe/bounswe2024group6/issues/446) | 1 hour |
+| Take meeting notes and create issues | [Issue #449](https://github.com/bounswe/bounswe2024group6/issues/449) | 2 hours | 
+| Create Own Profile page for mobile | [Issue #450](https://github.com/bounswe/bounswe2024group6/issues/450) | 5 hours | 
+
+### Week 6: Oct 29
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|

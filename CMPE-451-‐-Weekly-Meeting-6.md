@@ -35,12 +35,14 @@
     * Some parts of the quiz page is done, quiz creation flow is missing. 
 
 * Mobile:
-    * Own profile page is done and merged. 
+    * Own profile page is done and merged.
+    * Design for quiz creation flow is updated.
     * Quiz flow pages need to be migrated to the new tabbar navigation style. 
     * Login and register pages need to be migrated to the new design. 
-    * HTTP Request issue will be resolved.
+    * HTTP Request issue needs to be resolved.
     * Forum feed, post, post creation pages need to implemented.
     * Post Card and Comment Card components need to be implemented to be used in several pages.
+    * Search page needs to be implemented.
 
 ## 🚀 Action Items:
 | 🚀 Action             | 👤 Assigned to              | ❗️ Deadline              | Issue              |

@@ -67,3 +67,7 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 | I've refactored the quiz creation page in accordance with mockups and made some changes to improve UI and functionality. | [#386](https://github.com/bounswe/bounswe2024group6/issues/386) | 80 mins |
 
 
+### Week 5: Oct 22
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Redesign quiz pages.  | [#452](https://github.com/bounswe/bounswe2024group6/issues/452) | 320 mins |

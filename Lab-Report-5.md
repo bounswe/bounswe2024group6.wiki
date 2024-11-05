@@ -37,10 +37,12 @@
 * research on domain spesific features
 * research on mobile network
 * create notification page for mobile
+* activity streams endpoints for backend
+* notification page for activity streams 2.0 client side
 
 ## 📦 Deliverables
 
-[our pr](https://github.com/bounswe/bounswe2024group6/pull/478)
+* You can find all our deliverables on [Lab-5 PR](https://github.com/bounswe/bounswe2024group6/pull/478)
 
 
 ## 🎖 Challenges

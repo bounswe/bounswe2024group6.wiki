@@ -2,7 +2,7 @@
 
 - Word of the Day Feature: We can add an automatically generated forum post titled with "Word of the Day" to help users expand their vocabulary. This feature is likely increase community engagement with forums.
 
--Linking of Quizzes and Forums: We can allow users to mention quizzes and questions within forum posts, enabling discovery and direct access to quizzes from discussions. We can also allow users to easily traverse to the relevant forum posts after they have finished taking a quiz based on the mistakes they have made.
+- Linking of Quizzes and Forums: We can allow users to mention quizzes and questions within forum posts, enabling discovery and direct access to quizzes from discussions. We can also allow users to easily traverse to the relevant forum posts after they have finished taking a quiz based on the mistakes they have made.
 
 - Personalized Quiz Suggestion/Creation: We can customize the quiz suggestions and the quiz feed for a user based on their previous activity in the app. Examples could be utilizing the liked, bookmarked and viewed forum posts and quizzes while constructing the forum feed. We can also automatically create personalized quizzes for users based on the questions they got wrong in the past and their recent activity within the app.
 

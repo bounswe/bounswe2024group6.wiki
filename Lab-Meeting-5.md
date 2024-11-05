@@ -41,3 +41,5 @@
 |--------------------|------------------------|------------------------|------------------------|
 | Lab Report | Halil Özkan      | 5 November 2024 | No Issue|
 
+| Create Post Activity Streams Implementation | Kaan Yolcu     | 5 November 2024 | No Issue|
+| Like Unlike Post Activity Streams Implementation | Oktay Özel      | 5 November 2024 | No Issue|

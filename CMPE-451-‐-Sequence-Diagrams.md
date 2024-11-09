@@ -1,8 +1,8 @@
 # Auth
 ## a
 
-@startuml
-
+```mermaid
+sequenceDiagram
 actor User
 participant Main
 participant "Push Button" as Button
@@ -37,7 +37,7 @@ loop while (1)
     end
 end
 
-@enduml
+```
 
 
 

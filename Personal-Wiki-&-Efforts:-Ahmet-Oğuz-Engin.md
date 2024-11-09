@@ -79,9 +79,11 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 | Do research regarding HTTP error.   | [#462](https://github.com/bounswe/bounswe2024group6/issues/462)  | 100 mins |
 | Redesign login and register pages.  | [#463](https://github.com/bounswe/bounswe2024group6/issues/463) | 120 mins |
 
+
 ### Week 8: Nov 5
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 | Implement a notifications page | [#480](https://github.com/bounswe/bounswe2024group6/issues/480) | 70 mins |
 | Find and fix register page bug. | [#482](https://github.com/bounswe/bounswe2024group6/issues/482) | 60 mins |
 | Connect login page to backend and apply the solution for HTTP error and test it| [#462](https://github.com/bounswe/bounswe2024group6/issues/462)  | 90 mins |
+| Reviewed a PR that includes the profile page, quiz card, and tab layout features.  | [#466](https://github.com/bounswe/bounswe2024group6/issues/466) - [#467](https://github.com/bounswe/bounswe2024group6/issues/467) | 60 mins |

@@ -71,3 +71,14 @@ Hi 👋 I am Yağız Güldal, a senior year Computer Engineering Student studyin
 ### Week 6: Oct 29
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
+| Create the Other Profile Page  | [Issue #466](https://github.com/bounswe/bounswe2024group6/issues/466) | 2 hours | 
+| Move the Mobile App to a new layout | [Issue #467](https://github.com/bounswe/bounswe2024group6/issues/467) | 3 hours |
+
+
+### Week 7: Nov 5
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Extract & Improve the Quiz Card Component | Discussed in [PR #474](https://github.com/bounswe/bounswe2024group6/pull/474) | 1 hour | 
+| Fix the Profile Tab Pages - Own Profile, Other Profile etc. | Discussed in [PR #474](https://github.com/bounswe/bounswe2024group6/pull/474) | 3 hours |
+
+

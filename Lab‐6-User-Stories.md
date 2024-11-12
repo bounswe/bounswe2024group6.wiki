@@ -25,9 +25,7 @@ Bulingo currently only offers a light theme, which can be uncomfortable for user
 4. **Meet User Expectations**: Provide a dark mode option to keep up with user expectations for modern applications.
 
 ## Example Scenario
-**As a** user who frequently studies vocabulary at night,  
-**I want** to enable dark mode in the app settings,  
-**So that** I can continue to use the app comfortably without straining my eyes in low-light conditions.
+As a user who frequently studies vocabulary at night, I want to enable dark mode in the app settings, so that I can continue to use the app comfortably without straining my eyes in low-light conditions.
 
 ![WhatsApp Image 2024-11-12 at 4 31 52 PM](https://github.com/user-attachments/assets/af5ddbfd-700d-46ed-9f7b-3e406c6f9e2d)
 

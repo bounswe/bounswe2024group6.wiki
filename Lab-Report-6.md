@@ -3,7 +3,7 @@
 
 | 📅 Date | 🕐 Time | ⏲️ Duration | 📍 Context | 🎓 Assistant
 |:---:|:---:|:---:|:---:|:---:|
-| Tue, 5 Nov 2024 | 16:00 | 2h | BM-B3 | Furkan Akkurt |
+| Tue, 12 Nov 2024 | 16:00 | 2h | BM-B3 | Furkan Akkurt |
 
 ## 👤 Attendees
 | ❔ | 👤 Member           |

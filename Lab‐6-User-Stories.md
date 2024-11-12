@@ -29,7 +29,9 @@ Bulingo currently only offers a light theme, which can be uncomfortable for user
 **I want** to enable dark mode in the app settings,  
 **So that** I can continue to use the app comfortably without straining my eyes in low-light conditions.
 
+![WhatsApp Image 2024-11-12 at 4 31 52 PM](https://github.com/user-attachments/assets/af5ddbfd-700d-46ed-9f7b-3e406c6f9e2d)
 
+![WhatsApp Image 2024-11-12 at 4 31 53 PM](https://github.com/user-attachments/assets/74316ec8-e071-4e9e-abea-5542e929b2dd)
 
 
 

@@ -12,7 +12,7 @@
 Bulingo currently only offers a light theme, which can be uncomfortable for users in low-light environments or at night. Dark mode is becoming a standard feature in applications, as it reduces eye strain and can save battery life on devices with OLED screens. By implementing dark mode, we can improve user experience and increase usability for those who prefer or require a darker interface.
 
 ## Demographics
-- **Age Range**: Primarily 15-40 years, with users including high school and university students, as well as adult language learners.
+- **Age Range**: Primarily 15-40 years, as well as adult language learners.
 - **Tech-Savviness**: Users are generally comfortable with technology, expecting intuitive interfaces and customization options like dark mode.
 - **Primary Usage Times**: Many users access the app during early morning, evening, and late-night hours, often in environments with low lighting.
 - **Device Types**: Users typically access the app on mobile devices, particularly smartphones, with a portion using tablets and desktops.

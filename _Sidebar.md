@@ -54,6 +54,7 @@
 * [RAM](https://github.com/bounswe/bounswe2024group6/wiki/Responsibility-Assignment-Matrix-%E2%80%90-CMPE-451)
 * [Tags Documentation](./Application-Tags-(Draft))
 * [Domain Specific Improvement Ideas](https://github.com/bounswe/bounswe2024group6/wiki/Improvements-For-the-Project-for-Domain-Specificity)
+* [Lab-6 User Stories](./Lab‐6-User-Stories)
 
 ## 🔬 451 Research
 * [Linked Data, Lexvo and WordNet](https://github.com/bounswe/bounswe2024group6/wiki/Brief-Research-on-Linked-Data,-Lexvo-and-WordNet)

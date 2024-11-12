@@ -1,11 +1,3 @@
-# User Story 1
-## Background
-
-## Goals
-
-## Example Scenario
-
-
 # User Story 1: Dark Mode
 
 ## Background

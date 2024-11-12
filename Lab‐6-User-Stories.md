@@ -34,4 +34,32 @@ Bulingo currently only offers a light theme, which can be uncomfortable for user
 
 
 
+# User Story 2: Continuing Unfinished Quiz 
+## Background
+Most Turkish students have a lot to do during their educations. They need to optimize their daily schedule to study, work and learn English which can be frustrating. While solving quizzes on the app, students may remember another urgent task that they've forgotten and may need to quit quiz immediately. After they are done with their other work, they can continue the quiz from where they've left without losing their progress. 
+
+## Demographics
+- **Age Range**: Any user who has a busy daily schedule, mainly students and workers who need to multitask.
+- **Primary Usage Times**: Students may need this feature after they return from school, during evening and night hours.
+- **Device Types**: Users can solve quizzes from their computers or tablets when they are home and from their cell phones in anytime.
+- **Duration**: Solving few quiz may take up to 40-60 minutes. 
+
+## Goals
+1. Letting users to keep their progress even if they quit the quiz before it's done.
+2. Letting busy users, such as students workers, to multitask and be able to use the app even in their rush times.
+
+## Example Scenario
+1. A Turkish student opens the BuLingo app after she/he returns from a busy day at school. 
+2. The student needs to solve quizzes before her/his IELTS exam next week.
+3. After solving a quiz for a while, she/he remembers that she/he has a job interview in 5 minutes.
+![WhatsApp Image 2024-11-12 at 15 52 04_908dd300](https://github.com/user-attachments/assets/4fe5ad58-1213-4e8a-853d-a933beb4fa75)
+![WhatsApp Image 2024-11-12 at 15 53 08_ccad1369](https://github.com/user-attachments/assets/b57b5d7a-79ba-4cdb-b24f-2c848bb4699e)
+4. The student quits the quiz immediately and handles the other task. 
+5. When the student comes back to the same quiz, she/he sees a resume quiz button and clicks it.
+6. The student sees that her/his progress is not lost and continues studying.
+
+
+
+
+
 

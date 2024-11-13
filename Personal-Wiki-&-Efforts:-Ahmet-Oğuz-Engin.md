@@ -88,3 +88,11 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 | Connect login page to backend and apply the solution for HTTP error and test it| [#462](https://github.com/bounswe/bounswe2024group6/issues/462)  | 90 mins |
 | Reviewed a PR that includes the profile page, quiz card, and tab layout features.  | [#466](https://github.com/bounswe/bounswe2024group6/issues/466) - [#467](https://github.com/bounswe/bounswe2024group6/issues/467) | 60 mins |
 | Took meeting notes of weekly meeting 7 | [#486](https://github.com/bounswe/bounswe2024group6/issues/486) | 60 mins |
+
+### Week 9: Nov 12
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Created the lab report. | [#497](https://github.com/bounswe/bounswe2024group6/issues/497) | 60 mins |
+| Implement night mode for quiz question page | [#492](https://github.com/bounswe/bounswe2024group6/issues/492) | 70 mins | 
+| Improve similarities of mobile with web UI | [#491](https://github.com/bounswe/bounswe2024group6/issues/491) | 60 mins |
+

@@ -81,4 +81,9 @@ Hi 👋 I am Yağız Güldal, a senior year Computer Engineering Student studyin
 | Extract & Improve the Quiz Card Component | Discussed in [PR #474](https://github.com/bounswe/bounswe2024group6/pull/474) | 1 hour | 
 | Fix the Profile Tab Pages - Own Profile, Other Profile etc. | Discussed in [PR #474](https://github.com/bounswe/bounswe2024group6/pull/474) | 3 hours |
 
+### Week 8: Nov 12
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Implement the search page - Mobile | [Issue #465](https://github.com/bounswe/bounswe2024group6/issues/465) | 6 hours | 
+| Host & Create Meeting Notes | [Issue #504](https://github.com/bounswe/bounswe2024group6/issues/504) | 1 hour |
 

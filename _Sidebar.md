@@ -39,7 +39,7 @@
 * [Weekly Meeting 6](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Weekly-Meeting-6)
 * [Weekly Meeting 7](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Weekly-Meeting-7)
 * [Lab Meeting 6](https://github.com/bounswe/bounswe2024group6/wiki/Lab-Meeting-6)
-* [Weekly Meeting 7](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Weekly-Meeting-8)
+* [Weekly Meeting 8](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Weekly-Meeting-8)
 
 
 ## 💻 451 Project

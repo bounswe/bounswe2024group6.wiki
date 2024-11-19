@@ -128,6 +128,7 @@
 * [Work Done By Each Member Milestone 3](./Work-Done-By-Each-Member-Milestone‐3)
 * [RAM 3](https://github.com/bounswe/bounswe2024group6/wiki/RAM-Milestone-3)
 * [Milestone Report 3](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-Report-3)
+* [Software Quality Plan](https://github.com/bounswe/bounswe2024group6/wiki/Software-Quality-Plan)
 
 </details>
 

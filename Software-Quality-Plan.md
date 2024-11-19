@@ -47,11 +47,16 @@
    - Verify that only authenticated users can access quizzes.
 2. **Quiz Creation ↔ Database**:  
    - Ensure quizzes are correctly saved and retrieved from the database.
+   - Ensure the multiple choices are relatable and correctly fetched from database. 
 3. **Quiz Attempt ↔ Results Module**:  
    - Verify results are calculated and displayed accurately after quiz completion.
+4. **Post Module ↔ Database**: 
+   - Ensure the related posts with chosen tags correctly fetched from database.
 
 **Tools**:  
 - **Postman** for API interaction testing.  
+
+
 
 
 

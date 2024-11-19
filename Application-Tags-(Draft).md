@@ -11,6 +11,7 @@ Tags selected by the post creator to determine the difficulty of the content ([C
 * Learning Material: Users can suggest their learning materials under this tag, such as books, apps, websites, or study tools.
 * Common Mistakes: Common errors for learners, with explanations and tips for avoiding them. 
 * General: For broad discussions relevant to language learning that don’t fit into other categories. Users should still keep in mind that posts are regulated and non-related posts may be deleted.
+* Fun: For less serious discussions related to funny things about english or english learning experience.
 
 # Quiz Related:
 ### Difficulty Tags (Required)

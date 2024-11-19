@@ -10,11 +10,11 @@
 - **Web**: Full implementation complete
 - **Mobile**: Phased implementation in progress
 
-## Key Design Principles
+### Key Design Principles
 - **Accessibility**: High readability in both modes
 - **Performance**: Minimal overhead for theme switching
 
-## Results
+### Results
 Dark mode now matches:
 - Modern design standards
 - User experience expectations
@@ -29,7 +29,7 @@ Turkish students and busy professionals often face interruptions while studying,
 - **Web**: Phased implementation in progress
 - **Mobile**: Phased implementation in progress
 
-Key Design Principles
+### Key Design Principles
 - Automatic Saving: Ensure real-time quiz progress is saved without manual input from the user.
 - Consistency: Maintain accurate restoration of quiz state, including answers, time, and sections.
 - Performance: Implement a lightweight saving and retrieval system with minimal impact on app speed.

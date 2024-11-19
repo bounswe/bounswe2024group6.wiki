@@ -95,4 +95,7 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 | Created the lab report. | [#497](https://github.com/bounswe/bounswe2024group6/issues/497) | 60 mins |
 | Implement night mode for quiz question page | [#492](https://github.com/bounswe/bounswe2024group6/issues/492) | 70 mins | 
 | Improve similarities of mobile with web UI | [#491](https://github.com/bounswe/bounswe2024group6/issues/491) | 60 mins |
+| Enable dark mode on quiz pages. | [#505](https://github.com/bounswe/bounswe2024group6/issues/505) | 220 mins |
+| Reviewed the PR including search page. | [#465](https://github.com/bounswe/bounswe2024group6/issues/465) | 60 mins |
+
 

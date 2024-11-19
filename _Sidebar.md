@@ -61,6 +61,7 @@
 * [Domain Specific Improvement Ideas](https://github.com/bounswe/bounswe2024group6/wiki/Improvements-For-the-Project-for-Domain-Specificity)
 * [Lab-6 User Stories](./Lab‐6-User-Stories)
 * [Customer Milestone 2 Plan](https://github.com/bounswe/bounswe2024group6/wiki/Customer-Milestone-2-Demo-Plan)
+* [Software Quality Plan](https://github.com/bounswe/bounswe2024group6/wiki/Software-Quality-Plan)
 
 ## 🔬 451 Research
 * [Linked Data, Lexvo and WordNet](https://github.com/bounswe/bounswe2024group6/wiki/Brief-Research-on-Linked-Data,-Lexvo-and-WordNet)
@@ -128,7 +129,6 @@
 * [Work Done By Each Member Milestone 3](./Work-Done-By-Each-Member-Milestone‐3)
 * [RAM 3](https://github.com/bounswe/bounswe2024group6/wiki/RAM-Milestone-3)
 * [Milestone Report 3](https://github.com/bounswe/bounswe2024group6/wiki/Milestone-Report-3)
-* [Software Quality Plan](https://github.com/bounswe/bounswe2024group6/wiki/Software-Quality-Plan)
 
 </details>
 

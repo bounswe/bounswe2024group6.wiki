@@ -53,7 +53,7 @@
 4. **Post Module ↔ Database**: 
    - Ensure the related posts with chosen tags correctly fetched from database.
    - Ensure that the user can visualize post that he is allowed to see.
-5. **User Authentication ↔ Quiz Feed**:  
+5. **User Authentication ↔ Post Feed**:  
    - Verify that only authenticated users can access the private posts.
 
 

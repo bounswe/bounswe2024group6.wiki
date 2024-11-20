@@ -60,6 +60,22 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 5. Connected the profile page with backend and set up dynamic routing.
 6. Made the deployment for presentation, fixed some deployment and performance issues along the way.
 
+### Week 6: October 28 - November 3
+
+### Week 7: November 4 - November 10
+1. Joined the lab session.
+2. Created the notifications page.
+3. Contributed to Activity Streams 2.0 Detailed Research.
+
+### Week 8: November 11 - November 17
+1. Joined the lab session.
+2. Implemented the dark mode and light/dark mode switch.
+
+### Week 9: November 18 - November 24
+1. Joined the lab session.
+2. Contributed to Customer Milestone 2 Demo Planning.
+
+
 
 <details>
 

@@ -74,6 +74,7 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 ### Week 9: November 18 - November 24
 1. Joined the lab session.
 2. Contributed to Customer Milestone 2 Demo Planning.
+3. Resolved Merge Conflicts in PRs #478, #493, #500, #522.
 
 
 

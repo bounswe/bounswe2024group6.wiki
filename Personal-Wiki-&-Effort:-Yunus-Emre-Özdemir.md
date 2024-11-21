@@ -75,6 +75,7 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 1. Joined the lab session.
 2. Contributed to Customer Milestone 2 Demo Planning.
 3. Resolved Merge Conflicts in PRs #478, #493, #500, #522.
+4. Created the quiz creation page.
 
 
 

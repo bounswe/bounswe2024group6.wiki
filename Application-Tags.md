@@ -18,3 +18,14 @@ Tags selected by the post creator to determine the difficulty of the content ([C
 Tags selected by the quiz creator to determine the difficulty of the quiz ([CEFR](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions) A1, A2, B1...).
 ### Category
 Related topic of the quiz.
+* Activities
+* Basics
+* Education
+* Food
+* Health
+* Other
+* Shopping
+* Family
+* Sports
+* Travel
+* Work

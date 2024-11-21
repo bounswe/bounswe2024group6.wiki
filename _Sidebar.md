@@ -59,7 +59,7 @@
 * [User Scenario 4](./User-Scenario-4)
 * [User Scenario 5](./User-Scenario-5)
 * [RAM](https://github.com/bounswe/bounswe2024group6/wiki/Responsibility-Assignment-Matrix-%E2%80%90-CMPE-451)
-* [Tags Documentation](./Application-Tags-(Draft))
+* [Tags Documentation](./Application-Tags)
 * [Domain Specific Improvement Ideas](https://github.com/bounswe/bounswe2024group6/wiki/Improvements-For-the-Project-for-Domain-Specificity)
 * [Lab-6 User Stories](./Lab‐6-User-Stories)
 * [Customer Milestone 2 Plan](https://github.com/bounswe/bounswe2024group6/wiki/Customer-Milestone-2-Demo-Plan)

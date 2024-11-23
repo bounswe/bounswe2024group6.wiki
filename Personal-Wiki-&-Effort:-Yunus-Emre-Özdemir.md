@@ -79,6 +79,8 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 5. Created Frontend Testing Environment by setting up vitest, msw, and @testing-library/react.
 6. Created the Forum page tests.
 7. Persisted Like Button Color (is_liked information) on navigation and refresh.
+8. Implemented the Post Unlike Functionality.
+9. Connected Bookmark Functionality to backend.
 
 
 

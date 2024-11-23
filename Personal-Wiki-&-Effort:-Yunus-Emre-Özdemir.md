@@ -78,6 +78,7 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 4. Created the quiz creation page.
 5. Created Frontend Testing Environment by setting up vitest, msw, and @testing-library/react.
 6. Created the Forum page tests.
+7. Persisted Like Button Color (is_liked information) on navigation and refresh.
 
 
 

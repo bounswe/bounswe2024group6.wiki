@@ -82,6 +82,8 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 8. Implemented the Post Unlike Functionality.
 9. Connected Bookmark Functionality to backend.
 10. Implemented Follow/Unfollow Functionality.
+11. Connected Notifications Functionality to backend.
+12. Implemented the Comments section of the Post page.
 
 
 

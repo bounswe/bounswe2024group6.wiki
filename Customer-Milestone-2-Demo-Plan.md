@@ -14,7 +14,9 @@ The demo will consist of two parts. The first is the front-end presentation, whe
 * Going into a users page from their comment
 * Following a user while in their page
 * Creating a post
+
 functionalities will be shown. For the mobile part of the demo, 
+
 * Go to notifications
 * Go to user profile from notifications
 * Follow user

@@ -10,7 +10,7 @@ The demo will consist of two parts. The first is the front-end presentation, whe
 * Dark/Light Mode
 * Forum Feed
 * Going into comments of a forum post
-* Bookmarking a comment
+* Bookmarking a post
 * Going into a users page from their comment
 * Following a user while in their page
 * Creating a post

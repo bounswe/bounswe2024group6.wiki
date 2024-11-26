@@ -84,6 +84,7 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 10. Implemented Follow/Unfollow Functionality.
 11. Connected Notifications Functionality to backend.
 12. Implemented the Comments section of the Post page.
+13. Deployed the project and fixed issues encountered.
 
 
 

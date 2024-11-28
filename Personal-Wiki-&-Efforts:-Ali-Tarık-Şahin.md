@@ -45,3 +45,40 @@ Hi 👋 I am Ali Tarık Şahin, a senior Computer Engineering Student studying @
 |Finalise Post Component Design |  [issue319](https://github.com/bounswe/bounswe2024group6/issues/319)    |  1 hour 30 minutes     | 
 | Pair Programming with elifnurdeniz on creation of post component   |  [frontend-meeting-notes](https://github.com/bounswe/bounswe2024group6/wiki/Frontend-Meeting-2)  |  3 hours     | 
 
+### Week 4: October 26 - November 2
+
+| Task                                | Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+|Research: Activity Streams 2.0 |  [issue447](https://github.com/bounswe/bounswe2024group6/issues/447)    |  3 hours     | 
+| Initial Designs of Quiz Components and Pages |  [issue454](https://github.com/bounswe/bounswe2024group6/issues/454) |  4 hours     | 
+
+### Week 5: November 3 - November 10
+
+| Task                                | Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+|Lab 5 Pull Request (Web Standard research and use case decisions) |  [pr478](https://github.com/bounswe/bounswe2024group6/pull/478)    |  2 hours     | 
+|Frontend-454 Developed Quiz Solving Pages |  [pr475](https://github.com/bounswe/bounswe2024group6/pull/475)    |  6 hours     | 
+
+### Week 6: November 11 - November 18
+
+| Task                                | Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| [Lab] Frontend: Implement Night Mode Feature    |  [issue490](https://github.com/bounswe/bounswe2024group6/issues/490)  |  90 mins     | 
+|[FRONTEND]: Create Login-Register Pages |  [issue499](https://github.com/bounswe/bounswe2024group6/issues/499)    |  8 hours     | 
+
+### Week 7: November 19 - November 26
+
+| Task                                | Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| [Lab] Documentation: User Experience Decisions |  [issue513](https://github.com/bounswe/bounswe2024group6/issues/513)    |  2 hours     | 
+| Connect Frontend Features to the Backend     |  [issue536](https://github.com/bounswe/bounswe2024group6/issues/536)     |  10 hours     | 
+| Add Favicon and Update the Tab Name     |  [issue614](https://github.com/bounswe/bounswe2024group6/issues/614)  |  1 hour    |
+| Fix Autofilling in Login and Register |  [issue619](https://github.com/bounswe/bounswe2024group6/issues/619)    |  2 hours     | 
+| Fix Token Validation, Refreshing and Route Protection     |  [issue625](https://github.com/bounswe/bounswe2024group6/issues/625)  |  3 hours     | 
+| Add Skeletons to The Pages Where Data Fetching is Required   |  [issue634](https://github.com/bounswe/bounswe2024group6/issues/634)  |  3 hours    |
+| Fix the Logo Functionality in the Navbar |  [issue638](https://github.com/bounswe/bounswe2024group6/issues/638)    |  1 hour     | 
+| Adjust the Skeletons and the Display of the Comments Page   |  [issue641](https://github.com/bounswe/bounswe2024group6/issues/641)  |  30 mins     | 
+| Create Notification Box   |  [issue651](https://github.com/bounswe/bounswe2024group6/issues/651)  |  3 hours     |
+| Write Unit Tests for Compose Post Functionality   |  [issue680](https://github.com/bounswe/bounswe2024group6/issues/680)  |  5 hours     |
+
+

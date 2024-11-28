@@ -62,13 +62,11 @@ I'm a 4rd grade student at Boğaziçi University. I am very passionate about my 
 1. Joined weekly and lab meeting.
 2. Start designing quiz components and initial solving page at a frontend meeting
 3. Edited profile page and added a drop-down page for extra options when clicked on profile image on navbar.
-4. 
 
 ### Week 7: November 3 - November 9
 1. Reviewed current project status in lab meeting.
 2. Joined weekly and lab meeting.
 3. Started documenting and adding application tags to wiki.
-4. 
 
 ### Week 8: November 10 - November 16
 1. Joined weekly and lab meeting.

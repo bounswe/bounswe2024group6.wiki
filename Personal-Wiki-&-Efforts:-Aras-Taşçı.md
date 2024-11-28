@@ -64,7 +64,6 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 | Fix `docker-compose.yml` Not Having Database Volume                                    | [#530](https://github.com/bounswe/bounswe2024group6/issues/530)                                         | 1 hour     |
 | Create Comment Model                                                                   | [#524](https://github.com/bounswe/bounswe2024group6/issues/524)                                         | 1.5 hours  |
 ### Week 7: November 20 - November 26
-### Code Related and Non-Code Related Significant Issues
 
 | Task                                                                                   | Link                                                                                                     | Duration   |
 |----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|------------|

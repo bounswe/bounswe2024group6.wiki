@@ -2,7 +2,7 @@
 
 
 ## About
-I'm a 4rd grade student in Boğaziçi University. I am very passionate about my major and have great time management skills.
+I'm a 4rd grade student at Boğaziçi University. I am very passionate about my major and have great time management skills.
 
 ## Skills
 * Programming skills in Java, Python, C, C++ etc.
@@ -57,6 +57,58 @@ I'm a 4rd grade student in Boğaziçi University. I am very passionate about my 
 4. Determined implemented requirements for this milestone to be used in release tag.
 5. Presented the frontend features in milestone presentation.
 6. Updated diagrams and requirements based on the review from last week.
+
+### Week 6: October 28 - November 3
+1. Joined weekly and lab meeting.
+2. Start designing quiz components and initial solving page at a frontend meeting
+3. Edited profile page and added a drop-down page for extra options when clicked on profile image on navbar.
+4. 
+
+### Week 7: November 3 - November 9
+1. Reviewed current project status in lab meeting.
+2. Joined weekly and lab meeting.
+3. Started documenting and adding application tags to wiki.
+4. 
+
+### Week 8: November 10 - November 16
+1. Joined weekly and lab meeting.
+2. Implemented mock quiz feed and quiz card. 
+3. Added a mock resume quiz from where we left of feature.
+4. Created a user scenario for continuing unfinished quizzes.
+
+
+### Week 8: November 17 - November 23
+1. Joined weekly and lab meeting.
+2. Finalised quiz feed and quiz card design.
+3. Created Customer Milestone 2 demo plan
+4. Created quiz results page.
+5. Added more functionalities to profile icon and made it navigate to profile page.
+6. Finalised application tags.
+7. Added tags to the related field in the code and changed designs.
+8. Added a photograph feature to quizzes and applied the design changes everywhere necessary.
+9. Created Profile page related JSON request and response formats.
+10. Fixed the design error on profile icon.
+11. Implemented sorting by date and like count feature for forum page.
+12. Made filtering by tags functional.
+13. Fixed a bug for non-working difficulty tag in posts.
+14. Implemented other/own users' profile views and connected them to backend.
+15. Replaced mock profile page path with the real usernames.
+16. Reviewed profile and quiz related json responses and asked for the required changes to backend.
+17. Added missing features to profile page after the changes in the backend.
+
+### Week 8: November 24 - November 30
+1. Joined weekly and lab meeting.
+2. Created a popover for users in post and quizzes which will give details about the creator.
+3. Created a profile edit page.
+4. Listed bookmarked posts in related profile tab.
+5. Fixed a issue of missing usernames in profile created posts section.
+6. Fixed follower count not updating after follow operation issue in every related place.
+7. Made many design related changes to the whole frontend for a better presentation in milestone.
+8. Fixed an issue related to post comments' missing contents.
+9. Created profile page unit tests.
+10. Listed implemented requirements for the 2nd milestone to be added to the report.
+11. Fixed some dark mode display related issues.
+12. Prepared for milestone customer demo and took part in presentation. 
 
 ##
 

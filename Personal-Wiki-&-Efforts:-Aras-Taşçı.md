@@ -52,6 +52,39 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 | Fix Mock Data Creation | [#380](https://github.com/bounswe/bounswe2024group6/issues/380) | 15 mins | 
 | Fix Quiz View Endpoint Data Structure | [#389](https://github.com/bounswe/bounswe2024group6/issues/389) | 15 mins | 
 
+### Week 5: November 6 - November 12
+| Task                                                                                   | Link                                                                                                     | Duration   |
+|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|------------|
+| Hosted Lab Meeting 6                                                                   | [#494](https://github.com/bounswe/bounswe2024group6/issues/494)                                         | 2 hours    |
+### Week 6: November 13 - November 19
+| Task                                                                                   | Link                                                                                                     | Duration   |
+|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|------------|
+| Deploying Backend Separately                                                           | [#515](https://github.com/bounswe/bounswe2024group6/issues/515)                                         | 1.5 hours  |
+| Create Docker Compose Configuration for BACKEND-DEV Branch                             | [#579](https://github.com/bounswe/bounswe2024group6/issues/579)                                         | 1.5 hours  |
+| Fix `docker-compose.yml` Not Having Database Volume                                    | [#530](https://github.com/bounswe/bounswe2024group6/issues/530)                                         | 1 hour     |
+| Create Comment Model                                                                   | [#524](https://github.com/bounswe/bounswe2024group6/issues/524)                                         | 1.5 hours  |
+### Week 7: November 20 - November 26
+### Code Related and Non-Code Related Significant Issues
+
+| Task                                                                                   | Link                                                                                                     | Duration   |
+|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|------------|
+| Merge dev branch to main for Release                                                   | [#691](https://github.com/bounswe/bounswe2024group6/issues/691)                                         | 15 mins    |
+| Fix Multiple Quizzes Returning in Solved Quizzes Endpoint                              | [#678](https://github.com/bounswe/bounswe2024group6/issues/678)                                         | 30 mins    |
+| Unit Tests for Quiz Endpoints                                                          | [#672](https://github.com/bounswe/bounswe2024group6/issues/672)                                         | 2 hours    |
+| Get Latest Quiz Review Endpoint                                                        | [#666](https://github.com/bounswe/bounswe2024group6/issues/666)                                         | 1.5 hours  |
+| Optimize Backend Word Database Population                                              | [#664](https://github.com/bounswe/bounswe2024group6/issues/664)                                         | 2 hours    |
+| Implement Quiz Recommendation Endpoint                                                 | [#657](https://github.com/bounswe/bounswe2024group6/issues/657)                                         | 2 hours    |
+| Provide Additional Info in Quiz Results Endpoint                                       | [#627](https://github.com/bounswe/bounswe2024group6/issues/627)                                         | 1.5 hours  |
+| Followers / Following Endpoints                                                        | [#613](https://github.com/bounswe/bounswe2024group6/issues/613)                                         | 2 hours    |
+| Auxiliary Quiz Endpoints                                                               | [#610](https://github.com/bounswe/bounswe2024group6/issues/610)                                         | 1 hour     |
+| Remove Authentication for Quiz Feed                                                    | [#601](https://github.com/bounswe/bounswe2024group6/issues/601)                                         | 30 mins    |
+| Improve Quiz Endpoints                                                                 | [#585](https://github.com/bounswe/bounswe2024group6/issues/585)                                         | 2 hours    |
+| Review Quiz Endpoints                                                                  | [#582](https://github.com/bounswe/bounswe2024group6/issues/582)                                         | 2.5 hours  |
+| Implement Quiz Progress Functionality                                                  | [#520](https://github.com/bounswe/bounswe2024group6/issues/520)                                         | 2 hours    |
+| Implement Create / Get Endpoints for Questions / Quizzes                               | [#519](https://github.com/bounswe/bounswe2024group6/issues/519)                                         | 2.5 hours  |
+| Profile Update Serializer Request Check                                                | [#649](https://github.com/bounswe/bounswe2024group6/issues/649)                                         | 30 mins    |
+| Add Author to Post Details Endpoint                                                    | [#632](https://github.com/bounswe/bounswe2024group6/issues/632)                                         | 1 hour     |
+
 
 ## My Weekly Personal Effort Journal from CMPE352
 

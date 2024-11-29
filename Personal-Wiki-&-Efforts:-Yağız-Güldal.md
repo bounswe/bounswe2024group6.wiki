@@ -87,3 +87,26 @@ Hi 👋 I am Yağız Güldal, a senior year Computer Engineering Student studyin
 | Implement the search page - Mobile | [Issue #465](https://github.com/bounswe/bounswe2024group6/issues/465) | 6 hours | 
 | Host & Create Meeting Notes | [Issue #504](https://github.com/bounswe/bounswe2024group6/issues/504) | 1 hour |
 
+### Week 9: Nov 19
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Milestone 2 Demo Plan | [Issue #509](https://github.com/bounswe/bounswe2024group6/issues/509) | 1 hour |
+| Creating Help Document for Backend | [Issue #537](https://github.com/bounswe/bounswe2024group6/issues/537) | 1 hour | 
+| Create Prerelease for Milestone 2 | [Issue #707](https://github.com/bounswe/bounswe2024group6/issues/707) | 1 hour |
+| Login Token Management for Mobile | [Issue #531](https://github.com/bounswe/bounswe2024group6/issues/531) | 1 hour |
+| Unit Tests for Card Components (Mobile) | [Issue #586](https://github.com/bounswe/bounswe2024group6/issues/586) | 2 hours | 
+| Connect Profile to Backend (Mobile) | [Issue #603](https://github.com/bounswe/bounswe2024group6/issues/603) | 7 hours | 
+| Connect notifications to the Backend (Mobile) | [Issue #631](https://github.com/bounswe/bounswe2024group6/issues/631) | 2 hours | 
+| Add visual cues to login/register (Mobile) | [Issue #646](https://github.com/bounswe/bounswe2024group6/issues/646) | 30 mins | 
+| Fix profile page not refreshing (Mobile) | [Issue #648](https://github.com/bounswe/bounswe2024group6/issues/631) | 30 mins | 
+| Fix the tests throwing errors when running the app (Mobile) | [Issue #668](https://github.com/bounswe/bounswe2024group6/issues/668) | 1 hour | 
+| Help diagnose why APK quit when opened | [Issue #670](https://github.com/bounswe/bounswe2024group6/issues/670) | 90 mins |
+| Fix typing errors in profile page | [Issue #676](https://github.com/bounswe/bounswe2024group6/issues/676) | 15 mins |
+| Fix a broken unit test (Mobile) | [Issue #685](https://github.com/bounswe/bounswe2024group6/issues/685) | 30 mins |
+| Change IP to the real deployment IP (Mobile) | [Issue #700](https://github.com/bounswe/bounswe2024group6/issues/700) | 5 mins |
+
+
+
+### Week 10: Nov 26
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|

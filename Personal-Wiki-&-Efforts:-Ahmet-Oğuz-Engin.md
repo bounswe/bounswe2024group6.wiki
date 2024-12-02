@@ -72,7 +72,7 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 |-------------------------------------|-------------------------------------------|----------|
 | Do a research about mobile design to redesign mobile pages.  | - | 140 mins |
 
-### Week 6: Oct 27
+### Week 6: Oct 29
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 | Redesign quiz pages.  | [#452](https://github.com/bounswe/bounswe2024group6/issues/452) | 320 mins |

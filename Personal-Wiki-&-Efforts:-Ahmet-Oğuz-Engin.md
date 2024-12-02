@@ -98,4 +98,28 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 | Enable dark mode on quiz pages. | [#505](https://github.com/bounswe/bounswe2024group6/issues/505) | 220 mins |
 | Reviewed the PR including search page. | [#465](https://github.com/bounswe/bounswe2024group6/issues/465) | 60 mins |
 
+### Week 10: Nov 19
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Connect Quiz Feed to Backend | [#599](https://github.com/bounswe/bounswe2024group6/issues/599) | 150 mins |
+| Connect Quiz Creation to the Backend | [#606](https://github.com/bounswe/bounswe2024group6/issues/606) | 180 mins |
+| Connect Quiz Details to the Backend | [#620](https://github.com/bounswe/bounswe2024group6/issues/620) | 100 mins |
+| Integrating Quiz Solution Logic with Backend Systems | [#624](https://github.com/bounswe/bounswe2024group6/issues/624) | 300 mins |
+| Connect Quiz Results to Backend | [#656](https://github.com/bounswe/bounswe2024group6/issues/656) | 120 mins |
+| Enable Review Feature for Solved Quizzes on Mobile | [#660](https://github.com/bounswe/bounswe2024group6/issues/660) | 120 mins |
+| Solve the bug which causes App to stop | [#670](https://github.com/bounswe/bounswe2024group6/issues/670) | 300 mins |
+| Create Unit Tests for Testing Quiz Review | [#682](https://github.com/bounswe/bounswe2024group6/issues/682) |150 mins |
+| Quiz Recommendation According to Solved Quiz Level | [#702](https://github.com/bounswe/bounswe2024group6/issues/702) | 80 mins |
+| Resume Quiz After Interruption | [#705](https://github.com/bounswe/bounswe2024group6/issues/705) | 80 mins |
+| Create a quiz recommendation end point - Review | [#659](https://github.com/bounswe/bounswe2024group6/pull/659) | 25 mins | 
+| Connect Profile to Backend - Review | [#603](https://github.com/bounswe/bounswe2024group6/issues/603)  | 40 mins |
 
+
+### Week 10: Nov 26
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+
+
+### Week 10: Dec 3
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|

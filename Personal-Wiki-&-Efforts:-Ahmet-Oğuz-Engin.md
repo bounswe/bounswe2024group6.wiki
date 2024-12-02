@@ -115,11 +115,11 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 | Connect Profile to Backend - Review | [#603](https://github.com/bounswe/bounswe2024group6/issues/603)  | 40 mins |
 
 
-### Week 10: Nov 26
+### Week 11: Nov 26
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 
 
-### Week 10: Dec 3
+### Week 12: Dec 3
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|

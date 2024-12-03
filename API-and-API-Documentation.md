@@ -212,10 +212,9 @@ This document outlines the acceptance criteria and provides examples for API end
   "error": "Multiple quiz progresses found"
 }
 ```
-## Example Commit
-Here's [the Milestone 2 Report commit](https://github.com/bounswe/bounswe2024group6/commit/198cfe89c4febfd43a801f6b56dda37a85c76edc) in which we listed the complete documentation of our API up to Milestone 2.
 
 ## Example Related PRs
+We can consider the backend team as the main contributors to the following work (Aras, Kaan, Oktay, Halil).
 Here are **some** of the PRs regarding API development:
 | **Title**                                      | **PR**            | **Description**                                                       |
 |------------------------------------------------|-------------------|------------------------------------------------------------------------|
@@ -226,6 +225,8 @@ Here are **some** of the PRs regarding API development:
 | feat(backend): improve quiz result endpoint and add quiz review endpoint | [#628](https://github.com/bounswe/bounswe2024group6/pull/628) | Enhanced quiz result endpoint and added support for reviews.          |
 | Backend like unlike post                       | [#481](https://github.com/bounswe/bounswe2024group6/pull/481) | Implemented functionality for liking and unliking posts.              |
 
+## Example Commit
+Here's [the Milestone 2 Report commit](https://github.com/bounswe/bounswe2024group6/commit/198cfe89c4febfd43a801f6b56dda37a85c76edc) in which we listed the complete documentation of our API up to Milestone 2.
 
 ## Example Related Issues
 Here are **some** of the issues regarding API development:

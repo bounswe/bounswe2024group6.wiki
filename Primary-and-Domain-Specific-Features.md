@@ -60,6 +60,10 @@
 
 #### Acceptance Criteria
 
+* Users should be able to optionally add a picture for a quiz while creating it.
+* Users should be able to optionally add pictures to the questions of a quiz while creating it.
+* The system should be able to recommend pictures to the users while creating a quiz.
+
 
 
 

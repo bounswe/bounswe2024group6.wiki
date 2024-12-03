@@ -261,3 +261,19 @@ In order to test the functionality overall, we are planning to apply integration
 ### Mobile
 [#586](https://github.com/bounswe/bounswe2024group6/issues/586) \
 [#682](https://github.com/bounswe/bounswe2024group6/issues/682)
+
+
+## Related PRs 
+### Frontend 
+[PR #684](https://github.com/bounswe/bounswe2024group6/pull/684) \
+[PR #576](https://github.com/bounswe/bounswe2024group6/pull/576) \
+[PR #587](https://github.com/bounswe/bounswe2024group6/pull/587) \
+[PR #694](https://github.com/bounswe/bounswe2024group6/pull/694)
+
+### Backend
+[PR #695](https://github.com/bounswe/bounswe2024group6/pull/695) \
+[PR #673](https://github.com/bounswe/bounswe2024group6/pull/673)
+
+### Mobile 
+[PR #591](https://github.com/bounswe/bounswe2024group6/pull/591) \
+[PR #687](https://github.com/bounswe/bounswe2024group6/pull/687)

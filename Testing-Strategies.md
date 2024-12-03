@@ -16,14 +16,8 @@ The forum component test suite validates core functionality of the forum interfa
 - **Post Components**
   - Post card rendering and layout
   - Dynamic content population
-  - Media attachment handling
   - Interactive element functionality
 
-- **User Interactions**
-  - Like/unlike functionality
-  - Comment thread expansion
-  - Share feature validation
-  - Report mechanism testing
 
 ### 2. Forum Compose Tests (`forumCompose.test.tsx`)
 Tests focusing on post creation functionality:
@@ -34,15 +28,8 @@ Tests focusing on post creation functionality:
   - Input sanitization checks
   - Error message display
 
-- **Media Handling**
-  - Image upload functionality
-  - File type validation
-  - Size limit enforcement
-  - Preview generation
-
 - **Submission Process**
   - Form data collection
-  - API interaction verification
   - Loading state management
   - Success/error handling
 
@@ -122,22 +109,6 @@ rest.get('/api/feed', (req, res, ctx) => {
 - Unit Test Coverage: Minimum 60%
 - Integration Test Coverage: Minimum 50%
 
-## Best Practices
-
-1. **Test Organization**
-   - One test file per component
-   - Clear test descriptions
-   - Logical test grouping
-
-2. **Mocking Strategy**
-   - Minimal API mocking
-   - Realistic data scenarios
-   - Error case handling
-
-3. **Performance Considerations**
-   - Efficient test execution
-   - Proper cleanup
-   - Resource management
 
 # Mobile Testing Documentation
 

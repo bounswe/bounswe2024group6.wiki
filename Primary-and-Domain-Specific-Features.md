@@ -11,6 +11,7 @@
 * Users should be able to see their liked or bookmarked content.
 
 #### Related Work
+* [PR #369](https://github.com/bounswe/bounswe2024group6/pull/369)
 * [PR #557](https://github.com/bounswe/bounswe2024group6/pull/557)
 * [PR #500](https://github.com/bounswe/bounswe2024group6/pull/500)
 * [PR #643](https://github.com/bounswe/bounswe2024group6/pull/643)
@@ -40,7 +41,10 @@
 
 #### Related Work
 * [PR #408](https://github.com/bounswe/bounswe2024group6/pull/408)
+* [PR #443](https://github.com/bounswe/bounswe2024group6/pull/443/files)
+* [PR #534](https://github.com/bounswe/bounswe2024group6/pull/534)
 * [PR #636](https://github.com/bounswe/bounswe2024group6/pull/636)
+* [PR #472](https://github.com/bounswe/bounswe2024group6/pull/472)
 * [PR #527](https://github.com/bounswe/bounswe2024group6/pull/527)
 * [PR #323](https://github.com/bounswe/bounswe2024group6/pull/323)
 * [PR #484](https://github.com/bounswe/bounswe2024group6/pull/484)
@@ -112,6 +116,9 @@
 
 #### Related Work
 * [PR #573](https://github.com/bounswe/bounswe2024group6/pull/573)
+* [PR #659](https://github.com/bounswe/bounswe2024group6/pull/659)
+* [PR #628](https://github.com/bounswe/bounswe2024group6/pull/628)
+* [PR #573](https://github.com/bounswe/bounswe2024group6/pull/573)
 * [PR #706](https://github.com/bounswe/bounswe2024group6/pull/706)
 * [PR #703](https://github.com/bounswe/bounswe2024group6/pull/703)
 * [PR #667](https://github.com/bounswe/bounswe2024group6/pull/667)
@@ -143,6 +150,9 @@
 
 #### Related Work
 ##### Backend
+* [PR #502](https://github.com/bounswe/bounswe2024group6/pull/502)
+* [PR #608](https://github.com/bounswe/bounswe2024group6/pull/608)
+
 ##### Frontend
 ##### Mobile
 

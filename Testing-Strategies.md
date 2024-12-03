@@ -256,3 +256,14 @@ The testing phase demonstrates robust functionality across all tested components
 - Visual feedback systems
 
 The successful completion of all test suites indicates the application's readiness for deployment, with strong reliability in both core functionality and user experience features.
+
+# Backend Testing Strategies
+
+
+## Unit Testing
+We have implemented unit testing for the endpoints that we have implemented in backend. For this purpose we have utilized built-in testing library of Django. In the Backend folder next to the manage.py file we have tests.py in which we put our unit tests. We have implemented a considerable number of them and we will continue to implement them. How those tests work are as follows. For example for logout. First it registers a user and then log in utilizing signup and login endpoints then tries the logout function with multiple test scenarios.
+
+
+## Integration Testing
+
+In order to test the functionality overall, we are planning to apply integration tests. We are planning to use big bang approach, we will test it with a method where all components are integrated simultaneously. To apply integration testing we are going to use Django Rest build in test library again.

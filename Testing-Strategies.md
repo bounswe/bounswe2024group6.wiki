@@ -121,15 +121,12 @@ This document outlines the comprehensive testing process conducted on the mobile
 - **CommentCard**
   - Comment content rendering
   - User interaction handling
-  - Metadata display verification
 
 - **PostCard**
   - Content presentation
-  - Media handling
   - Interactive element functionality
 
 - **QuizCard**
-  - Quiz metadata display
   - Difficulty level indication
   - User engagement metrics
 
@@ -148,7 +145,6 @@ This document outlines the comprehensive testing process conducted on the mobile
 
 #### Quiz Review Interface
 - Question navigation
-- Answer selection handling
 - Color-coded feedback system
   - Correct answers: Green
   - Incorrect answers: Red
@@ -164,14 +160,10 @@ This document outlines the comprehensive testing process conducted on the mobile
 - Quiz information accuracy
   - Title
   - Author information
-  - Difficulty metrics
-  - Engagement statistics
 
 ### Error Handling
 - API failure scenarios
 - Error message display
-- Recovery mechanisms
-- State management during failures
 
 ## Test Results
 
@@ -192,6 +184,9 @@ Tests:       13 passed, 13 total
 Snapshots:   0 total
 Time:        7.164 s
 ```
+
+## Testing Tools & Libraries
+- testing-library/react-native
 
 ## Key Testing Metrics
 - Test Suites: 100% pass rate (5/5)
@@ -229,6 +224,8 @@ The testing phase demonstrates robust functionality across all tested components
 - Visual feedback systems
 
 The successful completion of all test suites indicates the application's readiness for deployment, with strong reliability in both core functionality and user experience features.
+
+
 
 # Backend Testing Strategies
 

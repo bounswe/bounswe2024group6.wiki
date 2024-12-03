@@ -51,6 +51,11 @@
 
 #### Acceptance Criteria
 
+* Users should be able to access a built-in dictionary from the app.
+* Users should be able to see the meaning of the word and translations from the dictionary.
+* Users should be able to see example usages of the word from the dictionary.
+* Users should be able to bookmark words while using the dictionary.
+
 ### 3. Optional Visual Aid for Quizzes
 
 #### Acceptance Criteria

@@ -119,9 +119,8 @@ rest.get('/api/feed', (req, res, ctx) => {
 
 ## Coverage Requirements
 
-- Unit Test Coverage: Minimum 80%
-- Integration Test Coverage: Minimum 70%
-- Critical Path Coverage: 100%
+- Unit Test Coverage: Minimum 60%
+- Integration Test Coverage: Minimum 50%
 
 ## Best Practices
 
@@ -228,7 +227,10 @@ Time:        7.164 s
 - Individual Tests: 100% pass rate (13/13)
 - Execution Time: 7.164 seconds
 
-## Test Coverage Areas
+## Coverage Requirements
+
+- Unit Test Coverage: Minimum 60%
+- Integration Test Coverage: Minimum 50%
 
 ### Functional Testing
 - Component rendering
@@ -267,3 +269,8 @@ We have implemented unit testing for the endpoints that we have implemented in b
 ## Integration Testing
 
 In order to test the functionality overall, we are planning to apply integration tests. We are planning to use big bang approach, we will test it with a method where all components are integrated simultaneously. To apply integration testing we are going to use Django Rest build in test library again.
+
+## Coverage Requirements
+
+- Unit Test Coverage: Minimum 70%
+- Integration Test Coverage: Minimum 80%

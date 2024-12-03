@@ -3,8 +3,6 @@
 ## Overview
 This document outlines the acceptance criteria and provides examples for API endpoints, expected inputs, outputs, and associated documentation to ensure clear and comprehensive evaluation.
 
----
-
 ## General Acceptance Criteria
 
 1. **Functionality:**
@@ -214,7 +212,8 @@ This document outlines the acceptance criteria and provides examples for API end
   "error": "Multiple quiz progresses found"
 }
 ```
-
+## Example Commit
+Here's [the Milestone 2 Report commit](https://github.com/bounswe/bounswe2024group6/commit/198cfe89c4febfd43a801f6b56dda37a85c76edc) in which we listed the complete documentation of our API up to Milestone 2.
 
 ## Example Related PRs
 Here are **some** of the PRs regarding API development:

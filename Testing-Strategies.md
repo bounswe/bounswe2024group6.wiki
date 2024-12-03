@@ -274,3 +274,19 @@ In order to test the functionality overall, we are planning to apply integration
 
 - Unit Test Coverage: Minimum 70%
 - Integration Test Coverage: Minimum 80%
+
+## Related Issues 
+
+### Fronted
+[#680](https://github.com/bounswe/bounswe2024group6/issues/680) \
+[#572](https://github.com/bounswe/bounswe2024group6/issues/572) \
+[#577](https://github.com/bounswe/bounswe2024group6/issues/577) \
+[#690](https://github.com/bounswe/bounswe2024group6/issues/690)
+
+### Backend
+[#688](https://github.com/bounswe/bounswe2024group6/issues/688) \
+[#672](https://github.com/bounswe/bounswe2024group6/issues/672)
+
+### Mobile
+[#586](https://github.com/bounswe/bounswe2024group6/issues/586) \
+[#682](https://github.com/bounswe/bounswe2024group6/issues/682)

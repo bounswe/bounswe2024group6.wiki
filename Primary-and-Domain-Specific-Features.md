@@ -10,8 +10,6 @@
 * Users should be able to see other users' interactions (solved/created quizzes, posts)
 * Users should be able to see their liked or bookmarked content.
 
-#### Examples
-
 #### Related Work
 * [PR #557](https://github.com/bounswe/bounswe2024group6/pull/557)
 * [PR #500](https://github.com/bounswe/bounswe2024group6/pull/500)
@@ -39,8 +37,6 @@
 * Post language levels can be properly categorized (C1, C2, etc.)
 * Posts display author information
 * Posts can be liked, bookmarked or commented on
-
-#### Examples
 
 #### Related Work
 * [PR #408](https://github.com/bounswe/bounswe2024group6/pull/408)
@@ -70,7 +66,6 @@
 * The results should be filtered via tags and type.
 * Search should be customized dependent on user.
 
-#### Examples
 
 #### Related Work
 * [PR #621](https://github.com/bounswe/bounswe2024group6/pull/621)
@@ -89,7 +84,6 @@
 * Users should get notified when a user interacts with them or the content they have created.
 * The notifications should use Activity Streams 2.0
 
-#### Examples
 
 #### Related Work
 * [PR #609](https://github.com/bounswe/bounswe2024group6/pull/609)
@@ -115,10 +109,9 @@
 * Users should be able to create quizzes.
 * Users should get relevant recommendations when creating questions for a quiz.
 
-#### Examples
-* [Preliminary quiz endpoints pr link](https://github.com/bounswe/bounswe2024group6/pull/573)
 
 #### Related Work
+* [PR #573](https://github.com/bounswe/bounswe2024group6/pull/573)
 * [PR #706](https://github.com/bounswe/bounswe2024group6/pull/706)
 * [PR #703](https://github.com/bounswe/bounswe2024group6/pull/703)
 * [PR #667](https://github.com/bounswe/bounswe2024group6/pull/667)
@@ -148,8 +141,6 @@
 * Users should be able to see example usages of the word from the dictionary.
 * Users should be able to bookmark words while using the dictionary.
 
-#### Examples
-
 #### Related Work
 ##### Backend
 ##### Frontend
@@ -171,7 +162,6 @@
 * Users should be able to optionally add pictures to the questions of a quiz while creating it.
 * The system should be able to recommend pictures to the users while creating a quiz.
 
-#### Examples
 
 #### Related Work
 

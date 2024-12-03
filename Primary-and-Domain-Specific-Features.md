@@ -12,6 +12,14 @@
 
 #### Examples
 
+#### Related Work
+##### Backend
+##### Frontend
+* [PR #500](https://github.com/bounswe/bounswe2024group6/pull/500)
+* [PR #643](https://github.com/bounswe/bounswe2024group6/pull/643)
+##### Mobile
+* [PR #405](https://github.com/bounswe/bounswe2024group6/pull/405)
+* [PR #630](https://github.com/bounswe/bounswe2024group6/pull/630)
 
 #### Main Contributors:
 ##### Backend
@@ -35,6 +43,16 @@
 
 #### Examples
 
+#### Related Work
+##### Backend
+##### Frontend
+* [PR #408](https://github.com/bounswe/bounswe2024group6/pull/408)
+* [PR #636](https://github.com/bounswe/bounswe2024group6/pull/636)
+* [PR #527](https://github.com/bounswe/bounswe2024group6/pull/527)
+##### Mobile
+* [PR #484](https://github.com/bounswe/bounswe2024group6/pull/484)
+* [PR #675](https://github.com/bounswe/bounswe2024group6/pull/675)
+
 
 #### Main Contributors:
 ##### Backend
@@ -57,6 +75,12 @@
 
 #### Examples
 
+#### Related Work
+##### Backend
+* [PR #621](https://github.com/bounswe/bounswe2024group6/pull/621)
+##### Frontend
+##### Mobile
+* [PR #503](https://github.com/bounswe/bounswe2024group6/pull/503)
 
 #### Main Contributors:
 ##### Backend
@@ -73,6 +97,10 @@
 
 #### Examples
 
+#### Related Work
+##### Backend
+##### Frontend
+##### Mobile
 
 #### Main Contributors:
 ##### Backend
@@ -98,6 +126,10 @@
 #### Examples
 * [Preliminary quiz endpoints pr link](https://github.com/bounswe/bounswe2024group6/pull/573)
 
+#### Related Work
+##### Backend
+##### Frontend
+##### Mobile
 
 #### Main Contributors:
 ##### Backend
@@ -120,6 +152,10 @@
 
 #### Examples
 
+#### Related Work
+##### Backend
+##### Frontend
+##### Mobile
 
 #### Main Contributors:
 ##### Backend
@@ -139,6 +175,10 @@
 
 #### Examples
 
+#### Related Work
+##### Backend
+##### Frontend
+##### Mobile
 
 #### Main Contributors:
 ##### Backend

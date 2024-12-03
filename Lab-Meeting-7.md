@@ -9,10 +9,10 @@
 |---|----------------------|
 | 🟢 | Anıl Köse            |
 | 🟢 | Aras Taşçı           |
-| 🟢 | Battal Hazar         |
+| 🟢 | Yağız Güldal         |
 | 🟢 | Oktay Özel           |
-| 🟢 | Ebru Özçakı          |
-| 🟢 | Eymen Esad Çeliktürk |
+| 🟢 | Ahmet Oğuz Engin     |
+| 🟢 | Ali Tarık Şahin |
 | 🟢 | Elif Nur Deniz       |
 | 🟢 | Yunus Emre Özdemir   |
 | ⚫️ | Halil Özkan          |

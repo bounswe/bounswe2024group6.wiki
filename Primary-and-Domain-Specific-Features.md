@@ -1,3 +1,3 @@
 ## Primary Features
 
-### 1. Posts & Content Management
+### 1. Posts 

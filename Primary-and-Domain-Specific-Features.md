@@ -4,19 +4,20 @@
 
 #### Acceptance Criteria
 
-* Users should be able to follow unfollow other users.
-* Users should be able to see other people information.
-* Users should be able to see other people's interactions
+* Users should be able to follow/unfollow other users.
+* Users should be able to see other users' information (username, bio, level etc.).
+* Users should be able to see other users' interactions (solved/created quizzes, posts)
 * Users should be able to see their liked or bookmarked content.
 
 ### 2. Forums
 
 #### Acceptance Criteria
 
+* Users can create posts.
 * Posts can be created with category tags (#Common Mistakes, #Vocabulary, etc.)
-* Post difficulty levels can be properly categorized (C1, C2, etc.)
-* Posts display author information and timestamps
-* Posts can be liked, bookmarked or commented
+* Post language levels can be properly categorized (C1, C2, etc.)
+* Posts display author information
+* Posts can be liked, bookmarked or commented on
 
 ### 3.Search
 
@@ -26,13 +27,30 @@
 * The results should be filtered via tags and type.
 * Search should be customized dependent on user.
 
+### 4. Notifications
+
+* Users should get notified when a user interacts with them or the content they have created.
+* The notifications should use Activity Streams 2.0
+
 
 ## Domain Specific Features
 
-### 3.Quizzes
+### 1. Quizzes
 
 #### Acceptance Criteria
 
+* Users should be able to solve quizzes.
+* Users should be able to browse quizzes.
+* Users should be able to create quizzes.
+* Users should get relevant recommendations when creating questions for a quiz.
+
+### 2. Built-in Dictionary
+
+#### Acceptance Criteria
+
+### 3. Optional Visual Aid for Quizzes
+
+#### Acceptance Criteria
 
 
 

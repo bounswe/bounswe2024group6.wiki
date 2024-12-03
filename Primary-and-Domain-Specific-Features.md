@@ -44,6 +44,9 @@
 * Users should be able to create quizzes.
 * Users should get relevant recommendations when creating questions for a quiz.
 
+### Examples
+* [Preliminary quiz endpoints pr link](https://github.com/bounswe/bounswe2024group6/pull/573)
+
 ### 2. Built-in Dictionary
 
 #### Acceptance Criteria

@@ -15,8 +15,13 @@
 
 #### Main Contributors:
 ##### Backend
+* Oktay Özel
 ##### Frontend
+* Elif Nur Deniz
+* Ali Tarık Şahin
 ##### Mobile
+* Ahmet Oğuz Engin
+* Yağız Güldal
 
 ### 2. Forums
 
@@ -33,8 +38,14 @@
 
 #### Main Contributors:
 ##### Backend
+* Oktay Özel
+* Halil Özkan
 ##### Frontend
+* Yunus Emre Özdemir
+* Ali Tarık Şahin
+* Elif Nur Deniz
 ##### Mobile
+* Anıl Köse
 
 ### 3.Search
 
@@ -49,8 +60,11 @@
 
 #### Main Contributors:
 ##### Backend
+* Halil Özkan
 ##### Frontend
+- (Not implemented yet)
 ##### Mobile
+* Yağız Güldal
 
 ### 4. Notifications
 
@@ -62,8 +76,13 @@
 
 #### Main Contributors:
 ##### Backend
+* Oktay Özel
 ##### Frontend
+* Yunus Emre Özdemir
+* Ali Tarık Şahin
 ##### Mobile
+* Ahmet Oğuz Engin
+* Yağız Güldal
 
 ## Domain Specific Features
 
@@ -82,8 +101,13 @@
 
 #### Main Contributors:
 ##### Backend
+* Aras Taşçı
 ##### Frontend
+* Elif Nur Deniz
+* Ali Tarık Şahin
+* Yunus Emre Özdemir
 ##### Mobile
+* Ahmet Oğuz Engin
 
 ### 2. Built-in Dictionary
 
@@ -99,8 +123,11 @@
 
 #### Main Contributors:
 ##### Backend
+* Kaan Yolcu
 ##### Frontend
+- (Not Implemented Yet)
 ##### Mobile
+* Yağız Güldal
 
 ### 3. Optional Visual Aid for Quizzes
 
@@ -115,9 +142,11 @@
 
 #### Main Contributors:
 ##### Backend
+- (Not Implemented)
 ##### Frontend
+- (Not Implemented)
 ##### Mobile
-
+- (Not Implemented)
 
 
 

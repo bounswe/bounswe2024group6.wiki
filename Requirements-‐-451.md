@@ -134,9 +134,9 @@
 <br>
 
 * 1.3.3.1 Admins shall be able to do everything that a logged-in user can.
-* 1.3.3.2 Admins shall be able to delete any thread. 
-* 1.3.3.3 Admins shall be able to delete any post.
-* 1.3.3.4 Admins shall be able to adjust the tags of a thread.
+* 1.3.3.2 Admins shall be able to delete any post. 
+* 1.3.3.3 Admins shall be able to delete any comment.
+* 1.3.3.4 Admins shall be able to adjust the tags of a post.
 </details>
 
 ## 2. Non-functional Requirements

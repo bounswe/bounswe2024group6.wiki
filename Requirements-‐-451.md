@@ -167,7 +167,6 @@
 * 2.3.1 Passwords maintained in the system's database will be secured through encryption
 * 2.3.2 Private personal information of users (their email(s) and password) shall be concealed from other members
 * 2.3.3 The system should allow only strong passwords for user accounts, combining letters, numbers, and symbols
-* 2.3.4 The system will utilize the HTTPS protocol
 </details>
 
 
@@ -176,6 +175,6 @@
 <br>
 
 * 2.4.1 Compatibility with popular web browsers like Google Chrome, Safari is ensured for the project. 
-* 2.4.2 The users shall be able to enter the system from a smartphone or tablet, both through the Android app and through a web browser.
+* 2.4.2 The users shall be able to enter the system from a smartphone or tablet.
 * 2.4.3 It should be compatible with different popular Operating Systems.
 </details>

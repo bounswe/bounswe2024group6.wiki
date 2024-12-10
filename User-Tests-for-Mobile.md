@@ -41,3 +41,41 @@ The user must be logged in. Ensure the Login test is executed and passed success
 
 
 
+
+## Test 5 - Quiz:
+
+### Precondition:
+Test 1 (Register) must pass successfully. The username and password created in Test 1 are required for this test.
+Assume user is logged in.
+
+1. Open the application.
+2. Navigate to the quiz screen.
+3. Like the quiz via the star button.
+4. Unlike the quiz via the star button.
+6. Verify that star button color style has changed from white to black and like count has increased by 1.
+
+
+## Test 6 - Quiz:
+
+### Precondition:
+Test 1 (Register) must pass successfully. The username and password created in Test 1 are required for this test.
+Assume user is logged in.
+
+1. Open the application.
+2. Navigate to the quiz screen.
+3. Choose a quiz and hit on it.
+4. Hit the take quiz button.
+5. Choose one of the answers and hit next iteratively until you see the finish button.
+6. Hit the finish button.
+7. Verify that question progress on top right has increased by 1.
+8. Verify that you see the results page with your score.
+
+
+## Test 7 - Quiz:
+
+### Precondition:
+Complete the steps in the test 6.
+
+1. Hit the review quiz button.
+2. Hit next button and verify that the correct answer is marked with green and the wrong answer is marked with red if you made it wrong.
+3. Hit the finish button and go back to the quiz main menu. 

@@ -37,5 +37,5 @@
 
 ## 📦 Deliverables
 
-* [#739](https://github.com/bounswe/bounswe2024group6/issues/739)
-* [#751](https://github.com/bounswe/bounswe2024group6/issues/751)
+* Quiz Solve Pages at Frontend [#739](https://github.com/bounswe/bounswe2024group6/issues/739)
+* Comment Test Endpoints [#751](https://github.com/bounswe/bounswe2024group6/issues/751)

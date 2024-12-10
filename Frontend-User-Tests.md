@@ -29,28 +29,53 @@
 2. Fill the Username and Password fields.
 3. Click the Log in button.
 4. Click on the avatar of the first post that came up.
-5. Click on the Profile button on the modal that opened, if you can see the profile of that user with their username, following requirement is satisfied:<br/>
+5. Click on the Profile button on the modal that opened.
 6. Click on the Follow button.
 7. If the button text turned to Unfollow, you followed that user and the following requirement is satisfied:<br/>
 > 1.1.2.15 Logged-in Users shall be able to follow other users.
 8. Click on the Unfollow button, if the button text turned to Follow, you unfollowed that user and the following requirement is satisfied:<br/>
 > 1.1.2.16 Logged-in Users shall be able to unfollow other users.
-9. Follow that person again for later steps.
-10. Click on the Posts, Quizzes and Solved tab, if you can see forum posts/comments, created quizzes and solved quizzes of the user, following requirement is satisfied:<br/>
-> 1.1.2.17 Logged-in Users shall be able to view the created, solved quizzes and the forum posts/comments of another user when viewing their profile.
-11. Click on the Following button and Followers button, if you can see the people following that user and people the user is following, following requirement is satisfied:<br/>
-> 1.1.2.18 Logged-in Users shall be able to view the following/followers of another user from their profile.
-12. Click on your avatar on the top right corner.
-13. Click on the Profile button.
-14. Click on the Following button and Followers button, if you can see the people following you and people you are following, following requirement is satisfied:<br/>
-> 1.1.2.10 Logged-in Users shall be able to view their followers while viewing their profile.
+
 
 ## Test 4
+1. Go to the bulingo home page.
+2. Fill the Username and Password fields.
+3. Click the Log in button.
+4. Click on the avatar of the first post that came up.
+5. Click on the Profile button on the modal that opened.
+6. Click on the Posts, Quizzes and Solved tab, if you can see forum posts/comments, created quizzes and solved quizzes of the user, following requirement is satisfied:<br/>
+> 1.1.2.17 Logged-in Users shall be able to view the created, solved quizzes and the forum posts/comments of another user when viewing their profile.
 
-
-
-7. If you are able to see your own posts under the Posts tab, following requirement is satisfied:<br/>
+## Test 5
+1. Go to the bulingo home page.
+2. Fill the Username and Password fields.
+3. Click the Log in button.
+4. Click the Compose Post Button on the bottom right corner of the screen.
+5. Enter a Title, a Content, a Difficulty and a Category.
+6. Click the Post button.
+7. If you are directed to the forum page and if you can see the post you just created at the top of the forum, following requirement is satisfied:<br/>
+> 1.3.2.3 Logged-in users shall be able to create new posts in the forum.
+8. If your post have the Difficulty and Category Tags you just assigned, following requirement is satisfied:<br/>
+> 1.3.2.4 Logged-in users shall be able to add tags to the post while creating new posts in the forum.
+9. Click on your avatar at the top right corner of the screen.
+10. Click on the Profile button.
+11. If you can see the post you just created under the Posts tab, following requirement is satisfied:<br/>
 > 1.1.2.6 Logged-in Users shall be able to view their own forum posts/comments while viewing their profile.
+
+## Test 6
+1. Go to the bulingo home page.
+2. Fill the Username and Password fields.
+3. Click the Log in button.
+4. Click on the like button on the first post. After the like count is increased, click it again to unlike it. If the like count is decreased, following requirement is satisfied:<br/>
+> 1.3.2.8 Logged-in users shall be able to like/unlike posts and comments.
+
+## Test 7
+1. Go to the bulingo home page.
+2. Fill the Username and Password fields.
+3. Click the Log in button.
+4. Click on the bookmark button on the first post, if the button filled with color, following requirement is satisified:<br/>
+
+
 
 
 8. If you can see the quizzes you created under the Quizzes tab, following requirement is satisfied:<br/>

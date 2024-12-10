@@ -24,15 +24,16 @@
 
 * Planning for Final Presentation 
 * Documentation of Endpoints
-* Implementing System Task
+* Implementing System Tests
 * User Tests
 
 ## 💬 Discussion Summary
 
-* 
-*
-* 
-*
+* A comprehensive planning discussed and tasks assigned by each member
+* Possible new features determined before final presentation
+* Requirements is checked and noted 
+* Missing tests are completed 
+* Frontend team planned their integration of quiz endpoints
 
 
 ## 📦 Deliverables

@@ -40,3 +40,7 @@
 
 * Quiz Solve Pages at Frontend [#739](https://github.com/bounswe/bounswe2024group6/issues/739)
 * Comment Test Endpoints [#751](https://github.com/bounswe/bounswe2024group6/issues/751)
+* User Tests for Frontend [#754](https://github.com/bounswe/bounswe2024group6/issues/754)
+* Final Presentation Plan [#753](https://github.com/bounswe/bounswe2024group6/issues/753)
+* User Tests for Mobile [#752](https://github.com/bounswe/bounswe2024group6/issues/752)
+* Swagger Documentation [#749](https://github.com/bounswe/bounswe2024group6/issues/749)

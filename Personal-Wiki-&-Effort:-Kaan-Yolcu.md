@@ -55,9 +55,15 @@
 ### Week 4: October 22 - October 29
 
 ### Week 5: October 30  - November 6
+* Attended weekly meeting plan 5
+* Attended lab 5
 
 ### Week 5: November 7 - November 14
 * Written Software Quality Plan
+* Attended weekly meeting 6 and 7
+* Attended Lab 6
+* Found CEFR level word dataset populated the database.
+* Created Word , Translation and Relation tables
 
 
 

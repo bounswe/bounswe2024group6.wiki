@@ -44,3 +44,4 @@
 * Final Presentation Plan [#753](https://github.com/bounswe/bounswe2024group6/issues/753)
 * User Tests for Mobile [#752](https://github.com/bounswe/bounswe2024group6/issues/752)
 * Swagger Documentation [#749](https://github.com/bounswe/bounswe2024group6/issues/749)
+* Update Searching functionality [#750](https://github.com/bounswe/bounswe2024group6/issues/750)

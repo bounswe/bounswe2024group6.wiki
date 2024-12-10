@@ -24,8 +24,7 @@
 
 * Planning for Final Presentation 
 * Documentation of Endpoints
-* Implementing System Tests
-* User Tests
+* Planning & writing user tests
 
 ## 💬 Discussion Summary
 

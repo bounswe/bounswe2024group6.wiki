@@ -52,6 +52,14 @@
 |  Mock Data Changes for Post Endpoint | [Issue 336](https://github.com/bounswe/bounswe2024group6/issues/308)| 20 minutes|
 | Fixed Quiz View Endpoint | [Issue 389](https://github.com/bounswe/bounswe2024group6/issues/308)| 35 minutes | 
 
+### Week 4: October 22 - October 29
+
+### Week 5: October 30  - November 6
+
+### Week 5: November 7 - November 14
+
+
+
 
 
 

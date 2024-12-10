@@ -30,7 +30,7 @@ Test 1 (Register) must pass successfully. The username and password created in T
 
 ## Test 4 - Profile:
 
-###Precondition:
+### Precondition:
 
 The user must be logged in. Ensure the Login test is executed and passed successfully.
 

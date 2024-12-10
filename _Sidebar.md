@@ -67,6 +67,7 @@
 * [Customer Milestone 2 Plan](https://github.com/bounswe/bounswe2024group6/wiki/Customer-Milestone-2-Demo-Plan)
 * [Software Quality Plan](https://github.com/bounswe/bounswe2024group6/wiki/Software-Quality-Plan)
 * [Implemented Requirements For Milestone 2](./Implemented-Requirements-Milestone‐2)
+* [Customer Milestone 3 Plan](https://github.com/bounswe/bounswe2024group6/wiki/Demo-Plan-for-Customer-Milestone-3)
 
 ## 🔬 451 Research
 * [Linked Data, Lexvo and WordNet](https://github.com/bounswe/bounswe2024group6/wiki/Brief-Research-on-Linked-Data,-Lexvo-and-WordNet)

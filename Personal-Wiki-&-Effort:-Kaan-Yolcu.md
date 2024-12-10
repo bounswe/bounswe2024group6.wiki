@@ -52,18 +52,34 @@
 |  Mock Data Changes for Post Endpoint | [Issue 336](https://github.com/bounswe/bounswe2024group6/issues/308)| 20 minutes|
 | Fixed Quiz View Endpoint | [Issue 389](https://github.com/bounswe/bounswe2024group6/issues/308)| 35 minutes | 
 
-### Week 4: October 22 - October 29
+### Week 6: October 28 - November 3
 
-### Week 5: October 30  - November 6
-* Attended weekly meeting plan 5
-* Attended lab 5
+### Week 7: November 4 - November 10
+1. Joined the lab session.
+2. Attended weekly meeting
+3. Found CEFR level words and created word, relations and translation models.
+4. Write a script that makes 10000+ lexvo request that fetch necessary informations for the words fetched.
 
-### Week 5: November 7 - November 14
-* Written Software Quality Plan
-* Attended weekly meeting 6 and 7
-* Attended Lab 6
-* Found CEFR level word dataset populated the database.
-* Created Word , Translation and Relation tables
+### Week 8: November 11 - November 17
+1. Joined the lab session.
+2. Attended weekly meeting
+3. Written the scripts that populates the database 
+4. Written the endpoints that gives translations, words and relations for any given word.[#608](https://github.com/bounswe/bounswe2024group6/pull/608)
+
+
+### Week 9: November 18 - November 24
+1. Joined the lab session.
+2. Attended weekly meeting
+3. Contributed to Customer Milestone 2 Demo Planning.
+4. Optimized the code for translations , word and relations so that for handling edge cases.
+
+### Week 10: November 25 - December 2
+1. Joined the lab session.
+2. Attended weekly meeting
+3. Contributed to Customer Milestone 2 Demo Planning.
+4. Fixed Comment , Post and Profile related significant fields in Endpoint requests and responses [#583](https://github.com/bounswe/bounswe2024group6/issues/583)
+5. Configured Post Related Endpoints Specific To User [#578](https://github.com/bounswe/bounswe2024group6/issues/578)
+6. Written Lexvo Test Endpoints  [#688](https://github.com/bounswe/bounswe2024group6/issues/688)
 
 
 

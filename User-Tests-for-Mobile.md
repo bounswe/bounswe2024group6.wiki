@@ -29,7 +29,8 @@ Test 1 (Register) must pass successfully. The username and password created in T
 3. Verify that the forum page displays a list of posts, including a post with "Useful Tests for Academic English".
 
 ## Test 4 - Profile:
-Precondition:
+
+###Precondition:
 
 The user must be logged in. Ensure the Login test is executed and passed successfully.
 

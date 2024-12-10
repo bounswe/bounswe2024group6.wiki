@@ -57,6 +57,7 @@
 ### Week 5: October 30  - November 6
 
 ### Week 5: November 7 - November 14
+* Written Software Quality Plan
 
 
 

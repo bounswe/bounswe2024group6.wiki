@@ -75,7 +75,7 @@ I'm a 4rd grade student at Boğaziçi University. I am very passionate about my 
 4. Created a user scenario for continuing unfinished quizzes.
 
 
-### Week 8: November 17 - November 23
+### Week 9: November 17 - November 23
 1. Joined weekly and lab meeting.
 2. Finalised quiz feed and quiz card design.
 3. Created Customer Milestone 2 demo plan
@@ -94,7 +94,7 @@ I'm a 4rd grade student at Boğaziçi University. I am very passionate about my 
 16. Reviewed profile and quiz related json responses and asked for the required changes to backend.
 17. Added missing features to profile page after the changes in the backend.
 
-### Week 8: November 24 - November 30
+### Week 10: November 24 - November 30
 1. Joined weekly and lab meeting.
 2. Created a popover for users in post and quizzes which will give details about the creator.
 3. Created a profile edit page.
@@ -107,6 +107,28 @@ I'm a 4rd grade student at Boğaziçi University. I am very passionate about my 
 10. Listed implemented requirements for the 2nd milestone to be added to the report.
 11. Fixed some dark mode display related issues.
 12. Prepared for milestone customer demo and took part in presentation. 
+
+### Week 11: December 1 - December 7
+1.  Joined weekly and lab meeting.
+2. Listed primary and domain specific features, determined acceptance criteria and gave examples for them in the lab.
+3. Started connecting quiz related pages to backend.
+
+### Week 12: December 8 - December 14
+1. Joined weekly and lab meeting.
+2. Connected quiz forum with backend.
+3. Connected Quiz Details Page with backend.
+4. Connected Quiz Solve Page with backend.
+5. Connected Quiz Results Page with backend.
+6. Connected Quiz review page with backend.
+7. Added all the functionalities to the connected pages.
+8. Added created and solved quizzes to profile page.
+9. Added followers and following list to profile as a popup.
+10. Enabled guests to access specified pages in requirements
+11. Added popover user-cards to quiz cards
+12. Added sorting and filtering to quiz feed
+13. Fixed quiz results page not responding and wrong message issue
+14. Made quiz and post cards clickable
+15. Added saved posts and quizzes to profile
 
 ##
 

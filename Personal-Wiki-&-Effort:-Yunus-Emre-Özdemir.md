@@ -86,6 +86,34 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 12. Implemented the Comments section of the Post page.
 13. Deployed the project and fixed issues encountered.
 
+### Week 10: November 25 - December 1
+1. Joined the Customer Milestone 2 Demo.
+
+### Week 11: November 2 - November 8
+1. Joined the lab session.
+2. Documented the standards being followed and related implementation.
+
+### Week 12: November 9 - November 15
+1. Joined the lab session.
+2. Created the user tests for frontend.
+3. Implemented the Search page.
+4. Completed the Guest View.
+5. Created the Word Dictionary.
+6. Implemented the Bookmark Word functionality.
+7. Implemented keeping role information in cookies and isAdmin hook.
+8. Implemented Admin Post/Comment Delete and Modify Tags functionality.
+9. Made creating Custom Tags when creating a post possible.
+10. Created searchable Custom Tags in Forum filtering.
+11. Displayed isBanned information on Profile.
+12. Displayed Bookmarked Comments in Profile.
+
+### Week 13: November 16 - November 22
+1. Made creating Custom Tags when creating a quiz possible.
+2. Created searchable Custom Tags in Quiz Feed filtering.
+3. Implemented Admin Quiz Delete and Modify Tags functionality.
+4. Completed Activity Stream Notifications.
+5. Deduplicated Tags in Tag Search Autocomplete.
+
 
 
 <details>

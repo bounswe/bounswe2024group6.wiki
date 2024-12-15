@@ -89,11 +89,11 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 ### Week 10: November 25 - December 1
 1. Joined the Customer Milestone 2 Demo.
 
-### Week 11: November 2 - November 8
+### Week 11: December 2 - December 8
 1. Joined the lab session.
 2. Documented the standards being followed and related implementation.
 
-### Week 12: November 9 - November 15
+### Week 12: December 9 - December 15
 1. Joined the lab session.
 2. Created the user tests for frontend.
 3. Implemented the Search page.
@@ -107,7 +107,7 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 11. Displayed isBanned information on Profile.
 12. Displayed Bookmarked Comments in Profile.
 
-### Week 13: November 16 - November 22
+### Week 13: December 16 - December 22
 1. Made creating Custom Tags when creating a quiz possible.
 2. Created searchable Custom Tags in Quiz Feed filtering.
 3. Implemented Admin Quiz Delete and Modify Tags functionality.

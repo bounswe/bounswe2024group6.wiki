@@ -113,6 +113,7 @@ LinkedIn: [Yunus Emre Özdemir](https://www.linkedin.com/in/yunus-emre-ozdemir/)
 3. Implemented Admin Quiz Delete and Modify Tags functionality.
 4. Completed Activity Stream Notifications.
 5. Deduplicated Tags in Tag Search Autocomplete.
+6. Wrote Guest and Admin View Unit Tests.
 
 
 

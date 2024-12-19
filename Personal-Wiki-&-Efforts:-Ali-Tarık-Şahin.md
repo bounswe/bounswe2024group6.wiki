@@ -81,4 +81,31 @@ Hi 👋 I am Ali Tarık Şahin, a senior Computer Engineering Student studying @
 | Create Notification Box   |  [issue651](https://github.com/bounswe/bounswe2024group6/issues/651)  |  3 hours     |
 | Write Unit Tests for Compose Post Functionality   |  [issue680](https://github.com/bounswe/bounswe2024group6/issues/680)  |  5 hours     |
 
+### Week 8: November 27 - December 3
+
+| Task                                | Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Lab 8 Testing and Coverages |  [issue716](https://github.com/bounswe/bounswe2024group6/issues/716)    |  2 hours     | 
+| Lab 8 - Standard(s) being followed (e.g. its documentation, implementation)|[issue719](https://github.com/bounswe/bounswe2024group6/issues/719)|  2 hours  | 
+
+### Week 9: December 4 - December 11
+
+| Task                                | Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Lab: Final Presentation Plan  |  [issue753](https://github.com/bounswe/bounswe2024group6/issues/753)     |  2 hours     | 
+| Connect Quiz Creation Functionality to Backend |  [issue742](https://github.com/bounswe/bounswe2024group6/issues/742)    |  3 hours     | 
+| Frontend: Connect Quiz Creation     |  [issue772](https://github.com/bounswe/bounswe2024group6/issues/772)     |  5 hours     | 
+
+### Week 10: December 12 - December 19
+
+| Task                                | Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Frontend: Add Image Upload Functionality to Quiz Creation Page |  [issue841](https://github.com/bounswe/bounswe2024group6/issues/841)    |  4 hours     | 
+| Frontend: Bug Fixes     |  [issue851](https://github.com/bounswe/bounswe2024group6/issues/851)     |  2 hours     | 
+| Frontend: Add Image Adding Functionality to Quiz Questions     |  [issue915](https://github.com/bounswe/bounswe2024group6/issues/915)  |  8 hours    |
+| Frontend: Fix Quiz Related Skeletons |  [issue947](https://github.com/bounswe/bounswe2024group6/issues/947)    |  2 hours     | 
+| Frontend: Show Quiz Image in Quiz Details Page    |  [issue949](https://github.com/bounswe/bounswe2024group6/issues/949)  |  3 hours     | 
+| Frontend: Connect Quiz Options Recommendation   |  [issue847](https://github.com/bounswe/bounswe2024group6/issues/847)  |  3 hours     | 
+| Frontend: Fix the Tests For Forum Post Composition   |  [issue936](https://github.com/bounswe/bounswe2024group6/issues/936)  |  2 hours     | 
+| Create Quiz Review Test / Co-author for the related PR |  [issue984](https://github.com/bounswe/bounswe2024group6/issues/984)  |  2 hours     | 
 

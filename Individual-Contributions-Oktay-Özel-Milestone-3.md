@@ -13,9 +13,9 @@ Throughout this milestone, I took on significant responsibilities in backend dev
 |-------------------------------------------|------------------------------------------------------------------------------|------------|
 | bookmark feature for comments, and posts        | [Issue #849](https://github.com/bounswe/bounswe2024group6/issues/849)         | 2 hour      |
 | Refactoring all tests and cover all backend with tests            | [Issue #864](https://github.com/bounswe/bounswe2024group6/issues/864)         | 1 day     |
-| Profile Picture addition endpoints and functionality | [Issue #865](https://github.com/bounswe/bounswe2024group6/issues/865)         | 4 days     |
-| Reply Comments, Recursive comments and endpoints                | [Issue #888](https://github.com/bounswe/bounswe2024group6/issues/888)         | 5 days     |
-| Testing Comments during the Lab      | [Issue #751](https://github.com/bounswe/bounswe2024group6/issues/751)         | 2 days     |
+| Profile Picture addition endpoints and functionality | [Issue #865](https://github.com/bounswe/bounswe2024group6/issues/865)         | 3 hours     |
+| Reply Comments, Recursive comments and endpoints                | [Issue #888](https://github.com/bounswe/bounswe2024group6/issues/888)         | 2 hours     |
+| Testing Comments during the Lab      | [Issue #751](https://github.com/bounswe/bounswe2024group6/issues/751)         |  2 hours     |
 
 
 

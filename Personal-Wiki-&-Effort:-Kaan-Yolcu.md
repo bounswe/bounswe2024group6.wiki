@@ -84,11 +84,19 @@
 ### Week 11: December 3 - December 10 
 1. Joined the lab session.
 2. Attended weekly meeting
-3. Fixed Comment , Post and Profile related significant fields in Endpoint requests and responses [#583](https://github.com/bounswe/bounswe2024group6/issues/583)
-5. Configured Post Related Endpoints Specific To User [#578](https://github.com/bounswe/bounswe2024group6/issues/578)
-6. Written Lexvo Test Endpoints  [#688](https://github.com/bounswe/bounswe2024group6/issues/688)
+3. Image generation endpoitns with external API  [#735](https://github.com/bounswe/bounswe2024group6/issues/735) 
+4. Uploading and Generating Image Integration with Quiz Endpoints [#738](https://github.com/bounswe/bounswe2024group6/issues/738) 
+5. Multiple choice optimization with Wordnet and more Semantically [#755](https://github.com/bounswe/bounswe2024group6/issues/755)
 
-
+### Week 11: December 11 - December 17
+1. Joined the lab session.
+2. Attended weekly meeting
+3. Update Quiz Activity Stream [#834](https://github.com/bounswe/bounswe2024group6/issues/834) 
+4. Caching for Speed Up the Application [#946](https://github.com/bounswe/bounswe2024group6/issues/946)
+5. Fix: Authentication remove for guest user profile views [#959](https://github.com/bounswe/bounswe2024group6/issues/959)
+6. Image generation Endpoint with URL [#963](https://github.com/bounswe/bounswe2024group6/issues/963)
+7. Unit Tests for Image Endpoints [#975](https://github.com/bounswe/bounswe2024group6/issues/975) 
+8. Unit Tests for Search Endpoints [#978](https://github.com/bounswe/bounswe2024group6/issues/978) 
 
 
 

@@ -16,7 +16,7 @@ Throughout this milestone, I took on significant responsibilities in backend dev
 | Profile Picture addition endpoints and functionality | [Issue #865](https://github.com/bounswe/bounswe2024group6/issues/865)         | 3 hours     |
 | Reply Comments, Recursive comments and endpoints                | [Issue #888](https://github.com/bounswe/bounswe2024group6/issues/888)         | 2 hours     |
 | Testing Comments during the Lab      | [Issue #751](https://github.com/bounswe/bounswe2024group6/issues/751)         |  2 hours     |
-| Task                                                 | Link                                                                                       | Duration   |
+
 
 | Merge and Integration of Pull Requests               | [Commit](https://github.com/bounswe/bounswe2024group6/commit/fc778710ee62dbbf3d20d9fd5c5ef651521b1eb9) (PR #885), [Commit](https://github.com/bounswe/bounswe2024group6/commit/0f0fc96160d7e94a6272577741eec3625e8ab99f) (PR #862), [Commit](https://github.com/bounswe/bounswe2024group6/commit/43d9fc6e9356bc0ac0a95a833f4b835d11e9374e) (PR #863) | 1 day      |
 | Testing Framework Enhancement                        | [Commit](https://github.com/bounswe/bounswe2024group6/commit/dc7e48c4cfeabfebcaf3656e69ac7617986a60de) (follow_unfollow_tests), [Commit](https://github.com/bounswe/bounswe2024group6/commit/a51475a4983d10003bd076c9c4369740ffff5ed5) (tests for posts and comments)    | 3 days     |

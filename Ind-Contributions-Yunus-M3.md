@@ -34,4 +34,41 @@
 
 #### Pull Requests
 
+| Pull Requests                                     | Link                                                                 | Action    |
+|---------------------------------------------------|----------------------------------------------------------------------|-----------|
+| feat(frontend): implement search  | [#799](https://github.com/bounswe/bounswe2024group6/pull/799)       | Assigned  |
+| feat(frontend): complete guest view  | [#805](https://github.com/bounswe/bounswe2024group6/pull/805)       | Assigned  |
+| feat(frontend): implement dictionary  | [#808](https://github.com/bounswe/bounswe2024group6/pull/808)       | Assigned  |
+| feat(frontend): implement bookmark word functionality  | [#818](https://github.com/bounswe/bounswe2024group6/pull/818)       | Assigned  |
+| feat(frontend): creating custom tags when creating post  | [#873](https://github.com/bounswe/bounswe2024group6/pull/873)       | Assigned  |
+| feat(frontend): searchable custom tags in custom filtering  | [#874](https://github.com/bounswe/bounswe2024group6/pull/874)       | Assigned  |
+| feat(frontend): keep role in cookies and implement isAdmin hook  | [#875](https://github.com/bounswe/bounswe2024group6/pull/875)       | Assigned  |
+| feat(frontend): implement admin ban user functionality  | [#881](https://github.com/bounswe/bounswe2024group6/pull/881)       | Assigned  |
+| feat(frontend): show is_banned information on profile  | [#886](https://github.com/bounswe/bounswe2024group6/pull/886)       | Assigned  |
+| feat(frontend): show bookmarked comments in profile  | [#887](https://github.com/bounswe/bounswe2024group6/pull/887)       | Assigned  |
+| feat(frontend): implement admin post/comment delete and modify tags functionality  | [#893](https://github.com/bounswe/bounswe2024group6/pull/893)       | Assigned  |
+| feat(frontend): creating custom tags when creating quiz  | [#897](https://github.com/bounswe/bounswe2024group6/pull/897)       | Assigned  |
+| feat(frontend): add searchable custom tags in quiz feed filtering  | [#898](https://github.com/bounswe/bounswe2024group6/pull/898)       | Assigned  |
+| fix(frontend): deduplicate tags in tag search autocomplete  | [#903](https://github.com/bounswe/bounswe2024group6/pull/903)       | Assigned  |
+| feat(frontend): implement admin quiz delete and modify tags functionality  | [#909](https://github.com/bounswe/bounswe2024group6/pull/909)       | Assigned  |
+| feat(frontend): complete activity stream notifications  | [#911](https://github.com/bounswe/bounswe2024group6/pull/911)       | Assigned  |
+| feat(frontend): write guest and admin view unit tests  | [#939](https://github.com/bounswe/bounswe2024group6/pull/939)       | Assigned  |
+| Lab 7 Pull Request  | [#507](https://github.com/bounswe/bounswe2024group6/pull/507)       | Contributed  |
+| Lab 8 Pull Request  | [#712](https://github.com/bounswe/bounswe2024group6/pull/712)       | Contributed  |
+| Frontend 739: connected quiz related pages with backend  | [#764](https://github.com/bounswe/bounswe2024group6/pull/764)       | Reviewed  |
+| Frontend 765: added created and solved quizzes to profile page  | [#768](https://github.com/bounswe/bounswe2024group6/pull/768)       | Reviewed  |
+| feat(frontend): added saved posts and quizzes to profile  | [#802](https://github.com/bounswe/bounswe2024group6/pull/802)       | Reviewed  |
+| fix(backend): check authentication in user post feed  | [#816](https://github.com/bounswe/bounswe2024group6/pull/816)       | Reviewed  |
+| Frontend 804: started implementing comment pages  | [#820](https://github.com/bounswe/bounswe2024group6/pull/820)       | Reviewed  |
+| Frontend 855: implemented all profile image related features  | [#869](https://github.com/bounswe/bounswe2024group6/pull/869)       | Reviewed  |
+| feat(backend): is_banned field on profile endpoint  | [#883](https://github.com/bounswe/bounswe2024group6/pull/883)       | Reviewed  |
+| Frontend: Add Image Adding Functionality to Quiz Questions  | [#916](https://github.com/bounswe/bounswe2024group6/pull/916)       | Reviewed  |
+| Frontend 926: added skeletons to pages  | [#935](https://github.com/bounswe/bounswe2024group6/pull/935)       | Reviewed  |
+| fix(frontend): post compose tests are fixed  | [#937](https://github.com/bounswe/bounswe2024group6/pull/937)       | Reviewed  |
+| Frontend 924: implementation of resume/start  | [#940](https://github.com/bounswe/bounswe2024group6/pull/940)       | Reviewed  |
+| Profile Page Fixes for PostCard and CommentCard pages  | [#943](https://github.com/bounswe/bounswe2024group6/pull/943)       | Reviewed  |
+| fix(frontend): made forum recursive AGAIN  | [#944](https://github.com/bounswe/bounswe2024group6/pull/944)       | Reviewed  |
+| fix(frontend): Displayed images on quiz details page  | [#950](https://github.com/bounswe/bounswe2024group6/pull/950)       | Reviewed  |
+| fix(frontend): fixed profileEdit.test  | [#953](https://github.com/bounswe/bounswe2024group6/pull/953)       | Reviewed  |
+
 #### Unit Tests

@@ -111,7 +111,7 @@ Hi 👋 I am Yağız Güldal, a senior year Computer Engineering Student studyin
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
 | Bookmarkable Words + Dictionary | [Issue #710](https://github.com/bounswe/bounswe2024group6/issues/710) | 6 hours |
-| Primary and Domain Specific Features Documentation | [Issue #717](https://github.com/bounswe/bounswe2024group6/issues/717) | 3 hours |
+| Primary and Domain Specific Features Documentation | [Issue #717](https://github.com/bounswe/bounswe2024group6/issues/717) | 1 hours |
 
 
 

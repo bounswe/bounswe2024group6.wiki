@@ -11,11 +11,11 @@ Throughout this milestone, I took on significant responsibilities in backend dev
 
 | Task                                      | Link                                                                         | Duration   |
 |-------------------------------------------|------------------------------------------------------------------------------|------------|
-| Implement Frontend for User Profiles      | [Issue #751](https://github.com/bounswe/bounswe2024group6/issues/751)         | 2 days     |
-| Update Database Schema                    | [Issue #849](https://github.com/bounswe/bounswe2024group6/issues/849)         | 1 day      |
-| Add Email Notifications System            | [Issue #864](https://github.com/bounswe/bounswe2024group6/issues/864)         | 3 days     |
-| Integrate Third-Party API for Data Import | [Issue #865](https://github.com/bounswe/bounswe2024group6/issues/865)         | 4 days     |
-| Develop Mobile App Version                | [Issue #888](https://github.com/bounswe/bounswe2024group6/issues/888)         | 5 days     |
+| bookmark feature for comments, and posts        | [Issue #849](https://github.com/bounswe/bounswe2024group6/issues/849)         | 2 hour      |
+| Refactoring all tests and cover all backend with tests            | [Issue #864](https://github.com/bounswe/bounswe2024group6/issues/864)         | 1 day     |
+| Profile Picture addition endpoints and functionality | [Issue #865](https://github.com/bounswe/bounswe2024group6/issues/865)         | 4 days     |
+| Reply Comments, Recursive comments and endpoints                | [Issue #888](https://github.com/bounswe/bounswe2024group6/issues/888)         | 5 days     |
+| Testing Comments during the Lab      | [Issue #751](https://github.com/bounswe/bounswe2024group6/issues/751)         | 2 days     |
 
 
 

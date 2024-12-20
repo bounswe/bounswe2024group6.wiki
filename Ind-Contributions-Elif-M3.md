@@ -40,6 +40,8 @@ Throughout this milestone, I focused on frontend development, design enhancement
 |[Frontend: Connect Quiz Related Pages To Backend](https://github.com/bounswe/bounswe2024group6/issues/739)|8 hours|
 
 ### Non-Code Related Significant Issues
+| Task    | Duration   |
+|------------------------|------------|
 |[Lab 8 - Primary and Domain Specific Features Documentation](https://github.com/bounswe/bounswe2024group6/issues/717)|2 hours|
 
 ### Unit Tests

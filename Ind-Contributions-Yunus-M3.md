@@ -1,6 +1,56 @@
 #### Responsibilities
+Throughout this milestone, I took on significant responsibilities in frontend development and testing, focusing on implementation of core features and administrative functionalities. My main areas of responsibility included:
+
+1. **Core Feature Development**
+   - Implemented the Search functionality, creating a comprehensive search interface
+   - Developed the Guest View, ensuring appropriate access control
+   - Implemented the Dictionary feature, enhancing language learning capabilities
+   - Created the Bookmark Word functionality for personalized learning
+
+2. **Administrative Features**
+   - Developed comprehensive admin control features including:
+     - User ban management system
+     - Post/Comment moderation tools
+     - Quiz moderation capabilities
+     - Tag modification functionalities
+
+3. **Tag System Enhancement**
+   - Implemented custom tag creation for posts and quizzes
+   - Developed searchable tag filtering for both forum and quiz sections
+
+4. **User Interface Features**
+   - Implemented profile-related features:
+     - Ban status display
+     - Bookmarked comments visualization
+   - Integrated new activity stream notifications
+   - Enhanced role management through cookie implementation
 
 #### Main Contributions
+
+1. **Major Implementations**
+    - Developed the Search System
+    - Created the Guest View Interface
+    - Implemented the Dictionary Feature
+    - Established the Admin Control
+
+2. **Feature Enhancements**
+    - Implemented the Tag Management System:
+      - Custom tag creation
+      - Searchable filtering
+    - Enhanced User Profiles:
+      - Word/Comment Bookmark functionality
+      - Ban status integration
+    - Improved activity notifications
+
+3. **Testing and Documentation**
+    - Wrote comprehensive unit tests for Guest and Admin views
+    - Contributed to standards documentation
+    - Conducted user testing for frontend features
+
+4. **Collaborative Contributions**
+    - Participated in lab assignments and documentation
+    - Managed multiple feature-related pull requests
+    - Contributed to milestone planning and implementation
 
 #### Code-Related Significant Issues
 

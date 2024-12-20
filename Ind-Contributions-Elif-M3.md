@@ -40,13 +40,27 @@ Throughout this milestone, I focused on frontend development, design enhancement
 |[fix(frontend): fixed profileEdit.test ](https://github.com/bounswe/bounswe2024group6/pull/953)|assigned|
 |[fix(frontend): fixed various things](https://github.com/bounswe/bounswe2024group6/pull/980) |assigned|
 |[feat(frontend): added quiz review test](https://github.com/bounswe/bounswe2024group6/pull/985) |assigned|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|[1](https://github.com/bounswe/bounswe2024group6/pull/873)|reviewed|
+|[2](https://github.com/bounswe/bounswe2024group6/pull/818)|reviewed|
+|[3](https://github.com/bounswe/bounswe2024group6/pull/808)|reviewed|
+|[4](https://github.com/bounswe/bounswe2024group6/pull/805)|reviewed|
+|[5](https://github.com/bounswe/bounswe2024group6/pull/799)|reviewed|
+|[6](https://github.com/bounswe/bounswe2024group6/pull/939)|reviewed|
+|[7](https://github.com/bounswe/bounswe2024group6/pull/881)|reviewed|
+|[8](https://github.com/bounswe/bounswe2024group6/pull/875)|reviewed|
+|[9](https://github.com/bounswe/bounswe2024group6/pull/874)|reviewed|
+|[10](https://github.com/bounswe/bounswe2024group6/pull/948)|reviewed|
+|[11](https://github.com/bounswe/bounswe2024group6/pull/852)|reviewed|
+|[12](https://github.com/bounswe/bounswe2024group6/pull/850)|reviewed|
+|[13](https://github.com/bounswe/bounswe2024group6/pull/844)|reviewed|
+|[14](https://github.com/bounswe/bounswe2024group6/pull/790)|reviewed|
+|[15](https://github.com/bounswe/bounswe2024group6/pull/927)|reviewed|
+|[16](https://github.com/bounswe/bounswe2024group6/pull/836)|reviewed|
+|[17](https://github.com/bounswe/bounswe2024group6/pull/813)|reviewed|
+|[18](https://github.com/bounswe/bounswe2024group6/pull/784)|reviewed|
+|[19](https://github.com/bounswe/bounswe2024group6/pull/767)|reviewed|
+|[20](https://github.com/bounswe/bounswe2024group6/pull/761)|reviewed|
+|[21](https://github.com/bounswe/bounswe2024group6/pull/760)|reviewed|
 
 
 ### Additional Information 

@@ -84,6 +84,34 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 | Profile Update Serializer Request Check                                                | [#649](https://github.com/bounswe/bounswe2024group6/issues/649)                                         | 30 mins    |
 | Add Author to Post Details Endpoint                                                    | [#632](https://github.com/bounswe/bounswe2024group6/issues/632)                                         | 1 hour     |
 
+### Week 8: November 27 - December 3
+| Task                                                                                   | Link                                                                                                     | Duration   |
+|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|------------|
+| API and API Documentation Acceptance Criteria                                         | [#718](https://github.com/bounswe/bounswe2024group6/issues/718)                                         | 1.5 hours  |
+
+### Week 9: December 4 - December 10
+| Task                                                                                   | Link                                                                                                     | Duration   |
+|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|------------|
+| Add Swagger Documentation for Backend Endpoints                                       | [#749](https://github.com/bounswe/bounswe2024group6/issues/749)                                         | 2 hours    |
+| Implement Administrator Functionalities                                               | [#748](https://github.com/bounswe/bounswe2024group6/issues/748)                                         | 2.5 hours  |
+### Week 10: December 11 - December 17
+
+| Task                                                                                   | Link                                                                                                     | Duration   |
+|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|------------|
+| Unit Tests for Quiz Endpoints                                                          | [#977](https://github.com/bounswe/bounswe2024group6/issues/977)                                         | 2 hours    |
+| Modify Main Docker-Compose File According to Backend Dev YAML File Changes             | [#973](https://github.com/bounswe/bounswe2024group6/issues/973)                                         | 1.5 hours  |
+| Correctly Return Context Related Fields in Profile Endpoint                            | [#931](https://github.com/bounswe/bounswe2024group6/issues/931)                                         | 1 hour     |
+| Include Author in Profile Get Posts                                                   | [#922](https://github.com/bounswe/bounswe2024group6/issues/922)                                         | 1 hour     |
+| Return `isBanned` Field in Profile Endpoint                                            | [#880](https://github.com/bounswe/bounswe2024group6/issues/880)                                         | 1 hour     |
+| Implement Endpoint to Check if Current User is Admin                                   | [#822](https://github.com/bounswe/bounswe2024group6/issues/822)                                         | 1.5 hours  |
+| Check Authentication in User Post Feed                                                | [#815](https://github.com/bounswe/bounswe2024group6/issues/815)                                         | 1 hour     |
+| Add Additional Activity Streams                                                       | [#814](https://github.com/bounswe/bounswe2024group6/issues/814)                                         | 1.5 hours  |
+| Implement Admin Ban Endpoint                                                          | [#786](https://github.com/bounswe/bounswe2024group6/issues/786)                                         | 2 hours    |
+| Automatically Create Quizzes from Incorrectly Answered Questions                      | [#769](https://github.com/bounswe/bounswe2024group6/issues/769)                                         | 2 hours    |
+| Implement Bookmarking Words Endpoints                                                 | [#762](https://github.com/bounswe/bounswe2024group6/issues/762)                                         | 1.5 hours  |
+| Finalize Guest Quiz Requirements                                                      | [#759](https://github.com/bounswe/bounswe2024group6/issues/759)                                         | 1.5 hours  |
+| Implement Canceling Quiz Attempts                                                     | [#758](https://github.com/bounswe/bounswe2024group6/issues/758)                                         | 2 hours    |
+
 
 ## My Weekly Personal Effort Journal from CMPE352
 
@@ -170,3 +198,18 @@ Hi 👋 I am Aras Tasci, a junior year Computer Engineering Student studying @ B
 |Sped up the search query by 200%| [#176](https://github.com/bounswe/bounswe2024group6/issues/176)| 2 hours |
 |Sped up the searching functionality by storing possible search results in the database|[#247](https://github.com/bounswe/bounswe2024group6/issues/247)| 5 hours|
 <\details>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

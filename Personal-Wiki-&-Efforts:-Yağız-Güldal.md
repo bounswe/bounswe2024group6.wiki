@@ -110,3 +110,38 @@ Hi 👋 I am Yağız Güldal, a senior year Computer Engineering Student studyin
 ### Week 10: Nov 26
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
+| Bookmarkable Words + Dictionary | [Issue #710](https://github.com/bounswe/bounswe2024group6/issues/710) | 6 hours |
+| Primary and Domain Specific Features Documentation | [Issue #717](https://github.com/bounswe/bounswe2024group6/issues/717) | 3 hours |
+
+
+
+### Week 11: Dec 3 
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Admin Options (Design) | [Issue #737](https://github.com/bounswe/bounswe2024group6/issues/737) | 3 hours |
+| Final Presentation Plan | [Issue #753](https://github.com/bounswe/bounswe2024group6/issues/753) | 1 hour |
+| Connect Bookmarked Words with Backend | [Issue #773](https://github.com/bounswe/bounswe2024group6/issues/773) | 2 hours |
+
+
+
+
+### Week 11: Dec 10
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Admin Options (Connection) | [Issue #737](https://github.com/bounswe/bounswe2024group6/issues/737) | 2 hours |
+| Backend Admin Comment Deletion Fix | [Issue #794](https://github.com/bounswe/bounswe2024group6/issues/794) | 10 mins |
+| Connect Edit Profile Page with Backend and Update Design | [Issue #807](https://github.com/bounswe/bounswe2024group6/issues/807) | 2 hours |
+| Modal Dictionary Bookmarking Display Fix | [Issue #832](https://github.com/bounswe/bounswe2024group6/issues/832) | 1 hour |
+| Login/Register Notification Fix | [Issue #845](https://github.com/bounswe/bounswe2024group6/issues/845) | 1 hour |
+| Guest View for Search, Profile, Home Tabs | [Issue #848](https://github.com/bounswe/bounswe2024group6/issues/848) | 2.5 hours |
+| Updating Notification Messages | [Issue #853](https://github.com/bounswe/bounswe2024group6/issues/853) | 2 hours |
+| Profile Pictures on Search | [Issue #867](https://github.com/bounswe/bounswe2024group6/issues/867) | 1 hour |
+| Replace Placeholders in Profile Tab | [Issue #921](https://github.com/bounswe/bounswe2024group6/issues/921) | 3 hours |
+| Make Pressable Text Take an OnPress prop | [Issue #928](https://github.com/bounswe/bounswe2024group6/issues/928) | 3 minutes |
+| Backend Admin Connection Fixes | [Issue #952](https://github.com/bounswe/bounswe2024group6/issues/952) | 2 hours |
+| Display Quiz Tags in Quiz Card | [Issue #961](https://github.com/bounswe/bounswe2024group6/issues/961) | 1 hour |
+| Show Post Description in ForumCard | [Issue #965](https://github.com/bounswe/bounswe2024group6/issues/965) | 30 minutes |
+| Fix mobile tests | [Issue #982](https://github.com/bounswe/bounswe2024group6/issues/982) | 30 minutes |
+
+
+

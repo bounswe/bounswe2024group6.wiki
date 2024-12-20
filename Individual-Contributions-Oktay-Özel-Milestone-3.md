@@ -18,7 +18,6 @@ Throughout this milestone, I took on significant responsibilities in backend dev
 
 
 
-https://github.com/bounswe/bounswe2024group6/issues/991
 | Task                                                 | Link                                                                                       | Duration   |
 |------------------------------------------------------|--------------------------------------------------------------------------------------------|------------|
 | Merge and Integration of Pull Requests               | [Commit](https://github.com/bounswe/bounswe2024group6/commit/fc778710ee62dbbf3d20d9fd5c5ef651521b1eb9) (PR #885), [Commit](https://github.com/bounswe/bounswe2024group6/commit/0f0fc96160d7e94a6272577741eec3625e8ab99f) (PR #862), [Commit](https://github.com/bounswe/bounswe2024group6/commit/43d9fc6e9356bc0ac0a95a833f4b835d11e9374e) (PR #863) | 1 day      |

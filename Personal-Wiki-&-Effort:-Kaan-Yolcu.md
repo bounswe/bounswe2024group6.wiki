@@ -81,6 +81,15 @@
 5. Configured Post Related Endpoints Specific To User [#578](https://github.com/bounswe/bounswe2024group6/issues/578)
 6. Written Lexvo Test Endpoints  [#688](https://github.com/bounswe/bounswe2024group6/issues/688)
 
+### Week 11: December 3 - December 10 
+1. Joined the lab session.
+2. Attended weekly meeting
+3. Fixed Comment , Post and Profile related significant fields in Endpoint requests and responses [#583](https://github.com/bounswe/bounswe2024group6/issues/583)
+5. Configured Post Related Endpoints Specific To User [#578](https://github.com/bounswe/bounswe2024group6/issues/578)
+6. Written Lexvo Test Endpoints  [#688](https://github.com/bounswe/bounswe2024group6/issues/688)
+
+
+
 
 
 

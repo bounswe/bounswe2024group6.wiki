@@ -1,3 +1,5 @@
+### Yunus Emre Özdemir
+
 #### Responsibilities
 Throughout this milestone, I took on significant responsibilities in frontend development and testing, focusing on implementation of core features and administrative functionalities. My main areas of responsibility included:
 
@@ -122,3 +124,20 @@ Throughout this milestone, I took on significant responsibilities in frontend de
 | fix(frontend): fixed profileEdit.test  | [#953](https://github.com/bounswe/bounswe2024group6/pull/953)       | Reviewed  |
 
 #### Unit Tests
+
+In this milestone, I significantly expanded the unit test coverage for the Forum component by implementing comprehensive test suites for different user roles. The updated `forum.test.tsx` now includes separate test suites for guest users, authenticated users, and admin users, providing better test isolation and more thorough validation of role-specific functionality.
+
+Code can be found here: [https://github.com/bounswe/bounswe2024group6/blob/main/frontend/src/pages/forum.test.tsx](https://github.com/bounswe/bounswe2024group6/blob/main/frontend/src/pages/forum.test.tsx)
+
+Key improvements include:
+
+1. Implemented a robust mock setup function (setupAuthMocks) that configures authentication states for different user roles, making the tests more maintainable and reducing code duplication.
+
+2. Added dedicated test suites for each user role:
+   - Guest users: Verified basic rendering functionality and confirmed appropriate restrictions on interactions like the inability to like posts
+   - Authenticated users: Validated additional permissions such as the ability to like posts while ensuring admin features remain hidden
+   - Admin users: Tested admin-specific functionality including the visibility of admin controls
+
+3. Enhanced existing tests with better assertions and more specific test cases, improving the overall test coverage and reliability.
+
+These improvements ensure that the Forum component's behavior is correctly validated across different user roles, helping maintain the application's security and user experience requirements. The modular test structure also makes it easier to add new test cases for future feature additions.

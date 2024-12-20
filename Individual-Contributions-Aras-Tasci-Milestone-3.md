@@ -75,7 +75,7 @@ Below are the issues I were assigned to, in tabular format. You can see I was ve
 
 
 ### Unit Tests
-Below is the list of unit tests I personally wrote for the project:
+Below is the list of unit tests I wrote:
 
 1. **test_get_quiz**: Verify if a quiz is correctly retrieved by its ID.
 2. **test_view_quizzes**: Ensure quizzes feed returns the correct data.

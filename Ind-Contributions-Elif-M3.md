@@ -2,13 +2,19 @@
 ### Responsibilities
 Throughout this milestone, I focused on frontend development, design enhancements, and feature implementation to improve the user experience and ensure smooth functionality. My responsibilities included:
 1. **Feature Development**:
-  * 
+  * Developed key features, profile image functionality, recursive post-comment pages, and quiz recommendations.
+  * Finalised user profiles by adding solved/created quizzes, liked posts/quizzes, and saved content management.
+  * Connected almost all quiz-related frontend pages to the backend, ensuring seamless functionality and integration.
 2. **Design Enhancements**:
-  * 
+  * Improved quiz feed with filtering and sorting options and redesigned the end-of-quiz interface for better usability.
+  * Implemented skeleton loaders across pages for a smoother user experience during loading.
 3. **Bug Fixing and Testing**:
-  * 
+  * Fixed issues with post first-level comments, access token/guest view, and profile edit tests.
+  * Conducted unit tests, including the quiz review test, to ensure reliability and functionality.
 4. **Planning**:
-  *
+  * Documented primary and domain-specific features in Lab 8 to guide feature development and testing.
+  * Coordinated tasks efficiently to meet milestone deadlines and ensure smooth pull request management.
+
 ### Main Contributions
 
 ### Code Related Significant Issues
@@ -35,8 +41,6 @@ Throughout this milestone, I focused on frontend development, design enhancement
 
 ### Non-Code Related Significant Issues
 |[Lab 8 - Primary and Domain Specific Features Documentation](https://github.com/bounswe/bounswe2024group6/issues/717)|2 hours|
-
-### API Contributions
 
 ### Unit Tests
 * Quiz Review Test: [[1](https://github.com/bounswe/bounswe2024group6/pull/985)]

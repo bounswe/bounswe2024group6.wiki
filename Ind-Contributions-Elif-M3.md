@@ -11,6 +11,31 @@ Throughout this milestone, I focused on frontend development, design enhancement
   *
 ### Main Contributions
 
+### Code Related Significant Issues
+| Task    | Duration   |
+|------------------------|------------|
+|[Create Quiz Review Test](https://github.com/bounswe/bounswe2024group6/issues/984)|2 hours|
+|[Last Touches](https://github.com/bounswe/bounswe2024group6/issues/966)|1.5 hours|
+|[Fix Edit Profile Test](https://github.com/bounswe/bounswe2024group6/issues/945)|1 hours|
+|[Fix Post's First Level Comments Issue](https://github.com/bounswe/bounswe2024group6/issues/942)|45 minutes|
+|[Add Skeletons While Page Is Loading](https://github.com/bounswe/bounswe2024group6/issues/926)|2 hours|
+|[Implement Quiz Start/Resume Logic](https://github.com/bounswe/bounswe2024group6/issues/924)|1.5 hours|
+|[Implement Profile Image Feature](https://github.com/bounswe/bounswe2024group6/issues/855)|3 hours|
+|[Implement liked quizzes and posts](https://github.com/bounswe/bounswe2024group6/issues/819)|3 hours|
+|[Implement Recursive Post-Comment Pages](https://github.com/bounswe/bounswe2024group6/issues/804)|4 hours|
+|[Frontend: Implement Saved Tab Functionality in Profile](https://github.com/bounswe/bounswe2024group6/issues/800)|45 minutes|
+|[Quiz Recommendation Feature](https://github.com/bounswe/bounswe2024group6/issues/798)|2 hours|
+|[Frontend: Quiz Review](https://github.com/bounswe/bounswe2024group6/issues/793)|2 hours|
+|[Add Filtering And Sorting To Quiz Feed](https://github.com/bounswe/bounswe2024group6/issues/791)|45 minutes|
+|[FRONTEND: End Of the Quiz Should Be Fixed](https://github.com/bounswe/bounswe2024group6/issues/777)|3 hours|
+|[Handle Guest View](https://github.com/bounswe/bounswe2024group6/issues/776)|3 hours|
+|[Implement Followers-Following List In Profile](https://github.com/bounswe/bounswe2024group6/issues/770)|2 hours|
+|[Add Solved and Created Quizzes To Profile](https://github.com/bounswe/bounswe2024group6/issues/765)|4 hours|
+|[Frontend: Connect Quiz Related Pages To Backend](https://github.com/bounswe/bounswe2024group6/issues/739)|8 hours|
+
+### Non-Code Related Significant Issues
+|[Lab 8 - Primary and Domain Specific Features Documentation](https://github.com/bounswe/bounswe2024group6/issues/717)|2 hours|
+
 ### API Contributions
 
 ### Unit Tests

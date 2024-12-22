@@ -121,6 +121,7 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 | Mobile: Type Information on Quiz Question Creation | [#720](https://github.com/bounswe/bounswe2024group6/issues/720) | 80 mins |
 | Mobile: Integrate Quiz Creation with Suggestion System Using Lexvo | [#743](https://github.com/bounswe/bounswe2024group6/issues/743) | 330 mins |
 | Backend: Revert Changes in 'get-meaning' Endpoint Logic | [#745](https://github.com/bounswe/bounswe2024group6/issues/745) | 30 mins |
+| Lab 8 Testing and Coverages | [#716](https://github.com/bounswe/bounswe2024group6/issues/716) | 100 mins |
 
 ### Week 12: Dec 10
 | Task                                | Issue Link                                | Duration |
@@ -138,4 +139,7 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 | Mobile: Display Quiz Card on Quiz Details Page | [#969](https://github.com/bounswe/bounswe2024group6/issues/969) | 20 mins |
 | Mobile: Add Image to Quiz Headers | [#971](https://github.com/bounswe/bounswe2024group6/issues/971) | 120 mins |
 | Mobile: Fix Old Unit Test and Add New Unit Tests | [#987](https://github.com/bounswe/bounswe2024group6/issues/987) | 35 mins |
+| Mobile[LAB]: User Tests For Mobile | [#752](https://github.com/bounswe/bounswe2024group6/issues/752) | 120 mins |
+
+
 

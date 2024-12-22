@@ -118,3 +118,24 @@ Hi 👋 I am Ahmet Oğuz Engin, a senior year Computer Engineering Student study
 ### Week 11: Dec 3
 | Task                                | Issue Link                                | Duration |
 |-------------------------------------|-------------------------------------------|----------|
+| Mobile: Type Information on Quiz Question Creation | [#720](https://github.com/bounswe/bounswe2024group6/issues/720) | 80 mins |
+| Mobile: Integrate Quiz Creation with Suggestion System Using Lexvo | [#743](https://github.com/bounswe/bounswe2024group6/issues/743) | 330 mins |
+| Backend: Revert Changes in 'get-meaning' Endpoint Logic | [#745](https://github.com/bounswe/bounswe2024group6/issues/745) | 30 mins |
+
+### Week 12: Dec 10
+| Task                                | Issue Link                                | Duration |
+|-------------------------------------|-------------------------------------------|----------|
+| Mobile: Connect Quiz Like Feature to The Backend on Quiz Pages | [#828](https://github.com/bounswe/bounswe2024group6/issues/828) | 70 mins |
+| Mobile: Update Quiz Creation Backend Integration Implementation | [#829](https://github.com/bounswe/bounswe2024group6/issues/829) | 35 mins |
+| Mobile: Update Quiz Result Backend Integration Implementation | [#839](https://github.com/bounswe/bounswe2024group6/issues/839) | 25 mins |
+| Mobile: Connect Quiz Bookmark Feature to The Backend on Quiz Pages | [#859](https://github.com/bounswe/bounswe2024group6/issues/859) | 90 mins |
+| Mobile: Provide Wrong Answers on Quiz Creation | [#872](https://github.com/bounswe/bounswe2024group6/issues/872) | 120 mins |
+| Mobile: Enable Image Upload on Quiz Creation | [#892](https://github.com/bounswe/bounswe2024group6/issues/892) | 170 mins |
+| Mobile: Display Quiz Images on Mobile | [#917](https://github.com/bounswe/bounswe2024group6/issues/917) | 40 mins |
+| Mobile: Make Quiz Options Scrollable | [#933](https://github.com/bounswe/bounswe2024group6/issues/933) | 45 mins |
+| Mobile: Fix the Bug on Quiz Creation Page | [#938](https://github.com/bounswe/bounswe2024group6/issues/938) | 20 mins |
+| Mobile: Image Suggestion on Mobile | [#956](https://github.com/bounswe/bounswe2024group6/issues/956) | 20 mins |
+| Mobile: Display Quiz Card on Quiz Details Page | [#969](https://github.com/bounswe/bounswe2024group6/issues/969) | 20 mins |
+| Mobile: Add Image to Quiz Headers | [#971](https://github.com/bounswe/bounswe2024group6/issues/971) | 120 mins |
+| Mobile: Fix Old Unit Test and Add New Unit Tests | [#987](https://github.com/bounswe/bounswe2024group6/issues/987) | 35 mins |
+

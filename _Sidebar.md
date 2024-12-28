@@ -23,7 +23,7 @@
 * [Lab Report 6](https://github.com/bounswe/bounswe2024group6/wiki/Lab-Report-6)
 * [Lab 7 PR](https://github.com/bounswe/bounswe2024group6/pull/507)
 * [Lab 8 PR](https://github.com/bounswe/bounswe2024group6/pull/712)
-* [Lab Report 9](https://github.com/bounswe/bounswe2024group6/wiki/Lab-Report-7)
+* [Lab Report 9](https://github.com/bounswe/bounswe2024group6/wiki/Lab-Report-9)
 
 ## 📅 451 Meetings
 * [Lab Meeting 1](https://github.com/bounswe/bounswe2024group6/wiki/CMPE-451-Lab-1-Meeting)
